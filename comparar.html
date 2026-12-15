@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Comparar imágenes · V.I.D.A. Forge</title>
+  <link rel="stylesheet" href="web/viewer.css">
+  <link rel="stylesheet" href="web/compare.css">
+  <script defer src="web/compare.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><span aria-hidden="true"></span>V.I.D.A. <b>Forge</b></a>
+    <nav><a href="generacion.html" data-t="gallery"></a><a href="index.html" class="gh" data-t="home"></a><button id="lang">EN</button></nav>
+  </div>
+</header>
+<main class="wrap">
+  <noscript>Esta herramienta requiere JavaScript. JavaScript is required.</noscript>
+  <div class="heading"><h1 data-t="title"></h1><span class="privacy" data-t="privacy"></span></div>
+  <div class="files">
+    <label><b data-t="ref"></b><input id="a" type="file" accept="image/jpeg,image/png,image/webp"></label>
+    <label><b data-t="candidate"></b><input id="b" type="file" accept="image/jpeg,image/png,image/webp"></label>
+    <button id="reset" data-t="reset"></button>
+  </div>
+  <div id="status" role="status"></div>
+  <div class="layout">
+    <section>
+      <div id="modes" role="group">
+        <button value="split" data-t="compare"></button><button value="a" data-t="ref"></button>
+        <button value="b" data-t="candidate"></button><button value="heat" data-t="heat"></button>
+      </div>
+      <div class="bench">
+        <div id="frame">
+          <img id="right" alt="B"><div id="layer"><img id="left" alt="A"></div>
+          <canvas id="heat" hidden></canvas>
+          <div id="divider"><span aria-hidden="true">‹ ›</span></div>
+          <input type="range" min="0" max="100" id="split" value="48">
+        </div>
+      </div>
+      <div class="caption"><span id="legend"></span><button id="export" disabled data-t="save"></button></div>
+    </section>
+    <aside aria-live="polite">
+      <div id="meta" class="meta"></div>
+      <h2 data-t="result"></h2>
+      <p data-t="how"></p>
+      <table><tbody id="stats"></tbody></table>
+      <div class="reading"><strong data-t="read"></strong><p id="note"></p></div>
+      <details><summary data-t="details"></summary><p data-t="docs"></p></details>
+    </aside>
+  </div>
+</main>
+</body>
+</html>

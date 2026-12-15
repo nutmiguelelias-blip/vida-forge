@@ -96,3 +96,6 @@ details p {margin-top:10px;font-size:14px}
   #modes:has(button[value=observed]) {grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:520px){nav .gh{display:none}}
+
+
+@media(max-width:390px){header .wrap{flex-wrap:wrap;gap:4px;justify-content:center;padding:8px 0}header .brand{justify-content:center;width:100%}nav{gap:14px}}

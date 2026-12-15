@@ -118,6 +118,7 @@ function slide(){
   $("split").setAttribute("aria-valuetext",$("split").value+lang(" % a la izquierda","% on left"));
 }
 function render(){
+  $("localCompare").textContent=english?"Compare":"Comparar";
   const list=data[scene], item=list[pick];
   document.documentElement.lang=english?"en":"es";
   msg("home",lang("Restauración","Restoration"));

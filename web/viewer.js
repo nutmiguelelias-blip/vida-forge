@@ -96,7 +96,8 @@ function show() {
   $("insight").textContent = t(map ? mode + "Title" : "insight");
   $("note").textContent = t((map ? mode : scene) + "Note");
 }
-function render() {
+function render(){
+  $("localCompare").textContent=language?"Compare":"Comparar";
   const pair = scene === "pair";
   document.documentElement.lang = language ? "en" : "es";
   document.title = t("title") + " · V.I.D.A. Forge";
