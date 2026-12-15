@@ -61,6 +61,7 @@
     }
     ctx.putImageData(pixels,0,0);
   }
+  const rates=VIDARatePanel(paint);
   function preview(q){
     if(mode==="original")return source;
     if(mode==="recovered")return q.rgb;
@@ -131,6 +132,7 @@
     $("askLang").textContent=lang?"ES":"EN";
     if(!$("askMessage").hidden)$("askMessage").textContent=t("invalid");
     render();
+    rates.translate();
   }
   function setImage(img,isExample){
     const canvas=document.createElement("canvas");
@@ -148,6 +150,7 @@
     baseline=sim.ask("random",0);
     paint($("askLeft"),sim.initial);
     compute();
+    rates.load(rgb,sim,example,seed);
   }
   async function load(file){
     const serial=++request;

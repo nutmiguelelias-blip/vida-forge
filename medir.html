@@ -11,6 +11,8 @@
   <script defer src="web/medir.js"></script>
   <script defer src="web/ask-core.js"></script>
   <script defer src="web/ask-example.js"></script>
+  <script defer src="web/rates-core.js"></script>
+  <script defer src="web/rates-panel.js"></script>
   <script defer src="web/ask.js"></script>
 </head>
 <body>
@@ -25,6 +27,7 @@
   </div>
   <p id="intro" data-t="intro"></p>
   <a class="askJump" href="#preguntar" data-ask="jump">Probar una segunda lectura en una imagen ↓</a>
+  <a class="askJump rateJump" href="#pistas" data-rate="jump">Probar de 9 a 1 bit ↓</a>
   <div class="layout">
     <section>
       <div class="switches" id="choices">
@@ -66,8 +69,10 @@
     <button id="mix" data-t="mix"></button>
     <p data-t="bitsNote"></p>
   </section>
+  <div id="pistas">
   <div class="heading" id="preguntar">
-    <h2 data-ask="title">¿Dónde volverías a medir?</h2>
+    <h2 id="whereTitle" data-ask="title">¿Dónde volverías a medir?</h2>
+    <h2 id="bitsTitle" data-rate="title" hidden>¿Cuánto ayuda un bit?</h2>
     <div class="askSource">
       <button id="example72" data-ask="example" aria-pressed="true">Carta de 72 pares</button>
       <button id="localLoad" data-ask="photo">Usar mi foto</button>
@@ -76,9 +81,14 @@
       <img id="askChart" hidden alt="" width="256" height="256">
     </div>
   </div>
+  <nav class="rateTabs" aria-label="Experimento" id="rateTabs">
+    <a href="#preguntar" data-rate="position" aria-current="page">Dónde medir</a>
+    <a href="#pistas" data-rate="rates">De 9 a 1 bit</a>
+  </nav>
+  <p id="rateIntro" data-rate="intro" hidden></p>
   <p id="askIntro" data-ask="intro">La primera lectura mezcla cuatro píxeles. Decide dónde pedir otra pista y compara seis estrategias con el mismo presupuesto.</p>
   <div id="askMessage" role="alert" hidden></div>
-  <div class="layout askLab">
+  <div class="layout askLab" id="askLab">
     <section>
       <div class="switches" id="askViews" role="group" aria-label="Vista">
         <button value="recovered" data-ask="after" aria-pressed="true">Resultado</button>
@@ -115,6 +125,60 @@
         <a data-ask="proof" href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/ROBUST.md"></a>
       </details>
     </aside>
+  </div>
+
+  <div id="rateLab" class="layout askLab" hidden>
+    <section>
+      <div class="switches" id="rateViews" role="group" aria-label="Vista">
+        <button value="output" data-rate="output" aria-pressed="true">Resultado</button>
+        <button value="changed" data-rate="changed" aria-pressed="false">Cambios</button>
+        <button value="error" data-rate="error" aria-pressed="false">Error</button>
+        <button value="first" data-rate="first" aria-pressed="false">Sin pistas</button>
+        <button value="truth" data-rate="truth" aria-pressed="false">Original</button>
+      </div>
+      <div class="stage askStage">
+        <div class="sample"><h3><span>A</span><output id="rateLeftTitle"></output></h3>
+          <canvas id="rateLeft" width="256" height="256" role="img"></canvas></div>
+        <div class="sample"><h3><span>B</span><output id="rateRightTitle"></output></h3>
+          <canvas id="rateRight" width="256" height="256" role="img"></canvas></div>
+        <p id="rateLegend"></p>
+      </div>
+      <div class="controls">
+        <label for="rateBits" class="tools"><strong data-rate="budget">Bits por bloque</strong><output id="rateReadout">1 bit</output></label>
+        <input type="range" id="rateBits" min="1" max="9" step="1" value="1">
+        <div class="tools askStats"><div id="rateBlocks"></div><b id="rateCost"></b></div>
+        <p id="rateWire"></p>
+        <details id="rateSweep">
+          <summary data-rate="thresholds">¿Cuántos bits reducen el error un 20 %?</summary>
+          <p id="rateMinimum"></p>
+          <table id="rateSteps">
+            <thead><tr><th>Bits</th><th data-rate="field">Por bloque</th><th data-rate="sparse">Dispersa</th><th data-rate="group">Por grupos</th></tr></thead>
+            <tbody></tbody>
+          </table>
+          <p data-rate="chartNote"></p>
+        </details>
+        <div class="tools rateActions">
+          <button id="rateSwap" data-rate="swap" aria-pressed="false">Dos diagonales</button>
+          <button id="rateExport" data-rate="csv">Guardar tabla CSV</button>
+        </div>
+        <p id="rateLocal" data-rate="local"></p>
+      </div>
+    </section>
+    <aside>
+      <div class="meta" data-rate="choose">Elige una estrategia</div>
+      <h2 id="rateName"></h2>
+      <p id="rateWhy"></p>
+      <table id="rateScores">
+        <thead><tr><th data-rate="method">Método</th><th data-rate="mse">Error</th><th data-rate="bytes">Bytes extra</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <div class="reading" aria-live="polite" aria-atomic="true"><strong id="rateDiff"></strong><p id="rateResult"></p></div>
+      <details><summary data-rate="how">¿Qué estamos midiendo?</summary>
+        <p id="rateDetail"></p><p data-rate="note"></p>
+        <a data-rate="proof" href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/RATES.md"></a>
+      </details>
+    </aside>
+  </div>
   </div>
   <footer><span data-t="scope"></span> <a id="proof" href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/MEDICIONES.md" data-t="proof"></a></footer>
 </main>

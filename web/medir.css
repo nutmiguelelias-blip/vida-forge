@@ -108,3 +108,42 @@ footer a{color:var(--blue);text-decoration:underline}
 @media(max-width:365px){#askViews{grid-template-columns:1fr 1fr}#askViews button,#askViews button:nth-child(4){grid-column:auto}#askViews button:last-child{grid-column:1/-1}
  #askScores,#askScores button,#askScores thead th{font-size:12px}.askStage h3 span{display:none}
  .askSource button{padding-inline:7px;font-size:12px}#askScores button{padding:5px 2px}}
+
+/* El segundo modo mantiene el mismo panel de medición y la misma foto en memoria. */
+#pistas{scroll-margin-top:20px}
+#pistas [hidden]{display:none!important}
+.rateTabs{display:flex;flex-wrap:wrap;gap:22px;margin-bottom:14px;border-bottom:1px solid var(--line)}
+.rateTabs a{padding:7px 1px 10px;color:var(--gray);border-bottom:3px solid transparent}
+.rateTabs a[aria-current]{color:var(--blue);border-bottom-color:var(--blue)}
+#rateIntro{max-width:90ch;margin:0 0 19px}
+#rateLegend{grid-column:1/-1;margin:0;color:#dce4fb;text-align:center;font-size:14px}
+#rateViews button{font-size:14px;min-width:0}
+#rateBits{accent-color:var(--blue);width:100%;margin:10px 0;height:25px;cursor:pointer}
+#rateReadout{font:600 18px ui-monospace,Consolas,monospace;color:var(--blue)}
+.rateActions{margin-top:15px;gap:8px}
+#rateLocal{font-size:13px;margin:12px 0 0}
+#rateWhy{margin-top:8px}
+#rateScores{margin:16px 0;table-layout:fixed;font-size:14px}
+#rateScores th,#rateScores td{padding:4px 3px;text-align:right;font-weight:500;font-variant-numeric:tabular-nums}
+#rateScores th:first-child{width:42%;text-align:left}
+#rateScores th:last-child{width:29%}
+#rateScores tr.chosen td{font-weight:700}
+#rateScores button{width:100%;text-align:left;font-size:14px;min-height:35px;padding:7px 6px;border:none}
+#rateScores button:disabled{opacity:.65;cursor:default}
+#rateScores thead th{padding:6px 3px;color:var(--gray);font-weight:600}
+@media(max-width:930px){#rateViews{grid-template-columns:repeat(6,minmax(0,1fr))}#rateViews button,#rateViews button:last-child{grid-column:span 2}#rateViews button:nth-child(4){grid-column:2/span 2}}
+@media(max-width:540px){#rateLegend{font-size:12px}#rateIntro{font-size:15px}#rateViews button,#rateScores button,#rateScores{font-size:13px}
+ #rateScores th,#rateScores td{padding-inline:2px}.rateActions button{font-size:12px;padding-inline:7px}}
+@media(max-width:365px){#rateViews{grid-template-columns:1fr 1fr}#rateViews button,#rateViews button:nth-child(4){grid-column:auto}#rateViews button:last-child{grid-column:1/-1}
+ #rateScores,#rateScores button,#rateScores thead th{font-size:12px}#rateScores button{padding:5px 2px}}
+.rateJump{margin-left:20px}
+@media(max-width:580px){.rateJump{display:block;margin-left:0;margin-top:-12px}}
+#rateWire{font-size:13px;margin:6px 0 0}
+#rateSweep{margin-top:14px;font-size:14px;color:var(--ink)}
+#rateMinimum{font-weight:650;color:var(--blue);line-height:1.65}
+#rateSteps{margin:8px 0;font-size:14px;table-layout:fixed}
+#rateSteps th,#rateSteps td{padding:4px 2px;text-align:center}
+#rateSteps th:first-child{width:12%}
+#rateSteps button{width:100%;padding:5px 1px;border:0;font-size:14px;font-variant-numeric:tabular-nums}
+#rateSteps .firstPass{background:#e0f5ec;color:#075e49;font-weight:750}
+@media(max-width:410px){#rateSteps,#rateSteps button{font-size:12px}#rateBits{margin:6px auto}.rateActions button{flex:auto}}

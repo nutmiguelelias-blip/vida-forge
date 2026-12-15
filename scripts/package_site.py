@@ -11,7 +11,8 @@ ROOT = Path(__file__).resolve().parents[1]
 # Se conserva el orden de los scripts defer en cada página.
 PORTABLE = {
     "comparar.html": ("web/compare.css", ("web/compare.js",)),
-    "medir.html": ("web/medir.css", ("web/medir.js", "web/ask-core.js", "web/ask-example.js", "web/ask.js")),
+    "medir.html": ("web/medir.css", ("web/medir.js", "web/ask-core.js", "web/ask-example.js",
+                                       "web/rates-core.js", "web/rates-panel.js", "web/ask.js")),
     "ficha.html": ("web/ficha.css", ("web/vft.js", "web/ficha-example.js", "web/ficha.js")),
 }
 PAGES = ("index.html", "generacion.html", *PORTABLE)
@@ -29,13 +30,13 @@ GALLERY = {"books": 12595, "cafe": 12571, "clock": 12583, "poster": 12643, "shel
 HELP = """V.I.D.A. Forge
 ES · Extrae todo el ZIP y abre index.html con JavaScript activo. Prueba «Dos originales».
 Comparar, Medir y Ficha también se distribuyen como HTML individuales.
-En Medir puedes volver a medir una imagen. Los ejemplos funcionan sin conexión. En los archivos individuales, los enlaces a otras
+En Medir puedes decidir dónde volver a medir o probar las pistas de 9 a 1 bit. Los ejemplos funcionan sin conexión. En los archivos individuales, los enlaces a otras
 páginas abren el sitio en línea. GitHub y Ko-fi requieren conexión. El apoyo es voluntario.
 Consulta LICENSE para el código y docs/figures/README.md para las imágenes.
 
 EN · Extract the whole ZIP and open index.html with JavaScript enabled. Try “Two originals”.
 Compare, Measure and Ticket are also available as individual HTML downloads.
-In Measure, try measuring an image again. The examples work offline. In individual files, links to other pages open the online site.
+In Measure, try extra readings or clues from 9 bits down to 1. The examples work offline. In individual files, links to other pages open the online site.
 GitHub and Ko-fi require a connection. Support is optional.
 See LICENSE for code and docs/figures/README.md for image credits.
 """

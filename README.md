@@ -4,7 +4,9 @@
 
 **[Elige dónde medir otra vez](https://nutmiguelelias-blip.github.io/vida-forge/medir.html#preguntar)**. Compara seis estrategias en una estrella de 72 pares o en una foto tuya que se queda en el navegador. [Lee el ejemplo](docs/ASK.md) y [comprueba el límite matemático](docs/ROBUST.md).
 
-[Laboratorio interactivo](https://nutmiguelelias-blip.github.io/vida-forge/) · [Comparar dos imágenes](https://nutmiguelelias-blip.github.io/vida-forge/comparar.html) · [Descargar sin conexión](https://github.com/nutmiguelelias-blip/vida-forge/releases/download/v0.1.0/vida-forge-web.zip) · [English](#english)
+**[De 9 a 1 bit](https://nutmiguelelias-blip.github.io/vida-forge/medir.html#pistas)**. Prueba cuándo cae el error un 20 % en una imagen. [Consulta la tabla y el ejemplo de las dos diagonales](docs/BITS.md).
+
+[Laboratorio interactivo](https://nutmiguelelias-blip.github.io/vida-forge/) · [Comparar dos imágenes](https://nutmiguelelias-blip.github.io/vida-forge/comparar.html) · [Descargar sin conexión](https://github.com/nutmiguelelias-blip/vida-forge/releases/download/v0.2.0/vida-forge-web.zip) · [English](#english)
 
 [Abrir en Hugging Face](https://huggingface.co/spaces/Mikimouse2298/vida-forge) · [Ficha reversible](https://nutmiguelelias-blip.github.io/vida-forge/ficha.html) · [Mediciones](https://nutmiguelelias-blip.github.io/vida-forge/medir.html) · [Pruebas en Lean](formal/conexiones/GUIA.md)
 
@@ -66,9 +68,11 @@ python -m pytest -q
 
 **[What is lost when we protect a pixel?](docs/ARTICLE.en.md)** · [Illustrated paper in PDF](docs/ARTICLE.en.pdf) · [Spanish edition](docs/ARTICLE.md)
 
-[Offline ZIP and individual tools](https://github.com/nutmiguelelias-blip/vida-forge/releases/tag/v0.1.0) · [Model card](docs/MODEL_CARD.md#english) · [Run log](docs/RUNS.md#english) · [CPU notebook](notebooks/04_ventanas.ipynb)
+[Offline ZIP and individual tools](https://github.com/nutmiguelelias-blip/vida-forge/releases/tag/v0.2.0) · [Model card](docs/MODEL_CARD.md#english) · [Run log](docs/RUNS.md#english) · [CPU notebook](notebooks/04_ventanas.ipynb)
 
 [Choose where to measure again](https://nutmiguelelias-blip.github.io/vida-forge/medir.html#preguntar). Compare six strategies on a 72-pair star or a photo that stays in your browser. [See the teaching example](docs/ASK.md#english) and [the worst-case decision rule](docs/ROBUST.md#english).
+
+**[From 9 bits to 1](https://nutmiguelelias-blip.github.io/vida-forge/medir.html#pistas)**. Test whether a smaller message cuts the error on your own image. [Explore the table and the two-diagonal example](docs/BITS.md#english).
 
 [Open the lab](https://nutmiguelelias-blip.github.io/vida-forge/) and select EN. Compare a blurred chart and a downsampled one. Both look sharper after processing, yet an image can lose fidelity. Two distinct originals can even give the same measurement. The commands above train two CPU restorers on synthetic images, create a fresh challenge, lock predictions and grade them in a separate process. [Read the evaluation protocol](docs/PROTOCOL.md).
 
