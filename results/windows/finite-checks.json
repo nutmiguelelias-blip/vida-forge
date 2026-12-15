@@ -1,0 +1,29 @@
+{
+  "sensors": [
+    {
+      "maximum": 1,
+      "pair_reading_cases": 1792,
+      "loss_mismatches": 0,
+      "damage_mismatches": 0
+    },
+    {
+      "maximum": 2,
+      "pair_reading_cases": 72171,
+      "loss_mismatches": 0,
+      "damage_mismatches": 0
+    },
+    {
+      "maximum": 3,
+      "pair_reading_cases": 983040,
+      "loss_mismatches": 0,
+      "damage_mismatches": 0
+    }
+  ],
+  "assignments": {
+    "scenes": 200,
+    "seed": 602917,
+    "subsets": 6648,
+    "nonconstant": 200,
+    "mismatches": 0
+  }
+}
