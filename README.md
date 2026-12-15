@@ -4,7 +4,7 @@
 
 **[Elige dónde medir otra vez](https://nutmiguelelias-blip.github.io/vida-forge/medir.html#preguntar)**. Compara seis estrategias en una estrella de 72 pares o en una foto tuya que se queda en el navegador. [Lee el ejemplo](docs/ASK.md) y [comprueba el límite matemático](docs/ROBUST.md).
 
-[Laboratorio interactivo](https://nutmiguelelias-blip.github.io/vida-forge/) · [Comparar dos imágenes](https://nutmiguelelias-blip.github.io/vida-forge/comparar.html) · [English](#english)
+[Laboratorio interactivo](https://nutmiguelelias-blip.github.io/vida-forge/) · [Comparar dos imágenes](https://nutmiguelelias-blip.github.io/vida-forge/comparar.html) · [Descargar sin conexión](https://github.com/nutmiguelelias-blip/vida-forge/releases/download/v0.1.0/vida-forge-web.zip) · [English](#english)
 
 [Abrir en Hugging Face](https://huggingface.co/spaces/Mikimouse2298/vida-forge) · [Ficha reversible](https://nutmiguelelias-blip.github.io/vida-forge/ficha.html) · [Mediciones](https://nutmiguelelias-blip.github.io/vida-forge/medir.html) · [Pruebas en Lean](formal/conexiones/GUIA.md)
 
@@ -58,9 +58,11 @@ python -m scripts.summary --run ../lab/test1 --out ../lab/test1/public
 python -m pytest -q
 ```
 
-[Ficha de modelos](docs/MODEL_CARD.md) · [Cuaderno de cuatro píxeles](notebooks/04_ventanas.ipynb) · [Probar preferencias a ciegas](scripts/blind_review.py)
+[Ficha de modelos](docs/MODEL_CARD.md) · [Ejecuciones y fallos](docs/RUNS.md) · [Cuaderno de cuatro píxeles](notebooks/04_ventanas.ipynb) · [Probar preferencias a ciegas](scripts/blind_review.py)
 
 ## English
+
+[Offline ZIP and individual tools](https://github.com/nutmiguelelias-blip/vida-forge/releases/tag/v0.1.0) · [Model card](docs/MODEL_CARD.md#english) · [Run log](docs/RUNS.md#english) · [CPU notebook](notebooks/04_ventanas.ipynb)
 
 [Choose where to measure again](https://nutmiguelelias-blip.github.io/vida-forge/medir.html#preguntar). Compare six strategies on a 72-pair star or a photo that stays in your browser. [See the teaching example](docs/ASK.md#english) and [the worst-case decision rule](docs/ROBUST.md#english).
 
