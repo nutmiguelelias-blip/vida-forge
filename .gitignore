@@ -58,3 +58,9 @@ Thumbs.db
 *.png
 !web/demo/*.png
 !docs/figures/*.png
+*.vft
+*.vfi
+.vft-*
+*.olean
+*.ilean
+*.trace

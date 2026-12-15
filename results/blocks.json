@@ -1,0 +1,152 @@
+{
+  "exhaustive": {
+    "1": {
+      "S": {
+        "measurements": 5,
+        "maximum": 6
+      },
+      "R": {
+        "measurements": 9,
+        "maximum": 4
+      },
+      "C": {
+        "measurements": 15,
+        "maximum": 2
+      },
+      "D": {
+        "measurements": 16,
+        "maximum": 1
+      },
+      "Q": {
+        "measurements": 2,
+        "maximum": 15
+      }
+    },
+    "2": {
+      "S": {
+        "measurements": 9,
+        "maximum": 19
+      },
+      "R": {
+        "measurements": 25,
+        "maximum": 9
+      },
+      "C": {
+        "measurements": 65,
+        "maximum": 3
+      },
+      "D": {
+        "measurements": 81,
+        "maximum": 1
+      },
+      "Q": {
+        "measurements": 3,
+        "maximum": 49
+      }
+    },
+    "3": {
+      "S": {
+        "measurements": 13,
+        "maximum": 44
+      },
+      "R": {
+        "measurements": 49,
+        "maximum": 16
+      },
+      "C": {
+        "measurements": 175,
+        "maximum": 4
+      },
+      "D": {
+        "measurements": 256,
+        "maximum": 1
+      },
+      "Q": {
+        "measurements": 4,
+        "maximum": 155
+      }
+    },
+    "7": {
+      "S": {
+        "measurements": 29,
+        "maximum": 344
+      },
+      "R": {
+        "measurements": 225,
+        "maximum": 64
+      },
+      "C": {
+        "measurements": 1695,
+        "maximum": 8
+      },
+      "D": {
+        "measurements": 4096,
+        "maximum": 1
+      },
+      "Q": {
+        "measurements": 8,
+        "maximum": 1331
+      }
+    }
+  },
+  "worst_8bit": {
+    "S": {
+      "signatures": [
+        510
+      ],
+      "maximum": 11184896,
+      "separate_bits": 1536,
+      "joint_bits": 1499,
+      "public_bits": 640,
+      "total_bits": 2139,
+      "original_bits": 2048
+    },
+    "Q": {
+      "signatures": [
+        127
+      ],
+      "maximum": 44738051,
+      "separate_bits": 1664,
+      "joint_bits": 1627,
+      "public_bits": 512,
+      "total_bits": 2139,
+      "original_bits": 2048
+    }
+  },
+  "sample_C": {
+    "seed": 4751001,
+    "lots": 1024,
+    "blocks_per_lot": 64,
+    "errors": 0,
+    "independent_bits": {
+      "mean": 443.7119140625,
+      "standard_error": 0.2530401028998694,
+      "minimum": 414,
+      "maximum": 466
+    },
+    "joint_bits": {
+      "mean": 412.5458984375,
+      "standard_error": 0.23818104023228628,
+      "minimum": 387,
+      "maximum": 433
+    },
+    "saving_bits": {
+      "mean": 31.166015625,
+      "standard_error": 0.07321787918341506,
+      "minimum": 23,
+      "maximum": 38
+    },
+    "joint_bytes": {
+      "mean": 51.9951171875,
+      "standard_error": 0.031157849009195954,
+      "minimum": 49,
+      "maximum": 55
+    }
+  },
+  "binary_64": {
+    "possibilities": 63340286662973277706162286946811886609896461828096,
+    "independent_bits": 192,
+    "joint_bits": 166,
+    "byte_aligned_size": 21
+  }
+}

@@ -1,0 +1,15 @@
+'MeasuredBlock.block_digit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeasuredBlock.digit_block' depends on axioms: [propext, Quot.sound]
+'MeasuredBlock.code_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeasuredBlock.expand_ok' depends on axioms: [propext, Quot.sound]
+'MeasuredBlock.exactMinimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeasuredBlock.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeasuredBlock.compatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeasuredBlock.exactC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeasuredBlock.exactD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeasuredBlock.impossibleWithoutIndex' does not depend on any axioms
+'MeasuredBlock.radixStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MeasuredBlock.radixInverse' depends on axioms: [propext]
+'MeasuredBlock.capacity' depends on axioms: [propext, Quot.sound]
+'MeasuredBlock.need166' depends on axioms: [propext, Quot.sound]
+'MeasuredBlock.enough166' does not depend on any axioms
