@@ -14,9 +14,12 @@
     "Excepcion": "21ffc91172a2db882ac0f84a45142880c7b13f32b86fa39f7cd27b5cb9ed185b",
     "Rescate": "1a51c2f8556efaf133e31131599bbcc2d4dd4c643ec1ae3ff2fff5b70c4ec259",
     "Consultas": "d557aef67f917a9840a46e0a8eca223e5f5b188ea035b606edae535855425426",
-    "Canales": "565c268cb1da40beb537b2063a3a5012f253eb87a17ab21302e9ca75065f6b39"
+    "Canales": "565c268cb1da40beb537b2063a3a5012f253eb87a17ab21302e9ca75065f6b39",
+    "Anchura": "f6a31e03426095c3110ca431e7db70ced3837d67eecdcb67965ee6390841b76e",
+    "Niveles": "5ddac605d1ae4600b45dbe3b0e1b00c8a7a41f78ee751373324e806a963b2a00",
+    "Inversor": "23ede6ce813d76e6b5e52226b3419ef9f64ee8fe386de9e4ccf55df4ce3aaddb"
   },
   "toolchain": "Lean 4.36.0",
-  "theorems": 108,
+  "theorems": 133,
   "warnings": []
 }

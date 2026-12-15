@@ -12,6 +12,9 @@ import Excepcion
 import Rescate
 import Consultas
 import Canales
+import Anchura
+import Niveles
+import Inversor
 
 #print axioms Vida.capacidad
 #print axioms Vida.minimo
@@ -121,3 +124,28 @@ import Canales
 #print axioms Vida.mismaCantidad
 #print axioms Vida.cuentaBloques
 #print axioms Vida.firmasC
+#print axioms Vida.dos_a_campos
+#print axioms Vida.uno_a_campos
+#print axioms Vida.sumaBloque
+#print axioms Vida.tres_sumas
+#print axioms Vida.embudo_niveles
+#print axioms Vida.embudo_bruto
+#print axioms Vida.en_el_pico
+#print axioms Vida.coste_central
+#print axioms Vida.suma_diez
+#print axioms Vida.diez_necesarios
+#print axioms Vida.formato34
+#print axioms Vida.formato36
+#print axioms Vida.formato37
+#print axioms Vida.margen
+#print axioms Vida.topes_exactos
+#print axioms Vida.tramo_cabe
+#print axioms Vida.separa_tramos
+#print axioms Vida.agenda
+#print axioms Vida.minimo_niveles
+#print axioms Vida.exacto_100662528
+#print axioms Vida.dos_candidatos
+#print axioms Vida.acierto
+#print axioms Vida.valido_inversor
+#print axioms Vida.inversor_correcto
+#print axioms Vida.recuperar_todo
