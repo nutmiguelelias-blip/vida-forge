@@ -2,6 +2,8 @@
 
 **¿Cómo saber si una imagen recupera detalle o lo inventa?** Arrastra el separador en el [laboratorio interactivo](https://nutmiguelelias-blip.github.io/vida-forge/). Mira la misma carta con desenfoque y con reducción a la mitad. Después abre el caso de dos originales con una misma medición.
 
+[Abrir en Hugging Face](https://huggingface.co/spaces/Mikimouse2298/vida-forge) · [Ficha reversible](https://nutmiguelelias-blip.github.io/vida-forge/ficha.html) · [Mediciones](https://nutmiguelelias-blip.github.io/vida-forge/medir.html) · [Pruebas en Lean](formal/conexiones/GUIA.md)
+
 [Guía del visor · ES / EN](docs/VIEWER.md) · [Protocolo](docs/PROTOCOL.md) · [Datos](docs/DATA.md) · [Antecedentes](docs/ANTECEDENTES.md) · [Related work](docs/RELATED_WORK.md)
 
 Proyecto experimental independiente. Incluye un [evaluador](docs/EVALUATOR.md), [restauradores clásicos](docs/RESTORE.md), una red pequeña, un [selector de correcciones](docs/CORRECT.md) y [pruebas procedurales](docs/PATTERNS.md). La generación con [FLUX.2 Klein](docs/FLUX.md) y los [adaptadores LoRA](docs/LORA.md) son módulos opcionales.
