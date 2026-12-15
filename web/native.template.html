@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-##KEY##'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>La estrella de 72 pares · V.I.D.A. Forge</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#11243f;background:#f4f6fb;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1050px,94%);margin:auto;padding:18px 0 26px}
+header,.row,.steps{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{border-bottom:1px solid #ced6e5;padding-bottom:16px}
+a{color:#2140c5;text-underline-offset:3px}
+.brand{font-weight:730;text-decoration:none;font-size:20px;letter-spacing:-.03em;color:#102141}
+.brand b{color:#234adc}
+button,select{border:1px solid #b7c4d8;border-radius:8px;padding:9px 12px;background:white;font:620 15px system-ui;color:#12223f;min-height:42px;cursor:pointer}
+button:hover,select:hover{background:#edf4ff}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #9e5208;outline-offset:2px}
+h1{font-size:clamp(29px,3vw,42px);line-height:1.16;letter-spacing:-.04em;margin:24px 0 12px}
+p{margin:5px 0 16px;color:#405675;max-width:88ch}
+label{display:grid;gap:4px;font-size:13px;font-weight:680;color:#455973}
+.row{align-items:end;margin:18px 0}
+.row label:first-child{flex:1}
+select,label{min-width:0;max-width:100%}
+.box{padding:22px 28px;background:white;border:1px solid #d4dcea;border-radius:15px}
+.frames{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:16px 0 10px}
+figure{margin:0;min-width:0;text-align:center}
+img,canvas{border:0;outline:1px solid #cbd5e6;width:256px;height:auto;max-width:100%;margin:auto;display:block;image-rendering:pixelated}
+figcaption{margin:13px 0 0;font-weight:680}
+figure span{font-size:14px;color:#475b77;display:block}
+.note{font-size:14px;background:#f0f4ff;border-left:3px solid #2750ca;padding:12px 15px;margin:18px 0;max-width:none}
+h2{font-size:21px;letter-spacing:-.02em;line-height:1.28;margin:0 0 10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+td,th{padding:9px;text-align:left;border-bottom:1px solid #dbe2ed}
+thead{color:#455a76}
+.pass{color:#006857;font-weight:650}
+.fail{color:#a43117;font-weight:650}
+#selection{font:620 13px system-ui;color:#2f49a9}
+#foot{font-size:13px;max-width:none;margin-top:19px}
+.wide{overflow:auto}
+#read{margin:22px 0 0;font-size:14px}
+@media(max-width:735px){
+ .frames{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 10px}
+ figure:last-child{grid-column:1/-1}
+ figure:last-child canvas{width:min(245px,65%)}
+ .row{display:grid;grid-template-columns:1fr 1fr}
+ .row label:first-child{grid-column:1/-1}
+ .box{padding:17px 14px}
+ td,th{padding:8px 4px;font-size:13px}
+ .row label{display:block}
+ .row select{width:100%;margin-top:5px;font-size:14px}
+ .row #index{grid-column:1/-1}
+ #step{font-size:14px}
+ .steps{justify-content:flex-end;gap:6px}
+ h2{font-size:18px}
+ p{font-size:15px}
+ main{max-width:550px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><a class="brand" href="https://nutmiguelelias-blip.github.io/vida-forge/">V.I.D.A. <b>Forge</b></a><button id="lang" lang="en">English</button></header>
+<h1 data-en="Can it draw all 72 pairs?">¿Puede dibujar los 72 pares?</h1>
+<p data-en="One prompt, six seeds and five versions. The model was asked for a random grid, a 72-pair star with a cross, VIDA42, a slanted edge and diagonal stripes. No secret grid was provided.">Una instrucción, seis semillas y cinco versiones. Pedimos una matriz aleatoria, una estrella de 72 pares con cruz, la palabra VIDA42, un borde inclinado y franjas diagonales. El modelo no recibió una clave secreta de la matriz.</p>
+<div class="row">
+<label><span data-en="Model or variant">Modelo o variante</span><select id="model"></select></label>
+<label><span data-en="Seed">Semilla</span><select id="seed"></select></label>
+<div class="steps"><button id="prev" aria-label="Anterior">←</button><span id="step"></span><button id="next" aria-label="Siguiente">→</button></div>
+</div>
+<div class="box">
+<div class="line" aria-live="polite"><h2 id="case"></h2><span id="selection"></span></div>
+<div class="frames">
+<figure><img id="before" width="256" height="256" alt="Original"><figcaption data-en="Native result">Salida nativa</figcaption><span id="first"></span></figure>
+<figure><img id="after" width="256" height="256" alt="Edición"><figcaption data-en="Redrawn by code">Redibujo por código</figcaption><span id="last"></span></figure>
+<figure><canvas id="diff" width="256" height="256"></canvas><figcaption data-en="Absolute change">Cambio absoluto</figcaption><span id="fraction"></span></figure>
+</div>
+<p id="explain" class="note"></p>
+<div class="wide"><table><thead><tr><th data-en="Reader">Lector</th><th data-en="Native">Nativa</th><th data-en="Redrawn">Redibujo</th></tr></thead><tbody id="checks"></tbody></table></div>
+<p id="read"></p>
+</div>
+<p id="foot" data-en="Black Forest Labs developed both Klein variants. Tiny-SD is by Segmind. The adapted output layers and the addressed redraw are experiments by Forge. Miguel coordinated the work with help from AI models.">Black Forest Labs desarrolló ambas variantes de Klein. Tiny-SD es de Segmind. Las capas de salida adaptadas y el redibujo por zonas son experimentos de Forge. Miguel coordinó el trabajo con ayuda de modelos de IA.</p>
+<a data-en="Reader rules and known failures" href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/WINDOW-READERS.md">Criterios de lectura y fallos conocidos</a>
+</main>
+<script>##CODE##</script>
+</body>
+</html>
