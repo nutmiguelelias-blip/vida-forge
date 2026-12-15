@@ -76,8 +76,8 @@ Código original y patrones propios bajo [MIT](LICENSE). Las licencias de imáge
 
 ## Apoyo voluntario
 
-Si VIDA te sirvió, [invítame un café de **50 MXN** en Ko-fi](https://ko-fi.com/01393067). ¡Que si no, me muero de hambre! JAJAJAJ 😄 La aportación es voluntaria. La herramienta sigue siendo gratuita.
+Si VIDA te sirvió, [invítame un café de **3 USD** o apoya el proyecto con **7 USD**](https://ko-fi.com/01393067). Si hoy no puedes, disfruta la herramienta igual. Es gratis.
 
 ## Optional support
 
-If VIDA helped you, [buy me a **3 USD** coffee or support the project with **7 USD** on Ko-fi](https://ko-fi.com/01393067). Otherwise I might just starve! 😂 Giving is optional. The tool is always free.
+If VIDA helped you, [buy me a **3 USD** coffee or support the project with **7 USD**](https://ko-fi.com/01393067). If you can’t contribute today, enjoy the tool just the same. It’s free.
