@@ -1,0 +1,90 @@
+{
+  "protocol": "G34-known",
+  "calibration": "e63de168b7d5d22987a4876866a7585c88e072702b25ecd68c98d7d85c8df572",
+  "scenes": {
+    "gb82-bulb": {
+      "matched": {
+        "wave": 5902486,
+        "classic": 6818288,
+        "pair": 5621966,
+        "sign": 7808176,
+        "edge": 3313167,
+        "v99": 12007593,
+        "oracle": 5007297,
+        "ctx_edge": 1372527,
+        "mean": 26974371,
+        "prior": 12225375,
+        "group": 9705300,
+        "ctx_group": 9650748,
+        "extra_wave": 5935986,
+        "extra_direct": 6775089
+      },
+      "packets": 80,
+      "images": 86,
+      "output_fingerprint": "ae07ac1c6a2381c491d22d55a22e443c310927883e5dbd13db3015c20ac7dbc3"
+    },
+    "gb82-dog": {
+      "matched": {
+        "wave": 10863346,
+        "classic": 11147750,
+        "pair": 11316327,
+        "sign": 13895505,
+        "edge": 13676523,
+        "v99": 17075242,
+        "oracle": 10036656,
+        "ctx_edge": 8637924,
+        "mean": 31176141,
+        "prior": 16243332,
+        "group": 17618346,
+        "ctx_group": 13808316,
+        "extra_wave": 10847520,
+        "extra_direct": 11139853
+      },
+      "packets": 80,
+      "images": 86,
+      "output_fingerprint": "8005ef6ded2337c4e1496c83a5571407ef8bd76b4841896088ba51ae3cd245f7"
+    },
+    "gb82-flowers": {
+      "matched": {
+        "wave": 70081427,
+        "classic": 70354629,
+        "pair": 79629808,
+        "sign": 74790525,
+        "edge": 99075738,
+        "v99": 76178606,
+        "oracle": 69018363,
+        "ctx_edge": 78149478,
+        "mean": 153549999,
+        "prior": 115846569,
+        "group": 97414056,
+        "ctx_group": 81452355,
+        "extra_wave": 69950159,
+        "extra_direct": 70235284
+      },
+      "packets": 80,
+      "images": 86,
+      "output_fingerprint": "df09905a16f2c35c1c4ccda74c4ef4d198a82fc18da26a0eb2e9a41e68e10498"
+    },
+    "gb82-grass": {
+      "matched": {
+        "wave": 69362003,
+        "classic": 69585861,
+        "pair": 78160822,
+        "sign": 74073236,
+        "edge": 99803181,
+        "v99": 72727940,
+        "oracle": 68553846,
+        "ctx_edge": 87270216,
+        "mean": 126606798,
+        "prior": 108895926,
+        "group": 84836199,
+        "ctx_group": 77332755,
+        "extra_wave": 69087608,
+        "extra_direct": 69670238
+      },
+      "packets": 80,
+      "images": 86,
+      "output_fingerprint": "5cf3844e630436a7f4434a1994a3817dd262b299ce9250ba24cc2435e68943fd"
+    }
+  }
+}
