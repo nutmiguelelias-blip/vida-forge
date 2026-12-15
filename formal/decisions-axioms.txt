@@ -22,3 +22,13 @@ SmallChannel.lean 8d9d294a18f46af942159464d74364076d0f1cf1ff335ae8d0664de1772a88
 'Vida.SmallChannel.cota_rgb' depends on axioms: [propext, Quot.sound]
 'Vida.SmallChannel.alcanza_rgb' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Vida.SmallChannel.garantia' depends on axioms: [propext, Quot.sound]
+Mask16.lean 4b834d8edbfea47b491805787660f31cef497ac557ddc71ed4e1ca2338531276
+'Vida.Mask16.recupera_palabra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Mask16.cobertura' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Mask16.prefijo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Mask16.tabla' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Mask16.empaqueta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Mask16.ida' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Mask16.vuelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Mask16.cardinalidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Mask16.protege' depends on axioms: [propext, Classical.choice, Quot.sound]

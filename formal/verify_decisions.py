@@ -8,7 +8,7 @@ import os
 import re
 
 ROOT=Path(__file__).resolve().parent
-MODULES={"CertifiedChange":5,"CutWitness":5,"AskLargest":3,"SmallChannel":6}
+MODULES={"CertifiedChange":5,"CutWitness":5,"AskLargest":3,"SmallChannel":6,"Mask16":9}
 
 
 def check(lean):
