@@ -1,4 +1,4 @@
-"""Comprobación secuencial de los dos certificados de decisión en Lean Core."""
+"""Comprobación secuencial de los certificados de decisión en Lean Core."""
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from hashlib import sha256
@@ -8,7 +8,7 @@ import os
 import re
 
 ROOT=Path(__file__).resolve().parent
-MODULES={"CertifiedChange":5,"CutWitness":5,"AskLargest":3}
+MODULES={"CertifiedChange":5,"CutWitness":5,"AskLargest":3,"SmallChannel":6}
 
 
 def check(lean):

@@ -15,3 +15,10 @@ AskLargest.lean 623238004f78fdffe5ad2edc9156ecb1547c37de5556a10e35b0c6f6a0c3c636
 'AskLargest.exactWorst' depends on axioms: [propext, Quot.sound]
 'AskLargest.charged' depends on axioms: [propext, Quot.sound]
 'AskLargest.minimax' depends on axioms: [propext, Quot.sound]
+SmallChannel.lean 8d9d294a18f46af942159464d74364076d0f1cf1ff335ae8d0664de1772a88ee
+'Vida.SmallChannel.recuperar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SmallChannel.capacidad' depends on axioms: [propext, Quot.sound]
+'Vida.SmallChannel.caben_170' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SmallChannel.cota_rgb' depends on axioms: [propext, Quot.sound]
+'Vida.SmallChannel.alcanza_rgb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SmallChannel.garantia' depends on axioms: [propext, Quot.sound]
