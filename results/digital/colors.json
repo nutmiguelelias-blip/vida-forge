@@ -1,0 +1,56 @@
+{
+  "scope": "artificial known color rotations",
+  "cases": {
+    "red_green": {
+      "mode": 3,
+      "axis": 1,
+      "step": 107,
+      "shift": 0.0,
+      "cap": 1,
+      "used": 14272,
+      "entries": 14272,
+      "offers": 116,
+      "decoded": 3,
+      "header_crc": 64,
+      "extra_bytes": 2048,
+      "mse": 3027.921875,
+      "edge": 3840.1041666666665,
+      "gain": 21.150006781500068,
+      "prior": 4266.666666666667
+    },
+    "red_blue": {
+      "mode": 3,
+      "axis": 2,
+      "step": 107,
+      "shift": 0.0,
+      "cap": 1,
+      "used": 14272,
+      "entries": 14272,
+      "offers": 116,
+      "decoded": 3,
+      "header_crc": 64,
+      "extra_bytes": 2048,
+      "mse": 3027.921875,
+      "edge": 3840.1041666666665,
+      "gain": 21.150006781500068,
+      "prior": 4266.666666666667
+    },
+    "green_blue": {
+      "mode": 3,
+      "axis": 3,
+      "step": 107,
+      "shift": 0.0,
+      "cap": 1,
+      "used": 14272,
+      "entries": 14272,
+      "offers": 116,
+      "decoded": 3,
+      "header_crc": 64,
+      "extra_bytes": 2048,
+      "mse": 3027.921875,
+      "edge": 3840.1041666666665,
+      "gain": 21.150006781500068,
+      "prior": 4266.666666666667
+    }
+  }
+}

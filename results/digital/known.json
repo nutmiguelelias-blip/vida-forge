@@ -1,0 +1,1371 @@
+{
+  "protocol": "G35-known",
+  "installed": {
+    "jpeg": "8.0",
+    "webp": "1.6.0"
+  },
+  "cohorts": {
+    "practice": {
+      "n": 4,
+      "mse": {
+        "classic": 66.92951117621527,
+        "ctxedge": 74.35698827107748,
+        "edge": 91.49704360961914,
+        "full": 53.320105234781906,
+        "gray": 53.320105234781906,
+        "ideal": 64.68716176350912,
+        "initial": 79.02983347574869,
+        "jpeg": 70.98882166544597,
+        "one": 53.39179102579753,
+        "prior": 107.32489776611328,
+        "raster": 65.1151491800944,
+        "sort": 61.74741617838541,
+        "wave": 66.21011606852213,
+        "webp": 59.929411570231125
+      },
+      "reduction": {
+        "classic": 20.333938948996444,
+        "ctxedge": 28.291736291958262,
+        "edge": 41.72477805700781,
+        "full": 0.0,
+        "gray": 0.0,
+        "ideal": 17.572353182358242,
+        "initial": 32.53167457180096,
+        "jpeg": 24.889434725276423,
+        "one": 0.1342636941716158,
+        "prior": 50.31897877882985,
+        "raster": 18.114131801633384,
+        "sort": 13.648038193626425,
+        "wave": 19.468340488030712,
+        "webp": 11.028485283396767
+      }
+    },
+    "other_known": {
+      "n": 16,
+      "mse": {
+        "classic": 44.22218237982855,
+        "ctxedge": 48.67332426706949,
+        "edge": 64.6345141728719,
+        "full": 33.94279670715332,
+        "ideal": 42.176614443461105,
+        "one": 34.0861078898112,
+        "prior": 76.28157170613606,
+        "wave": 43.63585535685222
+      },
+      "reduction": {
+        "classic": 23.244862916046536,
+        "ctxedge": 30.264067190254107,
+        "edge": 47.485028484364115,
+        "full": 0.0,
+        "ideal": 19.52223488052945,
+        "one": 0.42043868170915455,
+        "prior": 55.50328087376971,
+        "wave": 22.213518150221798
+      }
+    },
+    "known": {
+      "n": 20,
+      "mse": {
+        "classic": 48.7636481391059,
+        "ctxedge": 53.81005706787109,
+        "edge": 70.00702006022136,
+        "full": 37.81825841267904,
+        "ideal": 46.678723907470705,
+        "one": 37.947244517008464,
+        "prior": 82.49023691813152,
+        "wave": 48.15070749918619
+      },
+      "reduction": {
+        "classic": 22.44579752360493,
+        "ctxedge": 29.71897731872214,
+        "edge": 45.9793341008558,
+        "full": 0.0,
+        "ideal": 18.98180745548099,
+        "one": 0.33990901308158916,
+        "prior": 54.15426137009128,
+        "wave": 21.458561302929514
+      }
+    },
+    "illustration": {
+      "n": 1,
+      "mse": {
+        "classic": 6.4773610432942705,
+        "ctxedge": 1.5890655517578125,
+        "edge": 1.8392791748046875,
+        "full": 1.4608103434244792,
+        "ideal": 6.31463623046875,
+        "one": 1.4863332112630208,
+        "prior": 15.637502034505209,
+        "wave": 6.407101101345486
+      },
+      "reduction": {
+        "classic": 77.44744605618683,
+        "ctxedge": 8.071108721188896,
+        "edge": 20.577019332608806,
+        "full": 0.0,
+        "ideal": 76.866278751325,
+        "one": 1.7171699888784229,
+        "prior": 90.65828838774183,
+        "wave": 77.20013590674088
+      }
+    }
+  },
+  "items": {
+    "gb82-flowers": {
+      "metrics": {
+        "edge": 167.97508748372397,
+        "ctxedge": 132.49626668294272,
+        "wave": 118.81752353244357,
+        "classic": 119.28071594238281,
+        "ideal": 117.01518249511719,
+        "prior": 196.40870666503906,
+        "initial": 145.79041544596353,
+        "raster": 120.54013061523438,
+        "sort": 114.59573872884114,
+        "one": 99.39022827148438,
+        "gray": 99.39022827148438,
+        "full": 99.39022827148438,
+        "jpeg": 136.51915486653647,
+        "webp": 117.82794698079427
+      },
+      "records": {
+        "initial": {
+          "seconds": 2.7741061999986414,
+          "sha256": "804ef25ff4f5b0f8f94422535a5d988ac42c3dd16e03e44bf254eabefd90b7da",
+          "step": 47,
+          "compressed": 1732,
+          "extra_bytes": 2048,
+          "entries": 1047
+        },
+        "raster": {
+          "seconds": 0.42468759999610484,
+          "sha256": "0c587c963a43019dc6de236a2fbc92c47bb3d37af8b075cb0367bee0939fa0e4",
+          "mode": 2,
+          "axis": 0,
+          "step": 145,
+          "shift": 0.0,
+          "cap": 255,
+          "used": 14176,
+          "entries": 2046,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "sort": {
+          "seconds": 0.4957653999881586,
+          "sha256": "e2e2e711e054d008e7f52b11385de0da30e7ffbdfac709966deaf398b2790900",
+          "mode": 1,
+          "axis": 0,
+          "step": 135,
+          "shift": 0.0,
+          "cap": 255,
+          "used": 14108,
+          "entries": 2427,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "one": {
+          "seconds": 0.4461931999976514,
+          "sha256": "024b8cdf39fd9884f801c186213e593adc2af9dbc7dd9d671393383f6fe561e3",
+          "mode": 1,
+          "axis": 0,
+          "step": 93,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 14127,
+          "entries": 2554,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "gray": {
+          "seconds": 0.9099812999920687,
+          "sha256": "024b8cdf39fd9884f801c186213e593adc2af9dbc7dd9d671393383f6fe561e3",
+          "mode": 1,
+          "axis": 0,
+          "step": 93,
+          "shift": 0.06,
+          "cap": 3,
+          "used": 14127,
+          "entries": 2554,
+          "offers": 28,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 2.2303486000018893,
+          "sha256": "024b8cdf39fd9884f801c186213e593adc2af9dbc7dd9d671393383f6fe561e3",
+          "mode": 1,
+          "axis": 0,
+          "step": 93,
+          "shift": 0.06,
+          "cap": 3,
+          "used": 14127,
+          "entries": 2554,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "jpeg": {
+          "seconds": 6.327815600001486,
+          "sha256": "34abcd257167798cd0c99f5a98a5a45e17d6981acff5e42106a8466938bca67d",
+          "factor": 1,
+          "quality": 21,
+          "tried": 400,
+          "admissible": 73,
+          "decoded": 73,
+          "extra_bytes": 2048,
+          "header_crc": 64,
+          "used": 14240
+        },
+        "webp": {
+          "seconds": 17.195417499999166,
+          "sha256": "108978c57ff53ce38fb7aa3465cd0aba78c288d8bdbe90a2a7a5d568aab460b0",
+          "factor": 0,
+          "quality": 34,
+          "tried": 404,
+          "admissible": 45,
+          "decoded": 45,
+          "extra_bytes": 2048,
+          "header_crc": 64,
+          "used": 14032
+        }
+      }
+    },
+    "gb82-grass": {
+      "metrics": {
+        "edge": 169.20840962727866,
+        "ctxedge": 147.95975748697916,
+        "wave": 117.59779696994357,
+        "classic": 117.97733052571614,
+        "ideal": 116.22763061523438,
+        "prior": 184.62444051106772,
+        "initial": 147.5327606201172,
+        "raster": 121.49774678548177,
+        "sort": 116.83423360188802,
+        "one": 99.824951171875,
+        "gray": 99.824951171875,
+        "full": 99.824951171875,
+        "jpeg": 124.10745747884114,
+        "webp": 105.15183512369792
+      },
+      "records": {
+        "initial": {
+          "seconds": 4.4699873000063235,
+          "sha256": "3647149d70f26e42c1e8913763a380f2e311ca350a842b71f6d4ad16d701331d",
+          "step": 46,
+          "compressed": 1703,
+          "extra_bytes": 2048,
+          "entries": 1023
+        },
+        "raster": {
+          "seconds": 0.6809603000001516,
+          "sha256": "4077bccee10c8802fd1ca6c23c6ceadb47dcaa3734359cf59f85a99e192dc8d7",
+          "mode": 2,
+          "axis": 0,
+          "step": 145,
+          "shift": 0.0,
+          "cap": 255,
+          "used": 14212,
+          "entries": 2109,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "sort": {
+          "seconds": 0.7878548000007868,
+          "sha256": "c24c5f989cfa0c856af0b08f0831c57752a69ad82d0eea91fd21e56d086d21fb",
+          "mode": 1,
+          "axis": 0,
+          "step": 138,
+          "shift": 0.0,
+          "cap": 255,
+          "used": 14147,
+          "entries": 2393,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "one": {
+          "seconds": 0.8593387000000803,
+          "sha256": "2fb24cae411eb283c380dce1dddb74983acee4584231b5d738ddbc81f4ca2074",
+          "mode": 1,
+          "axis": 0,
+          "step": 92,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 14215,
+          "entries": 2595,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "gray": {
+          "seconds": 1.892806700008805,
+          "sha256": "2fb24cae411eb283c380dce1dddb74983acee4584231b5d738ddbc81f4ca2074",
+          "mode": 1,
+          "axis": 0,
+          "step": 92,
+          "shift": 0.06,
+          "cap": 3,
+          "used": 14215,
+          "entries": 2595,
+          "offers": 28,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 3.8831616999959806,
+          "sha256": "2fb24cae411eb283c380dce1dddb74983acee4584231b5d738ddbc81f4ca2074",
+          "mode": 1,
+          "axis": 0,
+          "step": 92,
+          "shift": 0.06,
+          "cap": 3,
+          "used": 14215,
+          "entries": 2595,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "jpeg": {
+          "seconds": 8.676873400007025,
+          "sha256": "fb60e1cfb9b68ec58f2ce279862575798f8cade1d17cb29f9d48803dff8be571",
+          "factor": 2,
+          "quality": 10,
+          "tried": 400,
+          "admissible": 70,
+          "decoded": 70,
+          "extra_bytes": 2048,
+          "header_crc": 64,
+          "used": 13792
+        },
+        "webp": {
+          "seconds": 15.128830199988442,
+          "sha256": "1d09a192f69807b5885fd44ff706082460902692bfed53f9fdc664e7a5aeb287",
+          "factor": 0,
+          "quality": 33,
+          "tried": 404,
+          "admissible": 43,
+          "decoded": 43,
+          "extra_bytes": 2048,
+          "header_crc": 64,
+          "used": 14192
+        }
+      }
+    },
+    "gb82-sand": {
+      "metrics": {
+        "edge": 214.61351521809897,
+        "ctxedge": 197.2028350830078,
+        "wave": 175.97259521484375,
+        "classic": 176.48435974121094,
+        "ideal": 174.49076334635416,
+        "prior": 236.49220275878906,
+        "one": 162.74441528320312,
+        "full": 162.74441528320312
+      },
+      "records": {
+        "one": {
+          "seconds": 0.39536470000166446,
+          "sha256": "d1d34e8247c3ea5bd422e72a5376a324a08e0aaf7a85e5e255a49eb3cfc080fa",
+          "mode": 1,
+          "axis": 0,
+          "step": 95,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 14167,
+          "entries": 2378,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 1.7807355999975698,
+          "sha256": "d1d34e8247c3ea5bd422e72a5376a324a08e0aaf7a85e5e255a49eb3cfc080fa",
+          "mode": 1,
+          "axis": 0,
+          "step": 95,
+          "shift": 0.06,
+          "cap": 3,
+          "used": 14167,
+          "entries": 2378,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "gb82-sumac": {
+      "metrics": {
+        "edge": 158.57567342122397,
+        "ctxedge": 78.50006612141927,
+        "wave": 66.02689107259114,
+        "classic": 65.9512702094184,
+        "ideal": 64.32638549804688,
+        "prior": 103.61392211914062,
+        "one": 52.17695617675781,
+        "full": 51.482513427734375
+      },
+      "records": {
+        "one": {
+          "seconds": 0.47118500000215136,
+          "sha256": "0663fb973de3c684d373e531af6ff534719cca40f676a2daae45dad8433257b9",
+          "mode": 1,
+          "axis": 0,
+          "step": 75,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 14200,
+          "entries": 2499,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 2.4918552999879466,
+          "sha256": "77c6951e5a6b7aeccfdc22ffad757cfac0c16cc8ae198163e096c252c300b2c0",
+          "mode": 1,
+          "axis": 0,
+          "step": 68,
+          "shift": 0.1,
+          "cap": 3,
+          "used": 14207,
+          "entries": 2492,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "gb82-sunset": {
+      "metrics": {
+        "edge": 4.158610026041667,
+        "ctxedge": 3.1148783365885415,
+        "wave": 9.440226236979166,
+        "classic": 10.404964870876736,
+        "ideal": 8.358846028645834,
+        "prior": 16.008341471354168,
+        "one": 6.106028238932292,
+        "full": 6.106028238932292
+      },
+      "records": {
+        "one": {
+          "seconds": 1.2649912999913795,
+          "sha256": "c3452fd1143c506368f3bbcb2b11ea275089762dc2275fe44b70bc82ca50977d",
+          "mode": 1,
+          "axis": 0,
+          "step": 13,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 13706,
+          "entries": 2451,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 3.5505699000059394,
+          "sha256": "c3452fd1143c506368f3bbcb2b11ea275089762dc2275fe44b70bc82ca50977d",
+          "mode": 1,
+          "axis": 0,
+          "step": 13,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 13706,
+          "entries": 2451,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "gb82-waves": {
+      "metrics": {
+        "edge": 76.0958964029948,
+        "ctxedge": 54.18336486816406,
+        "wave": 46.70419481065538,
+        "classic": 46.89085727267795,
+        "ideal": 44.88322448730469,
+        "prior": 74.49817911783855,
+        "one": 37.77007548014323,
+        "full": 37.5115966796875
+      },
+      "records": {
+        "one": {
+          "seconds": 0.595741299999645,
+          "sha256": "00d59ff7438c793eda64e7665966c8adbc9f92d29d15cccc6b71ee971bdee6ce",
+          "mode": 1,
+          "axis": 0,
+          "step": 62,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 13997,
+          "entries": 2682,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 2.038785500000813,
+          "sha256": "98447be62a6003cf292b4e1270acdf6f857d87a298dadfde2d5ea45a070ac92d",
+          "mode": 1,
+          "axis": 0,
+          "step": 56,
+          "shift": 0.1,
+          "cap": 3,
+          "used": 13824,
+          "entries": 2663,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "gb82-path": {
+      "metrics": {
+        "edge": 41.707682291666664,
+        "ctxedge": 37.955078125,
+        "wave": 40.49530537923177,
+        "classic": 40.836998833550346,
+        "ideal": 39.06738789876302,
+        "prior": 88.98832702636719,
+        "one": 25.536305745442707,
+        "full": 25.526290893554688
+      },
+      "records": {
+        "one": {
+          "seconds": 0.9407399000047008,
+          "sha256": "84fa09ae11af571f74939c9396f5292a4d91d666a1acd759ba50cd591abe7c1a",
+          "mode": 1,
+          "axis": 0,
+          "step": 53,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 13896,
+          "entries": 2844,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 3.703827800010913,
+          "sha256": "dc7e1088938ea09cd4370dec7d99c5cf4761e375d1ffc74d54161aa401faab79",
+          "mode": 1,
+          "axis": 0,
+          "step": 59,
+          "shift": 0.03,
+          "cap": 7,
+          "used": 14251,
+          "entries": 2924,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "gb82-dog": {
+      "metrics": {
+        "edge": 23.187464396158855,
+        "ctxedge": 14.644917805989584,
+        "wave": 18.417945014105904,
+        "classic": 18.900129530164932,
+        "ideal": 17.016357421875,
+        "prior": 27.539286295572918,
+        "initial": 17.083282470703125,
+        "raster": 14.307652791341146,
+        "sort": 12.878036499023438,
+        "one": 11.836090087890625,
+        "gray": 11.598388671875,
+        "full": 11.598388671875,
+        "jpeg": 16.283111572265625,
+        "webp": 13.210617065429688
+      },
+      "records": {
+        "initial": {
+          "seconds": 1.073323700009496,
+          "sha256": "e911c5230d56bf95df5ce799134d4f4c421511edd1cbe0328ef1c09074e15e34",
+          "step": 17,
+          "compressed": 1619,
+          "extra_bytes": 2048,
+          "entries": 1032
+        },
+        "raster": {
+          "seconds": 0.33358199999202043,
+          "sha256": "9a79ab286e911dd7f8447cb1c62fc0e9fa34d00a8a8f6b340822c76fad05c955",
+          "mode": 2,
+          "axis": 0,
+          "step": 51,
+          "shift": 0.0,
+          "cap": 255,
+          "used": 13949,
+          "entries": 1902,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "sort": {
+          "seconds": 0.5415961999970023,
+          "sha256": "e75da0be09107e019d0e95ad3097059e3d973533bdafff434426bfb73213de99",
+          "mode": 1,
+          "axis": 0,
+          "step": 45,
+          "shift": 0.0,
+          "cap": 255,
+          "used": 13898,
+          "entries": 2422,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "one": {
+          "seconds": 0.49250570000731386,
+          "sha256": "8c85842bb5745796a3a5c45387cf72ef7df6591c0e52d4cc11f2eb986115665a",
+          "mode": 1,
+          "axis": 0,
+          "step": 35,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 13664,
+          "entries": 2500,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "gray": {
+          "seconds": 1.1645300999953179,
+          "sha256": "11d95514238dcaaab05d16f1ba787c7ae29054839d2103b23dec7962f5328c6a",
+          "mode": 1,
+          "axis": 0,
+          "step": 28,
+          "shift": 0.17,
+          "cap": 255,
+          "used": 13992,
+          "entries": 2565,
+          "offers": 28,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 1.885930999997072,
+          "sha256": "11d95514238dcaaab05d16f1ba787c7ae29054839d2103b23dec7962f5328c6a",
+          "mode": 1,
+          "axis": 0,
+          "step": 28,
+          "shift": 0.17,
+          "cap": 255,
+          "used": 13992,
+          "entries": 2565,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "jpeg": {
+          "seconds": 12.081964700002572,
+          "sha256": "d5608a9ded80cc5c2bbd05d6828f43093f77f6c6ef138b59228958388f5c1668",
+          "factor": 1,
+          "quality": 59,
+          "tried": 400,
+          "admissible": 183,
+          "decoded": 183,
+          "extra_bytes": 2048,
+          "header_crc": 64,
+          "used": 14240
+        },
+        "webp": {
+          "seconds": 19.807629900009488,
+          "sha256": "6e869a2c0a691db4ac729934a2235031c6012c9a116c67a64471bd2f13ae0c3c",
+          "factor": 1,
+          "quality": 57,
+          "tried": 404,
+          "admissible": 168,
+          "decoded": 166,
+          "extra_bytes": 2048,
+          "header_crc": 64,
+          "used": 13648
+        }
+      }
+    },
+    "gb82-bulb": {
+      "metrics": {
+        "edge": 5.6172129313151045,
+        "ctxedge": 2.3270111083984375,
+        "wave": 10.007198757595486,
+        "classic": 11.559868706597221,
+        "ideal": 8.489476521809896,
+        "prior": 20.727157592773438,
+        "initial": 5.7128753662109375,
+        "raster": 4.1150665283203125,
+        "sort": 2.6816558837890625,
+        "one": 2.515894571940104,
+        "gray": 2.466852823893229,
+        "full": 2.466852823893229,
+        "jpeg": 7.045562744140625,
+        "webp": 3.527247111002604
+      },
+      "records": {
+        "initial": {
+          "seconds": 0.5487498000002233,
+          "sha256": "ef9e816480a3330f5f8d1a37bffc49ab6f5082cb923dd0d6dcbd14f572d63b38",
+          "step": 14,
+          "compressed": 1720,
+          "extra_bytes": 2048,
+          "entries": 1374
+        },
+        "raster": {
+          "seconds": 0.3563023000024259,
+          "sha256": "03afa4a89563720f9e843279cc2c73cd7981f7f4af1d596e478b297dd8bd2c25",
+          "mode": 2,
+          "axis": 0,
+          "step": 41,
+          "shift": 0.0,
+          "cap": 255,
+          "used": 14070,
+          "entries": 1879,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "sort": {
+          "seconds": 1.4453260000009323,
+          "sha256": "cbcb62a59dd6ebfe82e145f84c30c0d5aa24e469c7d2b691c02c46fd17a43698",
+          "mode": 1,
+          "axis": 0,
+          "step": 23,
+          "shift": 0.0,
+          "cap": 255,
+          "used": 14007,
+          "entries": 2837,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "one": {
+          "seconds": 2.5171296000044094,
+          "sha256": "c0829bcc83e2122f3a28173ac1d3c76a1fdb080647c68287cb5688131103650a",
+          "mode": 1,
+          "axis": 0,
+          "step": 20,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 13781,
+          "entries": 2811,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "gray": {
+          "seconds": 3.6313052000041353,
+          "sha256": "9b97cd0775e6923d33604d1cacb76b5e6da5c12da61a95c45cacd7d6d8d1ad56",
+          "mode": 1,
+          "axis": 0,
+          "step": 17,
+          "shift": 0.17,
+          "cap": 255,
+          "used": 14085,
+          "entries": 2806,
+          "offers": 28,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 3.60598230001051,
+          "sha256": "9b97cd0775e6923d33604d1cacb76b5e6da5c12da61a95c45cacd7d6d8d1ad56",
+          "mode": 1,
+          "axis": 0,
+          "step": 17,
+          "shift": 0.17,
+          "cap": 255,
+          "used": 14085,
+          "entries": 2806,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "jpeg": {
+          "seconds": 14.88980520000041,
+          "sha256": "6369d654a6f3b75bd6e47acb6595c0e11292be800aef3cce024277d0745e6139",
+          "factor": 3,
+          "quality": 22,
+          "tried": 400,
+          "admissible": 221,
+          "decoded": 221,
+          "extra_bytes": 2048,
+          "header_crc": 64,
+          "used": 14064
+        },
+        "webp": {
+          "seconds": 22.36872939999739,
+          "sha256": "15587502d6fe5a248ad0f815489c8cf25b90fe1e9569a51d06422120bc92d188",
+          "factor": 2,
+          "quality": 45,
+          "tried": 404,
+          "admissible": 230,
+          "decoded": 228,
+          "extra_bytes": 2048,
+          "header_crc": 64,
+          "used": 14256
+        }
+      }
+    },
+    "gb82-house": {
+      "metrics": {
+        "edge": 2.8955230712890625,
+        "ctxedge": 1.9017740885416667,
+        "wave": 9.298092312282986,
+        "classic": 11.178692287868923,
+        "ideal": 7.880198160807292,
+        "prior": 16.137039184570312,
+        "one": 3.8392740885416665,
+        "full": 3.8111063639322915
+      },
+      "records": {
+        "one": {
+          "seconds": 1.4217093999905046,
+          "sha256": "28574a5fa7c3a3c976ff33b15b976f0b2ccd4f81e9de939621affcdd11416128",
+          "mode": 1,
+          "axis": 0,
+          "step": 14,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 13852,
+          "entries": 2837,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 3.136542099993676,
+          "sha256": "e1df45bd90330acea378f47935f9e01f1f4193fffcf67009b0ea6677007e0468",
+          "mode": 1,
+          "axis": 0,
+          "step": 12,
+          "shift": 0.17,
+          "cap": 255,
+          "used": 13776,
+          "entries": 2776,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "extra-astronaut": {
+      "metrics": {
+        "edge": 91.97703552246094,
+        "ctxedge": 58.769683837890625,
+        "wave": 47.36051940917969,
+        "classic": 47.07107713487413,
+        "ideal": 45.61823527018229,
+        "prior": 102.11646525065105,
+        "one": 31.498682657877605,
+        "full": 31.498682657877605
+      },
+      "records": {
+        "one": {
+          "seconds": 0.810914400004549,
+          "sha256": "f5e335487352eacab058d9567427ed21d9fe63c1d71372ef93fa6d2fe706886a",
+          "mode": 1,
+          "axis": 0,
+          "step": 69,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 14173,
+          "entries": 2716,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 2.3330251000006683,
+          "sha256": "f5e335487352eacab058d9567427ed21d9fe63c1d71372ef93fa6d2fe706886a",
+          "mode": 1,
+          "axis": 0,
+          "step": 69,
+          "shift": 0.06,
+          "cap": 7,
+          "used": 14173,
+          "entries": 2716,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "extra-camera": {
+      "metrics": {
+        "edge": 32.52149963378906,
+        "ctxedge": 29.299184163411457,
+        "wave": 31.773827446831596,
+        "classic": 31.872996012369793,
+        "ideal": 28.850331624348957,
+        "prior": 74.5946044921875,
+        "one": 18.022293090820312,
+        "full": 18.022293090820312
+      },
+      "records": {
+        "one": {
+          "seconds": 0.9174907999986317,
+          "sha256": "4be10b3de7f58deb2ed38450b52cf63eb31cfe78e61e5571a34f7172fb59ee2d",
+          "mode": 1,
+          "axis": 0,
+          "step": 49,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 14272,
+          "entries": 3083,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 2.014161300001433,
+          "sha256": "4be10b3de7f58deb2ed38450b52cf63eb31cfe78e61e5571a34f7172fb59ee2d",
+          "mode": 1,
+          "axis": 0,
+          "step": 49,
+          "shift": 0.06,
+          "cap": 7,
+          "used": 14272,
+          "entries": 3083,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "extra-cell": {
+      "metrics": {
+        "edge": 1.0297597249348958,
+        "ctxedge": 0.3326365152994792,
+        "wave": 0.9438985188802084,
+        "classic": 2.1234605577256946,
+        "ideal": 0.7745463053385416,
+        "prior": 0.6757914225260416,
+        "one": 0.3593902587890625,
+        "full": 0.3389943440755208
+      },
+      "records": {
+        "one": {
+          "seconds": 0.5506657999940217,
+          "sha256": "077e7b02fee590a1388f1dadaf4db70f417c9c1193b3f4c52cd3113586b94a95",
+          "mode": 1,
+          "axis": 0,
+          "step": 5,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 9194,
+          "entries": 1552,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 2.7638453999970807,
+          "sha256": "71a93e4784a4632b3d9c31117c693c5b15a9c11d7ce0c0f386d4f7054ace4819",
+          "mode": 1,
+          "axis": 0,
+          "step": 4,
+          "shift": 0.1,
+          "cap": 7,
+          "used": 13104,
+          "entries": 2170,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "extra-coins": {
+      "metrics": {
+        "edge": 68.24322509765625,
+        "ctxedge": 60.00175984700521,
+        "wave": 46.177858140733505,
+        "classic": 46.54002888997396,
+        "ideal": 43.27190653483073,
+        "prior": 106.30015563964844,
+        "one": 35.84110005696615,
+        "full": 35.84110005696615
+      },
+      "records": {
+        "one": {
+          "seconds": 0.9005563000100665,
+          "sha256": "b3ce77ce1dba530cfb440fa523eb15c78fffb1b5af9f64fc2043ffbb54d23584",
+          "mode": 1,
+          "axis": 0,
+          "step": 69,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 14242,
+          "entries": 3187,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 1.8206020000070566,
+          "sha256": "b3ce77ce1dba530cfb440fa523eb15c78fffb1b5af9f64fc2043ffbb54d23584",
+          "mode": 1,
+          "axis": 0,
+          "step": 69,
+          "shift": 0.06,
+          "cap": 3,
+          "used": 14242,
+          "entries": 3187,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "extra-hubble_deep_field": {
+      "metrics": {
+        "edge": 55.49334716796875,
+        "ctxedge": 50.92938232421875,
+        "wave": 52.733762953016495,
+        "classic": 52.18978712293837,
+        "ideal": 51.864217122395836,
+        "prior": 114.52390034993489,
+        "one": 34.994781494140625,
+        "full": 34.55543518066406
+      },
+      "records": {
+        "one": {
+          "seconds": 0.8636475000093924,
+          "sha256": "b2af90977c22bf40b8c3fe3df6725c708fe16bd43e9f313884b28e206363c81f",
+          "mode": 1,
+          "axis": 0,
+          "step": 63,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 14001,
+          "entries": 3028,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 2.9380434000049718,
+          "sha256": "83780408195dd667079c39b57fcbe7eaf11a2827952ba5582edc6fc3218689a8",
+          "mode": 1,
+          "axis": 0,
+          "step": 62,
+          "shift": 0.06,
+          "cap": 3,
+          "used": 14253,
+          "entries": 3119,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "extra-ihc": {
+      "metrics": {
+        "edge": 96.42303466796875,
+        "ctxedge": 67.73720296223958,
+        "wave": 60.882914225260414,
+        "classic": 61.34074232313368,
+        "ideal": 58.742340087890625,
+        "prior": 82.2595723470052,
+        "one": 50.11085001627604,
+        "full": 49.4981435139974
+      },
+      "records": {
+        "one": {
+          "seconds": 0.46866810000210535,
+          "sha256": "f51c95721fb2b24e56714ff44154c2ae1893a95017ae734b194bdaa0ee21daa0",
+          "mode": 1,
+          "axis": 0,
+          "step": 65,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 14013,
+          "entries": 2445,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 1.844183900000644,
+          "sha256": "9ed247d78934e0d3f1d9a88043f1763bb9d643c63784010b75e37c22257e53cd",
+          "mode": 1,
+          "axis": 0,
+          "step": 57,
+          "shift": 0.1,
+          "cap": 1,
+          "used": 14255,
+          "entries": 2624,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "extra-microaneurysms": {
+      "metrics": {
+        "edge": 0.7327067057291666,
+        "ctxedge": 0.3262837727864583,
+        "wave": 0.6661631266276041,
+        "classic": 1.9827389187282987,
+        "ideal": 0.4801279703776042,
+        "prior": 0.3958180745442708,
+        "one": 0.3184153238932292,
+        "full": 0.3184153238932292
+      },
+      "records": {
+        "one": {
+          "seconds": 0.5316055000002962,
+          "sha256": "55452a6087669ce358419349aa5acf7c1910092bf2260187ae861838f248af48",
+          "mode": 1,
+          "axis": 0,
+          "step": 4,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 13351,
+          "entries": 2381,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 1.7191031999973347,
+          "sha256": "55452a6087669ce358419349aa5acf7c1910092bf2260187ae861838f248af48",
+          "mode": 1,
+          "axis": 0,
+          "step": 4,
+          "shift": 0.06,
+          "cap": 3,
+          "used": 13351,
+          "entries": 2381,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "extra-moon": {
+      "metrics": {
+        "edge": 2.8017425537109375,
+        "ctxedge": 2.519261678059896,
+        "wave": 4.789498223198785,
+        "classic": 6.166927761501736,
+        "ideal": 3.8152669270833335,
+        "prior": 5.933197021484375,
+        "one": 2.193303426106771,
+        "full": 2.1479949951171875
+      },
+      "records": {
+        "one": {
+          "seconds": 0.7831344000005629,
+          "sha256": "b3f380c5b1bc2d36dd331261f93fac8b1529ef44571bae8f3f0402f1329fcde5",
+          "mode": 1,
+          "axis": 0,
+          "step": 14,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 13462,
+          "entries": 2646,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 2.4975202000059653,
+          "sha256": "f6208e75e7f2096aa66f8f94069db2051ea86653e0139c0ea3101073d6ddbfe2",
+          "mode": 1,
+          "axis": 0,
+          "step": 11,
+          "shift": 0.17,
+          "cap": 255,
+          "used": 14066,
+          "entries": 2796,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "extra-motorcycle_left": {
+      "metrics": {
+        "edge": 181.50634256998697,
+        "ctxedge": 131.61457316080728,
+        "wave": 95.02386474609375,
+        "classic": 95.89657931857639,
+        "ideal": 93.2811991373698,
+        "prior": 183.32435099283853,
+        "one": 78.2993876139323,
+        "full": 78.11526997884114
+      },
+      "records": {
+        "one": {
+          "seconds": 0.6332147999928566,
+          "sha256": "a61ada5ea9c2746708329a0bff323eb281d379e17495f481a5d2ce97c8efd074",
+          "mode": 1,
+          "axis": 0,
+          "step": 93,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 14143,
+          "entries": 2772,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 2.4358370999980252,
+          "sha256": "c1925aaf1549a8cf731e2313d6fbc8ee94737ce59d355e2de79f50ce60d4dc5c",
+          "mode": 1,
+          "axis": 0,
+          "step": 83,
+          "shift": 0.1,
+          "cap": 7,
+          "used": 14243,
+          "entries": 2780,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "extra-retina": {
+      "metrics": {
+        "edge": 5.3766326904296875,
+        "ctxedge": 4.385223388671875,
+        "wave": 9.884073893229166,
+        "classic": 10.623436821831596,
+        "ideal": 9.120854695638021,
+        "prior": 14.643280029296875,
+        "one": 5.56646728515625,
+        "full": 5.56646728515625
+      },
+      "records": {
+        "one": {
+          "seconds": 0.8488815999880899,
+          "sha256": "009a1ccc2048e33ac4b9eaa4a7ee186dd2a11ee279dec0baf9a8cc05e1231c8d",
+          "mode": 1,
+          "axis": 0,
+          "step": 21,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 14175,
+          "entries": 2576,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 2.9814073000015924,
+          "sha256": "009a1ccc2048e33ac4b9eaa4a7ee186dd2a11ee279dec0baf9a8cc05e1231c8d",
+          "mode": 1,
+          "axis": 0,
+          "step": 21,
+          "shift": 0.06,
+          "cap": 7,
+          "used": 14175,
+          "entries": 2576,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    },
+    "earthrise": {
+      "metrics": {
+        "edge": 1.8392791748046875,
+        "ctxedge": 1.5890655517578125,
+        "wave": 6.407101101345486,
+        "classic": 6.4773610432942705,
+        "ideal": 6.31463623046875,
+        "prior": 15.637502034505209,
+        "one": 1.4863332112630208,
+        "full": 1.4608103434244792
+      },
+      "records": {
+        "one": {
+          "seconds": 0.8488841000071261,
+          "sha256": "63718a1c53bfb8f03625cf0d5565bf58d9b5b3a97ea20da090e27bf6b7d370e8",
+          "mode": 1,
+          "axis": 0,
+          "step": 19,
+          "shift": 0.06,
+          "cap": 255,
+          "used": 13695,
+          "entries": 1922,
+          "offers": 1,
+          "decoded": 1,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        },
+        "full": {
+          "seconds": 2.5932467999955406,
+          "sha256": "109da783774874f63d2736af2cb709f6762a24cecb94fcc11b77306af6bbb2c9",
+          "mode": 1,
+          "axis": 0,
+          "step": 17,
+          "shift": 0.1,
+          "cap": 255,
+          "used": 13998,
+          "entries": 1938,
+          "offers": 116,
+          "decoded": 3,
+          "header_crc": 64,
+          "extra_bytes": 2048
+        }
+      }
+    }
+  }
+}
