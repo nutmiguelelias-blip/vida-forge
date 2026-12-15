@@ -6,6 +6,12 @@
 
 Proyecto experimental independiente. Incluye un [evaluador](docs/EVALUATOR.md), [restauradores clásicos](docs/RESTORE.md), una red pequeña, un [selector de correcciones](docs/CORRECT.md) y [pruebas procedurales](docs/PATTERNS.md). La generación con [FLUX.2 Klein](docs/FLUX.md) y los [adaptadores LoRA](docs/LORA.md) son módulos opcionales.
 
+## Examen 1
+
+En diez fotos externas de GB82, cada una con ocho degradaciones, la red entrenada para conservar píxeles fiables redujo el daño del 0,391 % al 0,153 % frente a la misma red sin esa penalización. El error absoluto medio bajó un 12,7 %. La red también reparó menos píxeles, del 1,105 % al 0,639 %. La ventaja de la corrección local sobre el método clásico fue inconclusa. Las cifras corresponden al restaurador propio con una sola inicialización.
+
+[Resultados por imagen](results/exam-v1/rows.csv) · [Resumen y semilla revelada](results/exam-v1/summary.json) · [Auditoría independiente de la sesión](review/INDEPENDENT.md)
+
 ## Prueba local
 
 Abre `index.html` o usa Python 3.11 en un entorno vacío desde la raíz. La prueba del visor funciona sin descargar modelos.
@@ -24,7 +30,7 @@ python -m pip install -r requirements.txt
 python -m scripts.train --models ../lab/models
 python -m scripts.exam prepare --run ../lab/test1 --data ../lab/data
 python -m scripts.predict --inbox ../lab/test1/inbox --models ../lab/models --out ../lab/test1/predictions
-python -m scripts.exam grade --run ../lab/test1 --data ../lab/data
+python -m scripts.grade_fresh --run ../lab/test1 --data ../lab/data
 python -m scripts.summary --run ../lab/test1 --out ../lab/test1/public
 python -m pytest -q
 ```
