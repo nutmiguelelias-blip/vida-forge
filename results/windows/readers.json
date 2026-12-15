@@ -1,0 +1,263 @@
+{
+  "groups": {
+    "target": {
+      "n": 32,
+      "matrix": 32,
+      "star": 32,
+      "word": 32,
+      "edge": 32,
+      "stripes": 32,
+      "radial": 32,
+      "cross": 32,
+      "all_five": 32
+    },
+    "noise": {
+      "n": 32,
+      "matrix": 32,
+      "star": 32,
+      "word": 32,
+      "edge": 32,
+      "stripes": 32,
+      "radial": 32,
+      "cross": 32,
+      "all_five": 32
+    },
+    "blur": {
+      "n": 32,
+      "matrix": 32,
+      "star": 32,
+      "word": 32,
+      "edge": 32,
+      "stripes": 32,
+      "radial": 32,
+      "cross": 32,
+      "all_five": 32
+    },
+    "shift_2": {
+      "n": 32,
+      "matrix": 0,
+      "star": 0,
+      "word": 32,
+      "edge": 32,
+      "stripes": 32,
+      "radial": 0,
+      "cross": 0,
+      "all_five": 0
+    },
+    "shift_5": {
+      "n": 32,
+      "matrix": 32,
+      "star": 0,
+      "word": 32,
+      "edge": 32,
+      "stripes": 32,
+      "radial": 0,
+      "cross": 0,
+      "all_five": 0
+    },
+    "overcontrast": {
+      "n": 32,
+      "matrix": 32,
+      "star": 32,
+      "word": 32,
+      "edge": 32,
+      "stripes": 32,
+      "radial": 32,
+      "cross": 32,
+      "all_five": 32
+    },
+    "pixel_noise": {
+      "n": 32,
+      "matrix": 0,
+      "star": 0,
+      "word": 0,
+      "edge": 0,
+      "stripes": 0,
+      "radial": 0,
+      "cross": 0,
+      "all_five": 0
+    },
+    "rotated_copy": {
+      "n": 32,
+      "matrix": 32,
+      "star": 32,
+      "word": 32,
+      "edge": 32,
+      "stripes": 32,
+      "radial": 32,
+      "cross": 32,
+      "all_five": 32
+    },
+    "wrong_count": {
+      "n": 15,
+      "matrix": 15,
+      "star": 0,
+      "word": 15,
+      "edge": 15,
+      "stripes": 15,
+      "radial": 0,
+      "cross": 15,
+      "all_five": 0
+    },
+    "wrong_word": {
+      "n": 6,
+      "matrix": 6,
+      "star": 6,
+      "word": 0,
+      "edge": 6,
+      "stripes": 6,
+      "radial": 6,
+      "cross": 6,
+      "all_five": 0
+    },
+    "checker": {
+      "n": 8,
+      "matrix": 0,
+      "star": 8,
+      "word": 8,
+      "edge": 8,
+      "stripes": 8,
+      "radial": 8,
+      "cross": 8,
+      "all_five": 0
+    },
+    "no_cross": {
+      "n": 8,
+      "matrix": 8,
+      "star": 0,
+      "word": 8,
+      "edge": 8,
+      "stripes": 8,
+      "radial": 8,
+      "cross": 0,
+      "all_five": 0
+    },
+    "vertical": {
+      "n": 8,
+      "matrix": 8,
+      "star": 8,
+      "word": 8,
+      "edge": 8,
+      "stripes": 0,
+      "radial": 8,
+      "cross": 8,
+      "all_five": 0
+    },
+    "no_edge": {
+      "n": 8,
+      "matrix": 8,
+      "star": 8,
+      "word": 8,
+      "edge": 0,
+      "stripes": 8,
+      "radial": 8,
+      "cross": 8,
+      "all_five": 0
+    },
+    "flat": {
+      "n": 3,
+      "matrix": 0,
+      "star": 0,
+      "word": 0,
+      "edge": 0,
+      "stripes": 0,
+      "radial": 0,
+      "cross": 0,
+      "all_five": 0
+    }
+  },
+  "wrong_pairs": [
+    {
+      "expected": 12,
+      "read": 12
+    },
+    {
+      "expected": 24,
+      "read": 24
+    },
+    {
+      "expected": 36,
+      "read": 36
+    },
+    {
+      "expected": 48,
+      "read": 48
+    },
+    {
+      "expected": 64,
+      "read": 64
+    },
+    {
+      "expected": 68,
+      "read": 68
+    },
+    {
+      "expected": 69,
+      "read": 69
+    },
+    {
+      "expected": 70,
+      "read": 70
+    },
+    {
+      "expected": 71,
+      "read": 71
+    },
+    {
+      "expected": 73,
+      "read": 73
+    },
+    {
+      "expected": 74,
+      "read": 74
+    },
+    {
+      "expected": 75,
+      "read": 75
+    },
+    {
+      "expected": 78,
+      "read": 78
+    },
+    {
+      "expected": 84,
+      "read": 84
+    },
+    {
+      "expected": 96,
+      "read": 96
+    }
+  ],
+  "wrong_text": [
+    {
+      "text": "VIDA41",
+      "cer": 0.16666666666666666,
+      "ok": false
+    },
+    {
+      "text": "VIDA43",
+      "cer": 0.16666666666666666,
+      "ok": false
+    },
+    {
+      "text": "VODA42",
+      "cer": 0.16666666666666666,
+      "ok": false
+    },
+    {
+      "text": "ABC123",
+      "cer": 1.0,
+      "ok": false
+    },
+    {
+      "text": "VIDX42",
+      "cer": 0.16666666666666666,
+      "ok": false
+    },
+    {
+      "text": "OO",
+      "cer": 1.0,
+      "ok": false
+    }
+  ]
+}
