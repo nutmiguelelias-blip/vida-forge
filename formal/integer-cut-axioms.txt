@@ -1,0 +1,7 @@
+'Vida.IntegerCut.indistinguishable' does not depend on any axioms
+'Vida.IntegerCut.fraction_improves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.IntegerCut.precise_fraction' does not depend on any axioms
+'Vida.IntegerCut.integer_sum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.IntegerCut.integer_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.IntegerCut.cannot_protect_every_truth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.IntegerCut.attained' does not depend on any axioms
