@@ -1,0 +1,758 @@
+{
+  "known_only": true,
+  "illustration_excluded": true,
+  "sha256": "bc2c242255a07a0f5f38095a2c996920bc61593f50a05a6055f20e5d641db168",
+  "images": 20,
+  "unit": "RGB8 MSE",
+  "divisor": 589824,
+  "means": {
+    "edge": 70.00702006022135,
+    "mean": 123.92623341878256,
+    "ctxedge": 53.8100570678711,
+    "prior": 82.49023691813152,
+    "group": 74.08107782999674,
+    "ctxgroup": 62.84376347859701,
+    "sign": 53.46945080227322,
+    "pair": 53.63810789320204,
+    "classic": 48.763648139105904,
+    "wave": 48.1507074991862,
+    "wave99": 55.76328099568685,
+    "ideal": 46.6787239074707,
+    "check": 48.15711517333985,
+    "direct": 48.74062678019206,
+    "best": 48.11423712836372,
+    "v99": 55.74774873521593,
+    "low": 53.57654495239258,
+    "nophase": 84.24501156277127
+  },
+  "vs_edge": {
+    "mean": {
+      "reduction_pct": -77.01972361083057,
+      "interval95": [
+        -116.57448188461345,
+        -55.843316339879635
+      ],
+      "median_pct": -135.1376958209379,
+      "mean_pct": -252.74330151028647,
+      "better": 0,
+      "at_least20": 0,
+      "worse": [
+        "gb82-flowers",
+        "gb82-grass",
+        "gb82-sand",
+        "gb82-sumac",
+        "gb82-sunset",
+        "gb82-waves",
+        "gb82-path",
+        "gb82-dog",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-astronaut",
+        "extra-camera",
+        "extra-cell",
+        "extra-coins",
+        "extra-hubble_deep_field",
+        "extra-ihc",
+        "extra-microaneurysms",
+        "extra-moon",
+        "extra-motorcycle_left",
+        "extra-retina"
+      ],
+      "top_three": [
+        "extra-microaneurysms",
+        "extra-cell",
+        "extra-moon"
+      ],
+      "share_pct": 0.9829992857148719,
+      "without_top_three": -76.51203592324559,
+      "by_collection": {
+        "gb82": -59.09119951629719,
+        "skimage": -105.91492926796603
+      }
+    },
+    "ctxedge": {
+      "reduction_pct": 23.136198310422767,
+      "interval95": [
+        15.375918309241554,
+        32.43442692612477
+      ],
+      "median_pct": 26.29285384053752,
+      "mean_pct": 28.007680188960016,
+      "better": 20,
+      "at_least20": 12,
+      "worse": [],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "gb82-flowers"
+      ],
+      "share_pct": 51.07321588247901,
+      "without_top_three": 17.766621428809632,
+      "by_collection": {
+        "gb82": 22.423756951297147,
+        "skimage": 24.284432235426156
+      }
+    },
+    "prior": {
+      "reduction_pct": -17.8313786919824,
+      "interval95": [
+        -41.06713719506796,
+        -2.395988608338775
+      ],
+      "median_pct": -17.84763866560146,
+      "mean_pct": -81.77323395914102,
+      "better": 5,
+      "at_least20": 3,
+      "worse": [
+        "gb82-flowers",
+        "gb82-grass",
+        "gb82-sand",
+        "gb82-sunset",
+        "gb82-path",
+        "gb82-dog",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-astronaut",
+        "extra-camera",
+        "extra-coins",
+        "extra-hubble_deep_field",
+        "extra-moon",
+        "extra-motorcycle_left",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-ihc",
+        "gb82-waves"
+      ],
+      "share_pct": -28.327205925045114,
+      "without_top_three": -29.969461462898067,
+      "by_collection": {
+        "gb82": -11.68963284134527,
+        "skimage": -27.729963121591428
+      }
+    },
+    "group": {
+      "reduction_pct": -5.819498910638975,
+      "interval95": [
+        -20.559181241189126,
+        1.8369950323987596
+      ],
+      "median_pct": -31.36038804761626,
+      "mean_pct": -84.41829756268832,
+      "better": 7,
+      "at_least20": 0,
+      "worse": [
+        "gb82-sunset",
+        "gb82-path",
+        "gb82-dog",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-astronaut",
+        "extra-camera",
+        "extra-cell",
+        "extra-coins",
+        "extra-hubble_deep_field",
+        "extra-microaneurysms",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-grass",
+        "gb82-sand",
+        "gb82-sumac"
+      ],
+      "share_pct": -66.1517803509609,
+      "without_top_three": -15.783564709196705,
+      "by_collection": {
+        "gb82": 0.14397778410499956,
+        "skimage": -15.430768896811612
+      }
+    },
+    "ctxgroup": {
+      "reduction_pct": 10.232197535993363,
+      "interval95": [
+        -6.171375735009763,
+        20.708437503958187
+      ],
+      "median_pct": -3.313259500731158,
+      "mean_pct": -50.92183911751385,
+      "better": 9,
+      "at_least20": 6,
+      "worse": [
+        "gb82-sunset",
+        "gb82-path",
+        "gb82-dog",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-camera",
+        "extra-cell",
+        "extra-coins",
+        "extra-hubble_deep_field",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "gb82-grass"
+      ],
+      "share_pct": 106.23836606937228,
+      "without_top_three": -1.0032444974951273,
+      "by_collection": {
+        "gb82": 16.475186448710936,
+        "skimage": 0.17044077358398269
+      }
+    },
+    "sign": {
+      "reduction_pct": 23.622729897262026,
+      "interval95": [
+        10.981655612854569,
+        32.63945027234757
+      ],
+      "median_pct": -9.18613943022153,
+      "mean_pct": -40.30876898854437,
+      "better": 9,
+      "at_least20": 8,
+      "worse": [
+        "gb82-sunset",
+        "gb82-path",
+        "gb82-dog",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-camera",
+        "extra-cell",
+        "extra-hubble_deep_field",
+        "extra-microaneurysms",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "gb82-grass"
+      ],
+      "share_pct": 61.30165703834744,
+      "without_top_three": 14.367773349833186,
+      "by_collection": {
+        "gb82": 23.279206350073462,
+        "skimage": 24.176383030768363
+      }
+    },
+    "pair": {
+      "reduction_pct": 23.38181535642921,
+      "interval95": [
+        12.812392100924859,
+        32.75111719866694
+      ],
+      "median_pct": 18.44230949470756,
+      "mean_pct": -12.187188853350738,
+      "better": 12,
+      "at_least20": 9,
+      "worse": [
+        "gb82-sunset",
+        "gb82-path",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-camera",
+        "extra-hubble_deep_field",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "extra-astronaut"
+      ],
+      "share_pct": 58.56145153426507,
+      "without_top_three": 14.013366963036031,
+      "by_collection": {
+        "gb82": 21.580285294179237,
+        "skimage": 26.285321599985387
+      }
+    },
+    "classic": {
+      "reduction_pct": 30.344631013920466,
+      "interval95": [
+        19.247812504532167,
+        39.38190949482661
+      ],
+      "median_pct": 11.859750978220463,
+      "mean_pct": -33.50261849096992,
+      "better": 13,
+      "at_least20": 8,
+      "worse": [
+        "gb82-sunset",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-cell",
+        "extra-microaneurysms",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "gb82-grass"
+      ],
+      "share_pct": 54.00866830766522,
+      "without_top_three": 21.93435462901694,
+      "by_collection": {
+        "gb82": 28.305550788685686,
+        "skimage": 33.63099424989495
+      }
+    },
+    "wave": {
+      "reduction_pct": 31.220172694443992,
+      "interval95": [
+        20.647352256524357,
+        40.1441385052945
+      ],
+      "median_pct": 13.543385701956744,
+      "mean_pct": -9.639205619649115,
+      "better": 15,
+      "at_least20": 9,
+      "worse": [
+        "gb82-sunset",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "gb82-grass"
+      ],
+      "share_pct": 52.76321707648051,
+      "without_top_three": 23.1783559577505,
+      "by_collection": {
+        "gb82": 29.079526153146375,
+        "skimage": 34.67022924811707
+      }
+    },
+    "wave99": {
+      "reduction_pct": 20.346158217107046,
+      "interval95": [
+        5.7993189661614775,
+        30.187145095948004
+      ],
+      "median_pct": -4.238806816473868,
+      "mean_pct": -91.40999861430726,
+      "better": 10,
+      "at_least20": 7,
+      "worse": [
+        "gb82-sunset",
+        "gb82-path",
+        "gb82-dog",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-camera",
+        "extra-cell",
+        "extra-microaneurysms",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "gb82-grass"
+      ],
+      "share_pct": 72.57880050610981,
+      "without_top_three": 8.768713501296814,
+      "by_collection": {
+        "gb82": 19.64466285551496,
+        "skimage": 21.476750597932774
+      }
+    },
+    "ideal": {
+      "reduction_pct": 33.32279553205266,
+      "interval95": [
+        23.32718146374095,
+        42.20271159415522
+      ],
+      "median_pct": 25.698881340994042,
+      "mean_pct": 1.7703009783270722,
+      "better": 15,
+      "at_least20": 11,
+      "worse": [
+        "gb82-sunset",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "gb82-grass"
+      ],
+      "share_pct": 50.46558240389877,
+      "without_top_three": 25.942719764365076,
+      "by_collection": {
+        "gb82": 30.818149649302274,
+        "skimage": 37.359505832285194
+      }
+    },
+    "check": {
+      "reduction_pct": 31.21101979213772,
+      "interval95": [
+        20.643926278189074,
+        40.132274995033015
+      ],
+      "median_pct": 14.197297712877731,
+      "mean_pct": -9.59356334927241,
+      "better": 15,
+      "at_least20": 9,
+      "worse": [
+        "gb82-sunset",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "gb82-grass"
+      ],
+      "share_pct": 52.7468942758714,
+      "without_top_three": 23.179567693266808,
+      "by_collection": {
+        "gb82": 29.095638277962973,
+        "skimage": 34.6203569786839
+      }
+    },
+    "direct": {
+      "reduction_pct": 30.37751537165208,
+      "interval95": [
+        19.241849739373894,
+        39.43417751680575
+      ],
+      "median_pct": 11.768864523977186,
+      "mean_pct": -33.627942151338765,
+      "better": 13,
+      "at_least20": 8,
+      "worse": [
+        "gb82-sunset",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-cell",
+        "extra-microaneurysms",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "gb82-grass"
+      ],
+      "share_pct": 53.96722155519968,
+      "without_top_three": 21.97791316176879,
+      "by_collection": {
+        "gb82": 28.311656607420073,
+        "skimage": 33.70703728524232
+      }
+    },
+    "best": {
+      "reduction_pct": 31.272267999730676,
+      "interval95": [
+        20.71843464093595,
+        40.176976795112516
+      ],
+      "median_pct": 13.79452026308639,
+      "mean_pct": -9.337745863680817,
+      "better": 15,
+      "at_least20": 9,
+      "worse": [
+        "gb82-sunset",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "gb82-grass"
+      ],
+      "share_pct": 52.76285698363638,
+      "without_top_three": 23.217209333101728,
+      "by_collection": {
+        "gb82": 29.16819562317206,
+        "skimage": 34.66337837321072
+      }
+    },
+    "v99": {
+      "reduction_pct": 20.36834493560693,
+      "interval95": [
+        5.839425885038462,
+        30.19838830174064
+      ],
+      "median_pct": -4.573103088565678,
+      "mean_pct": -91.45071106076755,
+      "better": 10,
+      "at_least20": 7,
+      "worse": [
+        "gb82-sunset",
+        "gb82-path",
+        "gb82-dog",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-camera",
+        "extra-cell",
+        "extra-microaneurysms",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "gb82-grass"
+      ],
+      "share_pct": 72.32026755443574,
+      "without_top_three": 8.861038917024295,
+      "by_collection": {
+        "gb82": 19.571437965383986,
+        "skimage": 21.652711159663152
+      }
+    },
+    "low": {
+      "reduction_pct": 23.469753595703647,
+      "interval95": [
+        11.705402872009024,
+        32.54172972341822
+      ],
+      "median_pct": 8.70928581130082,
+      "mean_pct": -25.62755563124684,
+      "better": 13,
+      "at_least20": 7,
+      "worse": [
+        "gb82-sunset",
+        "gb82-path",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-camera",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "gb82-grass"
+      ],
+      "share_pct": 62.74711833068536,
+      "without_top_three": 13.741540365648682,
+      "by_collection": {
+        "gb82": 22.551337304790007,
+        "skimage": 24.949955059297906
+      }
+    },
+    "nophase": {
+      "reduction_pct": -20.337948237622633,
+      "interval95": [
+        -45.31697428596312,
+        -7.072402914419042
+      ],
+      "median_pct": -87.51948787198145,
+      "mean_pct": -184.20513770509788,
+      "better": 2,
+      "at_least20": 1,
+      "worse": [
+        "gb82-flowers",
+        "gb82-grass",
+        "gb82-sand",
+        "gb82-sunset",
+        "gb82-waves",
+        "gb82-path",
+        "gb82-dog",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-astronaut",
+        "extra-camera",
+        "extra-cell",
+        "extra-coins",
+        "extra-hubble_deep_field",
+        "extra-ihc",
+        "extra-microaneurysms",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "extra-microaneurysms"
+      ],
+      "share_pct": -16.209172233121695,
+      "without_top_three": -31.238461227612955,
+      "by_collection": {
+        "gb82": -14.991069457668454,
+        "skimage": -28.95545412689203
+      }
+    }
+  },
+  "wave_vs": {
+    "classic": {
+      "reduction_pct": 1.2569622317247393,
+      "interval95": [
+        0.5908448194735646,
+        2.6068180661379574
+      ],
+      "median_pct": 0.8074585580567545,
+      "mean_pct": 9.826642482048461,
+      "better": 17,
+      "at_least20": 3,
+      "worse": [
+        "gb82-sumac",
+        "extra-astronaut",
+        "extra-hubble_deep_field"
+      ],
+      "top_three": [
+        "gb82-house",
+        "gb82-bulb",
+        "extra-moon"
+      ],
+      "share_pct": 39.242784289199896,
+      "without_top_three": 0.7870212723834236,
+      "by_collection": {
+        "gb82": 1.0795471239055794,
+        "skimage": 1.565843855089653
+      }
+    },
+    "ctxedge": {
+      "reduction_pct": 10.51727107731313,
+      "interval95": [
+        1.6597297908782218,
+        15.724067067002835
+      ],
+      "median_pct": -5.117813674790747,
+      "mean_pct": -65.91199735316046,
+      "better": 9,
+      "at_least20": 3,
+      "worse": [
+        "gb82-sunset",
+        "gb82-path",
+        "gb82-dog",
+        "gb82-bulb",
+        "gb82-house",
+        "extra-camera",
+        "extra-cell",
+        "extra-hubble_deep_field",
+        "extra-microaneurysms",
+        "extra-moon",
+        "extra-retina"
+      ],
+      "top_three": [
+        "extra-motorcycle_left",
+        "gb82-grass",
+        "gb82-sand"
+      ],
+      "share_pct": 77.90904920227864,
+      "without_top_three": 4.171351762772899,
+      "by_collection": {
+        "gb82": 8.57964879489033,
+        "skimage": 13.716858130132472
+      }
+    },
+    "ctxgroup": {
+      "reduction_pct": 23.380292913894138,
+      "interval95": [
+        16.27882260654703,
+        31.498458590813332
+      ],
+      "median_pct": 22.4412041746439,
+      "mean_pct": 20.781978594874044,
+      "better": 18,
+      "at_least20": 13,
+      "worse": [
+        "extra-microaneurysms",
+        "extra-moon"
+      ],
+      "top_three": [
+        "extra-motorcycle_left",
+        "extra-coins",
+        "extra-astronaut"
+      ],
+      "share_pct": 44.66088452187426,
+      "without_top_three": 17.354070475884512,
+      "by_collection": {
+        "gb82": 15.090533182328683,
+        "skimage": 34.558690574088054
+      }
+    },
+    "group": {
+      "reduction_pct": 35.0026904175399,
+      "interval95": [
+        26.465489531345717,
+        44.08664098652978
+      ],
+      "median_pct": 38.76178741449625,
+      "mean_pct": 37.77837115287038,
+      "better": 20,
+      "at_least20": 17,
+      "worse": [],
+      "top_three": [
+        "gb82-sumac",
+        "extra-motorcycle_left",
+        "extra-astronaut"
+      ],
+      "share_pct": 43.051755419757086,
+      "without_top_three": 28.128999799778846,
+      "by_collection": {
+        "gb82": 28.977269199128422,
+        "skimage": 43.4035037830477
+      }
+    },
+    "sign": {
+      "reduction_pct": 9.94725628051691,
+      "interval95": [
+        6.516684759603366,
+        14.488033546466978
+      ],
+      "median_pct": 12.312109956858475,
+      "mean_pct": 17.467285630132764,
+      "better": 20,
+      "at_least20": 6,
+      "worse": [],
+      "top_three": [
+        "extra-astronaut",
+        "extra-hubble_deep_field",
+        "gb82-path"
+      ],
+      "share_pct": 34.32144958192499,
+      "without_top_three": 7.829905917466569,
+      "by_collection": {
+        "gb82": 7.560296924898231,
+        "skimage": 13.839812233709432
+      }
+    },
+    "prior": {
+      "reduction_pct": 41.628598367375304,
+      "interval95": [
+        35.924933592036616,
+        47.441163991449685
+      ],
+      "median_pct": 38.406617217497995,
+      "mean_pct": 31.861186997302276,
+      "better": 18,
+      "at_least20": 17,
+      "worse": [
+        "extra-cell",
+        "extra-microaneurysms"
+      ],
+      "top_three": [
+        "extra-motorcycle_left",
+        "gb82-flowers",
+        "gb82-grass"
+      ],
+      "share_pct": 33.91402224515664,
+      "without_top_three": 41.81431014348093,
+      "by_collection": {
+        "gb82": 36.50218731796181,
+        "skimage": 48.8532141125784
+      }
+    }
+  },
+  "earthrise_pct": -248.34848287921568,
+  "including_earthrise": 30.85340218177459
+}
