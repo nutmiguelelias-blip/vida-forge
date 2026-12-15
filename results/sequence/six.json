@@ -1,0 +1,867 @@
+{
+  "states": [
+    [
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      0
+    ]
+  ],
+  "cases": [
+    {
+      "T": 1,
+      "error": "1/6",
+      "cut": "0",
+      "turn_if_no_cut": "0",
+      "fixed_plans": 4,
+      "best_fixed": [
+        0
+      ],
+      "tied_best_fixed": 4,
+      "policy": {
+        "pixel": 0
+      },
+      "risk": {
+        "fixed": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        },
+        "adaptive": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        },
+        "greedy": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        },
+        "repeat_first": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        },
+        "uniform_random": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        }
+      },
+      "absolute_drop": {
+        "fraction": "0",
+        "value": 0.0
+      },
+      "relative_drop_percent": {
+        "fraction": "0",
+        "value": 0.0
+      },
+      "cost_per_path": {
+        "measurements": 1,
+        "latency_steps": 1,
+        "answer_bits": 1,
+        "address_bits_shared": 0,
+        "address_bits_explicit": 2,
+        "total_bits_explicit": 3
+      }
+    },
+    {
+      "T": 2,
+      "error": "1/6",
+      "cut": "0",
+      "turn_if_no_cut": "0",
+      "fixed_plans": 16,
+      "best_fixed": [
+        0,
+        1
+      ],
+      "tied_best_fixed": 12,
+      "policy": {
+        "pixel": 0,
+        "after": {
+          "0": {
+            "pixel": 1
+          },
+          "1": {
+            "pixel": 1
+          }
+        }
+      },
+      "risk": {
+        "fixed": {
+          "fraction": "1523/8556",
+          "value": 0.17800374006545114
+        },
+        "adaptive": {
+          "fraction": "1523/8556",
+          "value": 0.17800374006545114
+        },
+        "greedy": {
+          "fraction": "1523/8556",
+          "value": 0.17800374006545114
+        },
+        "repeat_first": {
+          "fraction": "31/156",
+          "value": 0.1987179487179487
+        },
+        "uniform_random": {
+          "fraction": "20375/111228",
+          "value": 0.18318229222857554
+        }
+      },
+      "absolute_drop": {
+        "fraction": "0",
+        "value": 0.0
+      },
+      "relative_drop_percent": {
+        "fraction": "0",
+        "value": 0.0
+      },
+      "cost_per_path": {
+        "measurements": 2,
+        "latency_steps": 2,
+        "answer_bits": 2,
+        "address_bits_shared": 0,
+        "address_bits_explicit": 4,
+        "total_bits_explicit": 6
+      }
+    },
+    {
+      "T": 3,
+      "error": "1/6",
+      "cut": "0",
+      "turn_if_no_cut": "0",
+      "fixed_plans": 64,
+      "best_fixed": [
+        0,
+        1,
+        2
+      ],
+      "tied_best_fixed": 24,
+      "policy": {
+        "pixel": 0,
+        "after": {
+          "0": {
+            "pixel": 1,
+            "after": {
+              "0": {
+                "pixel": 0
+              },
+              "1": {
+                "pixel": 2
+              }
+            }
+          },
+          "1": {
+            "pixel": 1,
+            "after": {
+              "0": {
+                "pixel": 2
+              },
+              "1": {
+                "pixel": 0
+              }
+            }
+          }
+        }
+      },
+      "risk": {
+        "fixed": {
+          "fraction": "4345/30132",
+          "value": 0.14419885835656446
+        },
+        "adaptive": {
+          "fraction": "4345/30132",
+          "value": 0.14419885835656446
+        },
+        "greedy": {
+          "fraction": "4345/30132",
+          "value": 0.14419885835656446
+        },
+        "repeat_first": {
+          "fraction": "3827/20412",
+          "value": 0.18748775230256712
+        },
+        "uniform_random": {
+          "fraction": "4692547/29740284",
+          "value": 0.1577842027332355
+        }
+      },
+      "absolute_drop": {
+        "fraction": "0",
+        "value": 0.0
+      },
+      "relative_drop_percent": {
+        "fraction": "0",
+        "value": 0.0
+      },
+      "cost_per_path": {
+        "measurements": 3,
+        "latency_steps": 3,
+        "answer_bits": 3,
+        "address_bits_shared": 0,
+        "address_bits_explicit": 6,
+        "total_bits_explicit": 9
+      }
+    },
+    {
+      "T": 4,
+      "error": "1/6",
+      "cut": "0",
+      "turn_if_no_cut": "0",
+      "fixed_plans": 256,
+      "best_fixed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "tied_best_fixed": 24,
+      "policy": {
+        "pixel": 0,
+        "after": {
+          "0": {
+            "pixel": 1,
+            "after": {
+              "0": {
+                "pixel": 0,
+                "after": {
+                  "0": {
+                    "pixel": 1
+                  },
+                  "1": {
+                    "pixel": 0
+                  }
+                }
+              },
+              "1": {
+                "pixel": 2,
+                "after": {
+                  "0": {
+                    "pixel": 3
+                  },
+                  "1": {
+                    "pixel": 3
+                  }
+                }
+              }
+            }
+          },
+          "1": {
+            "pixel": 1,
+            "after": {
+              "0": {
+                "pixel": 2,
+                "after": {
+                  "0": {
+                    "pixel": 3
+                  },
+                  "1": {
+                    "pixel": 3
+                  }
+                }
+              },
+              "1": {
+                "pixel": 0,
+                "after": {
+                  "0": {
+                    "pixel": 0
+                  },
+                  "1": {
+                    "pixel": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "risk": {
+        "fixed": {
+          "fraction": "6685/56628",
+          "value": 0.1180511407784135
+        },
+        "adaptive": {
+          "fraction": "4650245/40375764",
+          "value": 0.11517416735445551
+        },
+        "greedy": {
+          "fraction": "4650245/40375764",
+          "value": 0.11517416735445551
+        },
+        "repeat_first": {
+          "fraction": "8863/48828",
+          "value": 0.18151470467764397
+        },
+        "uniform_random": {
+          "fraction": "1228893877727129/9026588607840804",
+          "value": 0.13614156256768695
+        }
+      },
+      "absolute_drop": {
+        "fraction": "80/27807",
+        "value": 0.002876973423957996
+      },
+      "relative_drop_percent": {
+        "fraction": "2323200/953281",
+        "value": 2.43705685941501
+      },
+      "cost_per_path": {
+        "measurements": 4,
+        "latency_steps": 4,
+        "answer_bits": 4,
+        "address_bits_shared": 0,
+        "address_bits_explicit": 8,
+        "total_bits_explicit": 12
+      }
+    },
+    {
+      "T": 4,
+      "error": "1/10",
+      "cut": "0",
+      "turn_if_no_cut": "0",
+      "fixed_plans": 256,
+      "best_fixed": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "tied_best_fixed": 24,
+      "policy": {
+        "pixel": 0,
+        "after": {
+          "0": {
+            "pixel": 1,
+            "after": {
+              "0": {
+                "pixel": 0,
+                "after": {
+                  "0": {
+                    "pixel": 1
+                  },
+                  "1": {
+                    "pixel": 0
+                  }
+                }
+              },
+              "1": {
+                "pixel": 2,
+                "after": {
+                  "0": {
+                    "pixel": 3
+                  },
+                  "1": {
+                    "pixel": 3
+                  }
+                }
+              }
+            }
+          },
+          "1": {
+            "pixel": 1,
+            "after": {
+              "0": {
+                "pixel": 2,
+                "after": {
+                  "0": {
+                    "pixel": 3
+                  },
+                  "1": {
+                    "pixel": 3
+                  }
+                }
+              },
+              "1": {
+                "pixel": 0,
+                "after": {
+                  "0": {
+                    "pixel": 0
+                  },
+                  "1": {
+                    "pixel": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "risk": {
+        "fixed": {
+          "fraction": "39723/564652",
+          "value": 0.07034952501717873
+        },
+        "adaptive": {
+          "fraction": "202695891/3031616588",
+          "value": 0.06686066166886932
+        },
+        "greedy": {
+          "fraction": "202695891/3031616588",
+          "value": 0.06686066166886932
+        },
+        "repeat_first": {
+          "fraction": "277547/1614252",
+          "value": 0.17193536077390642
+        },
+        "uniform_random": {
+          "fraction": "5840570164647863477017/60679015376370781538148",
+          "value": 0.09625354215820482
+        }
+      },
+      "absolute_drop": {
+        "fraction": "768/220129",
+        "value": 0.0034888633483094005
+      },
+      "relative_drop_percent": {
+        "fraction": "352563200/71090929",
+        "value": 4.959327511390377
+      },
+      "cost_per_path": {
+        "measurements": 4,
+        "latency_steps": 4,
+        "answer_bits": 4,
+        "address_bits_shared": 0,
+        "address_bits_explicit": 8,
+        "total_bits_explicit": 12
+      }
+    },
+    {
+      "T": 3,
+      "error": "1/6",
+      "cut": "1/10",
+      "turn_if_no_cut": "0",
+      "fixed_plans": 64,
+      "best_fixed": [
+        0,
+        1,
+        2
+      ],
+      "tied_best_fixed": 24,
+      "policy": {
+        "pixel": 0,
+        "after": {
+          "0": {
+            "pixel": 1,
+            "after": {
+              "0": {
+                "pixel": 0
+              },
+              "1": {
+                "pixel": 2
+              }
+            }
+          },
+          "1": {
+            "pixel": 1,
+            "after": {
+              "0": {
+                "pixel": 2
+              },
+              "1": {
+                "pixel": 0
+              }
+            }
+          }
+        }
+      },
+      "risk": {
+        "fixed": {
+          "fraction": "35008453/215332992",
+          "value": 0.16257821281747667
+        },
+        "adaptive": {
+          "fraction": "12409324007/76770892800",
+          "value": 0.1616410016140909
+        },
+        "greedy": {
+          "fraction": "12409324007/76770892800",
+          "value": 0.1616410016140909
+        },
+        "repeat_first": {
+          "fraction": "511991/2612736",
+          "value": 0.1959597142612189
+        },
+        "uniform_random": {
+          "fraction": "7614143135072891/44074753015265280",
+          "value": 0.17275520823532997
+        },
+        "fixed_ignore_motion": {
+          "fraction": "3834641/23352300",
+          "value": 0.16420827927013612
+        },
+        "fixed_reset": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        }
+      },
+      "absolute_drop": {
+        "fraction": "12828391/13687833600",
+        "value": 0.0009372112033857571
+      },
+      "relative_drop_percent": {
+        "fraction": "1654862439/2870693146",
+        "value": 0.5764678963705583
+      },
+      "cost_per_path": {
+        "measurements": 3,
+        "latency_steps": 3,
+        "answer_bits": 3,
+        "address_bits_shared": 0,
+        "address_bits_explicit": 6,
+        "total_bits_explicit": 9
+      }
+    },
+    {
+      "T": 3,
+      "error": "1/6",
+      "cut": "1",
+      "turn_if_no_cut": "0",
+      "fixed_plans": 64,
+      "best_fixed": [
+        0,
+        0,
+        0
+      ],
+      "tied_best_fixed": 64,
+      "policy": {
+        "pixel": 0,
+        "after": {
+          "0": {
+            "pixel": 0,
+            "after": {
+              "0": {
+                "pixel": 0
+              },
+              "1": {
+                "pixel": 0
+              }
+            }
+          },
+          "1": {
+            "pixel": 0,
+            "after": {
+              "0": {
+                "pixel": 0
+              },
+              "1": {
+                "pixel": 0
+              }
+            }
+          }
+        }
+      },
+      "risk": {
+        "fixed": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        },
+        "adaptive": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        },
+        "greedy": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        },
+        "repeat_first": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        },
+        "uniform_random": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        },
+        "fixed_ignore_motion": {
+          "fraction": "12007/47628",
+          "value": 0.25209960527420844
+        },
+        "fixed_reset": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        }
+      },
+      "absolute_drop": {
+        "fraction": "0",
+        "value": 0.0
+      },
+      "relative_drop_percent": {
+        "fraction": "0",
+        "value": 0.0
+      },
+      "cost_per_path": {
+        "measurements": 3,
+        "latency_steps": 3,
+        "answer_bits": 3,
+        "address_bits_shared": 0,
+        "address_bits_explicit": 6,
+        "total_bits_explicit": 9
+      }
+    },
+    {
+      "T": 4,
+      "error": "1/6",
+      "cut": "0",
+      "turn_if_no_cut": "1",
+      "fixed_plans": 256,
+      "best_fixed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tied_best_fixed": 24,
+      "policy": {
+        "pixel": 0,
+        "after": {
+          "0": {
+            "pixel": 0,
+            "after": {
+              "0": {
+                "pixel": 0,
+                "after": {
+                  "0": {
+                    "pixel": 1
+                  },
+                  "1": {
+                    "pixel": 0
+                  }
+                }
+              },
+              "1": {
+                "pixel": 0,
+                "after": {
+                  "0": {
+                    "pixel": 0
+                  },
+                  "1": {
+                    "pixel": 0
+                  }
+                }
+              }
+            }
+          },
+          "1": {
+            "pixel": 0,
+            "after": {
+              "0": {
+                "pixel": 0,
+                "after": {
+                  "0": {
+                    "pixel": 0
+                  },
+                  "1": {
+                    "pixel": 0
+                  }
+                }
+              },
+              "1": {
+                "pixel": 0,
+                "after": {
+                  "0": {
+                    "pixel": 0
+                  },
+                  "1": {
+                    "pixel": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "risk": {
+        "fixed": {
+          "fraction": "6685/56628",
+          "value": 0.1180511407784135
+        },
+        "adaptive": {
+          "fraction": "4650245/40375764",
+          "value": 0.11517416735445551
+        },
+        "greedy": {
+          "fraction": "4650245/40375764",
+          "value": 0.11517416735445551
+        },
+        "repeat_first": {
+          "fraction": "6685/56628",
+          "value": 0.1180511407784135
+        },
+        "uniform_random": {
+          "fraction": "1228893877727129/9026588607840804",
+          "value": 0.13614156256768695
+        },
+        "fixed_ignore_motion": {
+          "fraction": "4305031/15283164",
+          "value": 0.2816845386204061
+        },
+        "fixed_reset": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        }
+      },
+      "absolute_drop": {
+        "fraction": "80/27807",
+        "value": 0.002876973423957996
+      },
+      "relative_drop_percent": {
+        "fraction": "2323200/953281",
+        "value": 2.43705685941501
+      },
+      "cost_per_path": {
+        "measurements": 4,
+        "latency_steps": 4,
+        "answer_bits": 4,
+        "address_bits_shared": 0,
+        "address_bits_explicit": 8,
+        "total_bits_explicit": 12
+      }
+    },
+    {
+      "T": 4,
+      "error": "1/6",
+      "cut": "1/10",
+      "turn_if_no_cut": "1/2",
+      "fixed_plans": 256,
+      "best_fixed": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "tied_best_fixed": 64,
+      "policy": {
+        "pixel": 0,
+        "after": {
+          "0": {
+            "pixel": 0,
+            "after": {
+              "0": {
+                "pixel": 0,
+                "after": {
+                  "0": {
+                    "pixel": 0
+                  },
+                  "1": {
+                    "pixel": 1
+                  }
+                }
+              },
+              "1": {
+                "pixel": 1,
+                "after": {
+                  "0": {
+                    "pixel": 1
+                  },
+                  "1": {
+                    "pixel": 0
+                  }
+                }
+              }
+            }
+          },
+          "1": {
+            "pixel": 0,
+            "after": {
+              "0": {
+                "pixel": 1,
+                "after": {
+                  "0": {
+                    "pixel": 0
+                  },
+                  "1": {
+                    "pixel": 1
+                  }
+                }
+              },
+              "1": {
+                "pixel": 0,
+                "after": {
+                  "0": {
+                    "pixel": 1
+                  },
+                  "1": {
+                    "pixel": 0
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "risk": {
+        "fixed": {
+          "fraction": "49506073300644276806923/246812574409177843595760",
+          "value": 0.20058164953366886
+        },
+        "adaptive": {
+          "fraction": "2746171045592021921866742712437/13858798341716215902031386111600",
+          "value": 0.19815361894153571
+        },
+        "greedy": {
+          "fraction": "2746171045592021921866742712437/13858798341716215902031386111600",
+          "value": 0.19815361894153571
+        },
+        "repeat_first": {
+          "fraction": "49506073300644276806923/246812574409177843595760",
+          "value": 0.20058164953366886
+        },
+        "uniform_random": {
+          "fraction": "52958479288921661828885337415040613265362273097429433064734211821/262888624368959446084329023668475316893780968212878730386249394960",
+          "value": 0.20144834876763398
+        },
+        "fixed_ignore_motion": {
+          "fraction": "12719674681/49670283000",
+          "value": 0.25608218662655896
+        },
+        "fixed_reset": {
+          "fraction": "23/108",
+          "value": 0.21296296296296297
+        }
+      },
+      "absolute_drop": {
+        "fraction": "239306279785994629579752994252184079/98559828925281887824389865036107279800",
+        "value": 0.002428030592133155
+      },
+      "relative_drop_percent": {
+        "fraction": "1949953717957007199882476108244726661960440/1610873168276281010397359161528154740702219",
+        "value": 1.2104948771625268
+      },
+      "cost_per_path": {
+        "measurements": 4,
+        "latency_steps": 4,
+        "answer_bits": 4,
+        "address_bits_shared": 0,
+        "address_bits_explicit": 8,
+        "total_bits_explicit": 12
+      }
+    }
+  ],
+  "method": "Exact finite-horizon Bellman / Bellman exacto de horizonte finito",
+  "limits": "Synthetic terminal MSE only / Solo ECM final sintético. No photons or video / Sin fotones ni vídeo."
+}

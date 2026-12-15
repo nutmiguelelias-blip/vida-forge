@@ -1,0 +1,76 @@
+{
+  "scope": "known artificial control",
+  "data_words": 16384,
+  "abstention_word": 16384,
+  "data_cases": 49152,
+  "abstention_cases": 3,
+  "queried_blocks": 14336,
+  "payload_bytes": 2048,
+  "fixed_bytes": 18633,
+  "cases": {
+    "red_green": {
+      "orders": 6,
+      "sum_noise_triples": 27,
+      "first_mse": 4266.666666666667,
+      "edge_mse": 3840.1041666666665,
+      "group_mse": 4266.666666666667,
+      "packets": 1024,
+      "active": 1024,
+      "abstained": 0,
+      "proposed_mse": 3022.4166666666665,
+      "mse_fraction": "36269/12",
+      "reduction_pct": 21.29336769293368,
+      "applied_sse": [
+        34136
+      ]
+    },
+    "red_blue": {
+      "orders": 6,
+      "sum_noise_triples": 27,
+      "first_mse": 4266.666666666667,
+      "edge_mse": 3840.1041666666665,
+      "group_mse": 4266.666666666667,
+      "packets": 1024,
+      "active": 0,
+      "abstained": 1024,
+      "proposed_mse": 4266.666666666667,
+      "mse_fraction": "12800/3",
+      "reduction_pct": -11.108097111080971,
+      "applied_sse": [
+        51200
+      ]
+    },
+    "green_blue": {
+      "orders": 6,
+      "sum_noise_triples": 27,
+      "first_mse": 4266.666666666667,
+      "edge_mse": 3840.1041666666665,
+      "group_mse": 4266.666666666667,
+      "packets": 1024,
+      "active": 0,
+      "abstained": 1024,
+      "proposed_mse": 4266.666666666667,
+      "mse_fraction": "12800/3",
+      "reduction_pct": -11.108097111080971,
+      "applied_sse": [
+        51200
+      ]
+    },
+    "gray": {
+      "orders": 1,
+      "sum_noise_triples": 27,
+      "first_mse": 0.0,
+      "edge_mse": 0.0,
+      "group_mse": 0.0,
+      "packets": 1024,
+      "active": 0,
+      "abstained": 1024,
+      "proposed_mse": 0.0,
+      "mse_fraction": "0",
+      "reduction_pct": null,
+      "applied_sse": [
+        0
+      ]
+    }
+  }
+}
