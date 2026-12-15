@@ -1,0 +1,150 @@
+{
+  "variants": {
+    "plain": {
+      "coefficient": 0.0,
+      "rank": 4,
+      "steps": 240,
+      "seed": 6172048,
+      "parameters": 12800,
+      "seconds": 2.0506123999948613,
+      "history": [
+        {
+          "step": 1,
+          "scene": 0,
+          "mse": 0.3553948402404785,
+          "penalty": 0.0,
+          "grad": 0.006471579894423485
+        },
+        {
+          "step": 40,
+          "scene": 4,
+          "mse": 0.4009784460067749,
+          "penalty": 0.0002478735987097025,
+          "grad": 0.03461495041847229
+        },
+        {
+          "step": 80,
+          "scene": 11,
+          "mse": 0.3870902955532074,
+          "penalty": 0.0001852656132541597,
+          "grad": 0.03930431231856346
+        },
+        {
+          "step": 120,
+          "scene": 11,
+          "mse": 0.38470888137817383,
+          "penalty": 0.0002096868702210486,
+          "grad": 0.03882812708616257
+        },
+        {
+          "step": 160,
+          "scene": 3,
+          "mse": 0.35615143179893494,
+          "penalty": 0.0003896284324582666,
+          "grad": 0.040606264024972916
+        },
+        {
+          "step": 200,
+          "scene": 12,
+          "mse": 0.40402624011039734,
+          "penalty": 0.00018101099703926593,
+          "grad": 0.03372404724359512
+        },
+        {
+          "step": 240,
+          "scene": 3,
+          "mse": 0.35456350445747375,
+          "penalty": 0.0004706734325736761,
+          "grad": 0.03560484200716019
+        }
+      ],
+      "sha256": "86d4acd2309e4cdd36b6db679dd5941e56645d4e45d906230f96d0686032052a"
+    },
+    "protected": {
+      "coefficient": 4.0,
+      "rank": 4,
+      "steps": 240,
+      "seed": 6172048,
+      "parameters": 12800,
+      "seconds": 1.0623054999887245,
+      "history": [
+        {
+          "step": 1,
+          "scene": 0,
+          "mse": 0.3553948402404785,
+          "penalty": 0.0,
+          "grad": 0.006471579894423485
+        },
+        {
+          "step": 40,
+          "scene": 4,
+          "mse": 0.40146005153656006,
+          "penalty": 0.00010412198753328994,
+          "grad": 0.03713507577776909
+        },
+        {
+          "step": 80,
+          "scene": 11,
+          "mse": 0.38714656233787537,
+          "penalty": 7.969054422574118e-05,
+          "grad": 0.04375738278031349
+        },
+        {
+          "step": 120,
+          "scene": 11,
+          "mse": 0.3849019706249237,
+          "penalty": 7.150194142013788e-05,
+          "grad": 0.03937213122844696
+        },
+        {
+          "step": 160,
+          "scene": 3,
+          "mse": 0.35642552375793457,
+          "penalty": 0.0001833357528084889,
+          "grad": 0.04395804554224014
+        },
+        {
+          "step": 200,
+          "scene": 12,
+          "mse": 0.40479186177253723,
+          "penalty": 3.775625009438954e-05,
+          "grad": 0.034336261451244354
+        },
+        {
+          "step": 240,
+          "scene": 3,
+          "mse": 0.35497593879699707,
+          "penalty": 0.00018081633606925607,
+          "grad": 0.03783247247338295
+        }
+      ],
+      "sha256": "d636b9f999bfddceb89bb69407e66b6ccb7b391fdc25e836bfe4ac80e82c0450"
+    }
+  },
+  "times": [
+    0.25,
+    0.55,
+    0.85
+  ],
+  "train_key": "29a4a7345aa25c7b8a9a66bb27a213bc3d88af65ed2b48eacd09106f0e1899c4",
+  "scenes": 16,
+  "prompt": "A square optical test chart, random black and white cells at upper left, radial star at upper right, spiral, diagonal edge, grain, colored shapes, six printed characters and two striped targets below.",
+  "feature_hashes": [
+    "e0b7563f0e37efe5b742724fd3b39f1d07c1d1efff18e55bfcf6b30e4dac7cb7",
+    "3a6e22d8b7c7fd8c75b02c47bc0dd36931b72b7a3c7c5228d0ac9ef53a16f08e",
+    "6c1889739a2a366c2d6f2b4dcb4ae8ca84e6338120ef96a90bfd9494e6f44e54",
+    "2b5e2704b6798b9f7ed52188d8dcf74424a261bc24b2d53c264c05233b030611",
+    "372b75d6c5f7bc92e069b3b20b2d732ab0ad8b30ccc890b4b63185bf02cda7c3",
+    "b8ea779e3023a178a69f5a5f9b4079a21575c2d0107804daea59104b32403fe2",
+    "123024fd6274c24064f129607552ddd176d6f08ce4070f02d5c9a8c6ab2aa466",
+    "c4d5814e56310d4a63b6d617996f47651a2af2d93988b0d0a97ba661ed65ca54",
+    "a49f1efec93546fe54797a0fdac1c8ae24a4c6856630d062dc4b8161ce355c7b",
+    "792457d5108e9e7dce06b245d8a99b6b30d3a93841596f7321012ad8819d3e5c",
+    "ef9d5ea20fd83e01c56b0ae6776f6e93bdf53c8178d2333353f4887b7e7a951d",
+    "be8f0f03f004984a07dc69db9f9c1cc1e13f7f4a34635217c93774b42156b748",
+    "856477a9217facbc26a6146893b933084c5b63cbc6c0c234ca679968e6bde33a",
+    "f912dc34988622cc77c6c30a1590592f1880a5dedf5f618d5115a32fb649b399",
+    "8791d9d148226578a234bdb2037a9c53b48184e3f005950d0fde3fe5eb34d13d",
+    "c7479346af2041cd556b7a2a25efd24944b791b37c3e87e94cc4e38e14146798"
+  ]
+}
