@@ -17,6 +17,14 @@ El máximo lineal se obtiene al llenar primero las posiciones con mayor coeficie
 
 Se acepta la propuesta redondeada en una cuádrupla solo si $D\le 0$. El método puede conservar errores de medición. Se informará de ellos junto al porcentaje de cambios aceptados. La garantía cubre la suma de errores cuadrados de las cuatro intensidades. Alguna intensidad individual podría empeorar. Si $p$ ya era compatible, elegir $x=p$ prueba que ningún cambio distinto es seguro para todos los originales. Cuando esto ocurra, abstenerse tiene una razón matemática.
 
+### Prueba de la decisión
+
+[CertifiedChange.lean](../formal/CertifiedChange.lean) prueba que un testigo $z$ válido alcanza el máximo si existe un umbral $t$ con las siguientes propiedades. Cuando $p_i-q_i>t$ se fija $z_i=M$. Cuando $p_i-q_i<t$ se fija $z_i=0$. Si $t$ es positivo, la suma es $U$, y si es negativo, la suma es $L$. El testigo permite decidir sin consultar el original. La prueba incluye el contraejemplo de redondeo y la imposibilidad de cambiar una propuesta ya compatible manteniendo una garantía universal.
+
+[CutWitness.lean](../formal/CutWitness.lean) construye el testigo para cualquiera de los órdenes de los cuatro pesos, incluidos empates, con $1\le M$ y $0\le L\le U\le4M$. Ordena por cinco comparaciones y devuelve el bloque en su orden original. La [implementación de contraste](../vida_forge/cut.py) usa ordenación de NumPy y comprueba directamente las condiciones del umbral. Puede elegir otro testigo al empatar. [El control de decisiones](../scripts/window_cut_audit.py) recalcula el daño sobre ese testigo y exige que la aceptación almacenada coincida. El código de coma flotante y la aritmética de máquina de Python no quedan formalmente verificados por la prueba en Lean.
+
+[Registro de axiomas y huellas](../formal/decisions-axioms.txt) · [Verificador secuencial](../formal/verify_decisions.py). Trece comprobaciones de dependencias del núcleo de Lean 4.36.0 para las tres unidades. Las demostraciones usan un subconjunto de `propext`, `Classical.choice` y `Quot.sound`. No se detectaron pruebas incompletas.
+
 ### Elegir una pregunta
 
 Para dos propuestas proyectadas $a,b$ que comparten el mismo original, el coste de una posición RGB es
@@ -60,11 +68,11 @@ La política minimax se registra aparte. Utiliza las mismas 1 638 consultas por 
 ```powershell
 python -m scripts.window_bruteforce --out ../lab/finite-checks.json
 python -m pytest -q tests/test_window_robust.py
-lean -j1 formal/AskLargest.lean
+python formal/verify_decisions.py
 ```
 
 ## English
 
 The supplement certifies a proposed integer correction by maximizing the difference in squared error over every compatible four-sample original. The difference is affine. A nonpositive maximum certifies aggregate safety for one channel and block. Rejecting an update may leave the original estimate inconsistent with the measured sum.
 
-For active acquisition we maximize the average squared error of two candidates against one shared original. At fixed sum a maximizer can be chosen with at most one nonsaturated coordinate. Order by increasing candidate sum and test the endpoints and the interior multiples of the intensity cap. With independent feasible sets, exact replacement and unit query cost, revealing the largest local risks minimizes the remaining worst-case error. The Lean file verifies the additive selection theorem. Finite enumeration tests the numerical implementation. Realized photographic error may rank policies differently. The primary comparison is the protected Base model, averaged over two seeds per scene and sixteen external references. All policies pay for the same number of answers and mask bits.
+For active acquisition we maximize the average squared error of two candidates against one shared original. At fixed sum a maximizer can be chosen with at most one nonsaturated coordinate. Order by increasing candidate sum and test the endpoints and the interior multiples of the intensity cap. With independent feasible sets, exact replacement and unit query cost, revealing the largest local risks minimizes the remaining worst-case error. The Lean files verify the additive selection theorem, the damage bound under a threshold witness and an explicit construction for all four-coordinate orders. Separate Python checks compare actual decisions with the witness conditions. Finite enumeration tests the numerical implementation. Realized photographic error may rank policies differently. The primary comparison is the protected Base model, averaged over two seeds per scene and sixteen external references. All policies pay for the same number of answers and mask bits.

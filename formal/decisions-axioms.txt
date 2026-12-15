@@ -1,0 +1,17 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+CertifiedChange.lean 5a3b24b0386c3828c1efb0ee0245d1312d93199b069f18b9e9426dac84caeed4
+'CertifiedChange.unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedChange.rounding' depends on axioms: [propext]
+'CertifiedChange.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedChange.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedChange.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+CutWitness.lean 4184b339251d10a947619fb28354ba44f3e585c71ec3fc4cf6f06d9bcd4ba7a5
+'CertifiedChange.existsCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedChange.sortedCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedChange.sortedMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedChange.witnessCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CertifiedChange.witnessMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+AskLargest.lean 623238004f78fdffe5ad2edc9156ecb1547c37de5556a10e35b0c6f6a0c3c636
+'AskLargest.exactWorst' depends on axioms: [propext, Quot.sound]
+'AskLargest.charged' depends on axioms: [propext, Quot.sound]
+'AskLargest.minimax' depends on axioms: [propext, Quot.sound]
