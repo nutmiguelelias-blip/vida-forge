@@ -1,0 +1,37 @@
+# Autoría y verificación en Forge
+
+Miguel coordinó el proyecto como aficionado. Propuso los retos, eligió las preguntas y autorizó compartir los resultados y el código propio. Los modelos de IA ayudaron a escribir el código, preparar las pruebas, revisar los cálculos y documentar los resultados. La coordinación técnica, las ejecuciones locales y la comparación entre rutas se hicieron con Codex. Las revisiones entre programas o agentes del mismo proyecto no sustituyen la réplica por un equipo externo.
+
+## Quién hizo qué
+
+La actividad de Forge registra **30 agentes auxiliares distintos de GPT-6.3 Astra** con inicio y cierre de asignación. El primer reparto incluyó diez. El presupuesto posterior amplió el trabajo a treinta en total. Hubo como máximo tres auxiliares a la vez junto al coordinador técnico. Reutilizar un agente para otro control no lo suma de nuevo. Diecinueve usaron esfuerzo de razonamiento bajo y once medio. No se certifica un nivel de servicio acelerado.
+
+| Asignaciones | Trabajo concretado | Ejemplo que puedes revisar |
+| --- | --- | --- |
+| 01 a 03 | Antecedentes, procedencia y separación de imágenes, cartas con respuestas reservadas | [Datos](DATA.md) y [patrones](PATTERNS.md) |
+| 04 a 07 | Evaluación con y sin referencia, métodos clásicos, ejecución de FLUX y criterios de corrección local | [Evaluador](EVALUATOR.md), [restauración](RESTORE.md), [modelos](FLUX.md) y [corrección](CORRECT.md) |
+| 08 a 10 | Adaptación pequeña, comparador y revisión separada del primer ensayo | [LoRA](LORA.md), [visor](VIEWER.md) y [auditoría](../review/INDEPENDENT.md) |
+| 11 a 15 | Uso sin conexión, revisión de la guía, cuaderno, integridad de entradas y ficha técnica | [Cuaderno CPU](../notebooks/04_ventanas.ipynb), [comprobador](../scripts/window_integrity.py) y [ficha](MODEL_CARD.md) |
+| 16 a 20 | Cotas de error, preparación de evaluación humana, selección formal de consultas, simulación y antecedentes | [Decisiones](ROBUST.md), [Lean](../formal/AskLargest.lean) y [simulador](ASK.md) |
+| 21 a 26 | Costes, verificación de regiones, prueba del límite de daño y de su construcción, reproducción y comparación visual | [Regiones](REGIONES.md), [certificado](../formal/CertifiedChange.lean), [construcción](../formal/CutWitness.lean) y [reproducción](WINDOW-REPLAY.md) |
+| 27 y 28 | Canal pequeño, combinaciones protegidas y revisión de la incertidumbre al elegir entre presupuestos | [Nueve bits](SMALL-CHANNEL.md), [máscaras](../formal/Mask16.lean) y [segunda cuenta](../review/ratecheck.py) |
+| 29 y 30 | Juego de seis estados con movimiento y simulador de detecciones | [Preguntas](SIX-STATES.md) y [conteos](PHASE-COUNTS.md) |
+
+El resto de la integración, los controles de mensajes, la comparación digital y las comprobaciones cruzadas se revisan en los programas y tablas correspondientes. Parte de las ideas y de los ejemplos de comprobación llegaron por una segunda línea de trabajo coordinada por Miguel. [La reproducción del 31,22 %](WAVE-KNOWN.md) lo señala explícitamente. El código recibió también aportes de otra línea de formalización en Lean. Los [archivos de conexión](../formal/conexiones/README.md) conservan su propia auditoría.
+
+## Cómo leer los créditos de modelos y datos
+
+- Black Forest Labs desarrolló FLUX.2 Klein y Hugging Face mantiene Diffusers. Los modelos de generación y edición sí producen candidatos cuando se pide expresamente una ejecución. El [registro de ejecuciones](RUNS.md) y las [versiones](FLUX.md) separan los pasos del modelo de los arreglos hechos con geometría y máscaras.
+- El control de [Segmind Tiny-SD](THIRD-MODEL.md) usa una arquitectura diferente. Sus condiciones de uso y atribución no se confunden con las del código de Forge.
+- Las pruebas fotográficas citan cada colección, el autor cuando está disponible, el archivo y las condiciones de uso. Los [datos de desarrollo](DATA.md), los [objetos del Smithsonian](../data/sequence-sources.json) y las [imágenes de Wikimedia Commons](../data/wave-commons.json) conservan sus licencias. Las personas e instituciones citadas no avalan por ello los resultados.
+- La [licencia MIT](../LICENSE) corresponde al código y a los patrones propios. No otorga derechos nuevos sobre material de terceros. Las herramientas del navegador procesan archivos locales. Que se usara IA al programarlas no significa que envíen las fotos a un modelo.
+
+## Límites y recursos
+
+Las mediciones del proyecto se ejecutaron en el equipo local. La cuenta de Colab se autorizó por el usuario, pero el puente temporal no registró una conexión operativa. Los cuadernos permiten reproducir tareas y se probaron localmente con el alcance que declara cada uno. Ninguna cifra se atribuye a una GPU de Colab. Los entrenamientos de restauración y las adaptaciones experimentales no se ofrecen como pesos descargables. La [reproducción de G33](SEQUENCE-REPLAY.md) aclara la retirada de los coeficientes lineales del árbol público actual.
+
+La evaluación de preferencia humana quedó como instrumento para futuros ensayos. No hay respuestas de participantes. No se han medido el consumo eléctrico del sistema completo, la señal de un dispositivo óptico construido para estas pruebas ni el efecto en la población general. Una consulta simulada o una corrección digital no demuestra que una cámara particular pueda hacerla físicamente.
+
+## English
+
+Miguel coordinated the project as an amateur. Codex and other AI models assisted with implementation, experiments, verification and documentation. Thirty distinct GPT-6.3 Astra subagents handled the tasks above in batches of at most three, apart from the technical coordinator. Reused sessions were counted once. These were internal software checks with shared model ancestry. No human preference results or external peer review are claimed. Executions were local. The Colab bridge was not operational. The original MIT code and chart designs are separate from the licenses for third-party data, models and dependencies.
