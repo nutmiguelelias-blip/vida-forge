@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Generación · V.I.D.A. Forge</title>
+  <link rel="stylesheet" href="web/viewer.css">
+  <link rel="stylesheet" href="web/gallery.css">
+  <script defer src="web/gallery-data.js"></script>
+  <script defer src="web/gallery.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html"><span aria-hidden="true"></span>V.I.D.A. <b>Forge</b></a>
+    <nav>
+      <a id="home" href="index.html"></a>
+      <a class="gh" href="https://github.com/nutmiguelelias-blip/vida-forge">GitHub ↗</a>
+      <button id="lang">EN</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <noscript>Activa JavaScript para comparar las imágenes. Enable JavaScript to compare images.</noscript>
+  <div class="heading">
+    <h1 id="title"></h1>
+    <label><span id="choose"></span><select id="example"></select></label>
+  </div>
+  <div class="layout">
+    <section>
+      <div id="modes" role="group"></div>
+      <div class="bench">
+        <div id="frame">
+          <img id="right" alt="">
+          <canvas id="newGrid" width="768" height="768" aria-hidden="true"></canvas>
+          <div id="layer">
+            <img id="left" alt="">
+            <canvas id="oldGrid" width="768" height="768" aria-hidden="true"></canvas>
+          </div>
+          <div id="divider"><span aria-hidden="true">‹ ›</span></div>
+          <input type="range" id="split" min="0" max="100" value="48">
+        </div>
+      </div>
+      <div class="caption">
+        <span id="legend"></span>
+        <label><span id="seedLabel"></span><select id="seed"></select></label>
+      </div>
+    </section>
+    <aside aria-live="polite">
+      <div class="meta" id="meta"></div>
+      <h2 id="name"></h2>
+      <p id="method"></p>
+      <div id="results"></div>
+      <div class="reading"><strong id="topic"></strong><p id="note"></p></div>
+      <p class="source"><a id="report" href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/results/generation.json"></a></p>
+    </aside>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,1835 @@
+{
+  "cases": {
+    "books-12595": {
+      "generation": {
+        "case": "books",
+        "task": "generate",
+        "seed": 12595,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "462cf00616f78df708d175c6dc9c4ead761365916495da0ef6977bd081186b2c",
+        "rgb_sha256": "957b87e7d76550b93158e345e0e6629e6f65806b4d8e52eea5026b55d676ae10",
+        "protected_boxes": [],
+        "input_rgb_sha256": null,
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "books",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "b786491d0c3f1a7266972303ae49b63c412b15028a92fe5a380d266eddec7c4f",
+          "embedding_sha256": "8ad4ff88ea9352324fab659cd7e62c645b883b471566c80f42d5bd5d9ea6a3c3",
+          "batch": [
+            "books",
+            "shelf_edit"
+          ],
+          "batch_seconds": 23.510989200003678,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1288404992
+        },
+        "gpu_peak_bytes": 925949952,
+        "gpu_reserved_bytes": 1398800384,
+        "sampled_rss_bytes": 1555787776,
+        "generative_s": 73.53851519999444,
+        "cumulative_step_s": [
+          18.908227299994905,
+          36.93236769999203,
+          54.68312299999525,
+          73.0666646999889
+        ]
+      },
+      "diagnosis": {
+        "reason": "evaluated",
+        "boxes": [
+          [
+            30,
+            124,
+            63,
+            261
+          ],
+          [
+            68,
+            123,
+            99,
+            261
+          ],
+          [
+            105,
+            124,
+            135,
+            261
+          ],
+          [
+            140,
+            124,
+            166,
+            261
+          ],
+          [
+            172,
+            124,
+            197,
+            261
+          ],
+          [
+            203,
+            124,
+            228,
+            261
+          ],
+          [
+            235,
+            124,
+            263,
+            261
+          ],
+          [
+            270,
+            124,
+            298,
+            261
+          ],
+          [
+            305,
+            124,
+            331,
+            261
+          ],
+          [
+            338,
+            124,
+            365,
+            261
+          ]
+        ],
+        "accepted": true,
+        "before": {
+          "readable": true,
+          "decoded": [
+            "",
+            "85",
+            "",
+            "L7",
+            "X4",
+            "49",
+            "NS",
+            "EE",
+            "ASB",
+            "06"
+          ],
+          "confidence": [
+            0,
+            93,
+            0,
+            86,
+            0,
+            0,
+            95,
+            0,
+            48,
+            94
+          ],
+          "exact_codes": 1,
+          "cer": 0.8
+        },
+        "after": {
+          "readable": true,
+          "decoded": [
+            "K2",
+            "R8",
+            "B4",
+            "L7",
+            "XI",
+            "C9",
+            "P5",
+            "N3",
+            "S6",
+            "AO"
+          ],
+          "confidence": [
+            91,
+            88,
+            92,
+            91,
+            20,
+            0,
+            79,
+            88,
+            0,
+            95
+          ],
+          "exact_codes": 8,
+          "cer": 0.1
+        },
+        "history": [
+          {
+            "font_scale": 1.0,
+            "score": {
+              "readable": true,
+              "decoded": [
+                "K2",
+                "R8",
+                "B4",
+                "L7",
+                "XI",
+                "C9",
+                "P5",
+                "N3",
+                "S6",
+                "AO"
+              ],
+              "confidence": [
+                91,
+                88,
+                92,
+                91,
+                20,
+                0,
+                79,
+                88,
+                0,
+                95
+              ],
+              "exact_codes": 8,
+              "cer": 0.1
+            },
+            "accepted": true
+          },
+          {
+            "font_scale": 0.87,
+            "score": {
+              "readable": true,
+              "decoded": [
+                "K2",
+                "R8",
+                "B4",
+                "U7",
+                "XA",
+                "C",
+                "P5",
+                "N3",
+                "S6",
+                "AO"
+              ],
+              "confidence": [
+                91,
+                0,
+                88,
+                26,
+                60,
+                0,
+                55,
+                89,
+                0,
+                89
+              ],
+              "exact_codes": 6,
+              "cer": 0.2
+            },
+            "accepted": false
+          }
+        ],
+        "outside_unchanged": true
+      },
+      "corrected_file_sha256": "5c8fa3500207f3a79946105f30e5fbf432ef75fc29bfdcace6882fe67bd28c8b",
+      "review_seconds": 0.46369309999863617
+    },
+    "books-12596": {
+      "generation": {
+        "case": "books",
+        "task": "generate",
+        "seed": 12596,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "3c40a6eae8350bc7f0062cb74125009459fd87cadc97cd12a59fd31604d50a2f",
+        "rgb_sha256": "98c518cb38863d43d762adbfc713a1a951f31853b1e9709378e3ec9a7fce93e2",
+        "protected_boxes": [],
+        "input_rgb_sha256": null,
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "books",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "b786491d0c3f1a7266972303ae49b63c412b15028a92fe5a380d266eddec7c4f",
+          "embedding_sha256": "8ad4ff88ea9352324fab659cd7e62c645b883b471566c80f42d5bd5d9ea6a3c3",
+          "batch": [
+            "books",
+            "shelf_edit"
+          ],
+          "batch_seconds": 23.510989200003678,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1288404992
+        },
+        "gpu_peak_bytes": 928833536,
+        "gpu_reserved_bytes": 1396703232,
+        "sampled_rss_bytes": 1596354560,
+        "generative_s": 73.1654880999995,
+        "cumulative_step_s": [
+          18.779407999987598,
+          36.72359679998772,
+          54.85491949999414,
+          72.6970641999942
+        ]
+      },
+      "diagnosis": {
+        "reason": "no_ten_labels",
+        "accepted": false
+      },
+      "corrected_file_sha256": "3c40a6eae8350bc7f0062cb74125009459fd87cadc97cd12a59fd31604d50a2f",
+      "review_seconds": 0.007523899999796413
+    },
+    "books-12597": {
+      "generation": {
+        "case": "books",
+        "task": "generate",
+        "seed": 12597,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "680765c0784b616a43c2a68424e849c9ba6ea195aef35f3b8609751b696164cf",
+        "rgb_sha256": "708262ccfe4772b7160d417282260d127e9543a640746c0160167054645734ec",
+        "protected_boxes": [],
+        "input_rgb_sha256": null,
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "books",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "b786491d0c3f1a7266972303ae49b63c412b15028a92fe5a380d266eddec7c4f",
+          "embedding_sha256": "8ad4ff88ea9352324fab659cd7e62c645b883b471566c80f42d5bd5d9ea6a3c3",
+          "batch": [
+            "books",
+            "shelf_edit"
+          ],
+          "batch_seconds": 23.510989200003678,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1288404992
+        },
+        "gpu_peak_bytes": 928833536,
+        "gpu_reserved_bytes": 1396703232,
+        "sampled_rss_bytes": 1370402816,
+        "generative_s": 71.64885789999971,
+        "cumulative_step_s": [
+          18.27649509999901,
+          35.81634849999682,
+          53.44631389999995,
+          71.14536389999557
+        ]
+      },
+      "diagnosis": {
+        "reason": "no_ten_labels",
+        "accepted": false
+      },
+      "corrected_file_sha256": "680765c0784b616a43c2a68424e849c9ba6ea195aef35f3b8609751b696164cf",
+      "review_seconds": 0.004854799990425818
+    },
+    "cafe-12571": {
+      "generation": {
+        "case": "cafe",
+        "task": "generate",
+        "seed": 12571,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "bd6aede743493149d510e586d6b88587a88bde97ce3ea9b83584f9d286cfef1a",
+        "rgb_sha256": "ed8f045e13c03276f345e9f8a311982f7e514d3fe123103a048b4ed87e55c2c3",
+        "protected_boxes": [],
+        "input_rgb_sha256": null,
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "cafe",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "4ef1c7a176785d8ca17412c4bb4d46132d089e1f4cc65bdd5deb0f8a0adc86fc",
+          "embedding_sha256": "321a56ac758ebe4ec22a966d3ee8dcb13db5ab77ac4bc0f1a5ef9839f9620401",
+          "batch": [
+            "cafe",
+            "clock"
+          ],
+          "batch_seconds": 27.733032299991464,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1207578624
+        },
+        "gpu_peak_bytes": 927784960,
+        "gpu_reserved_bytes": 1396703232,
+        "sampled_rss_bytes": 1539887104,
+        "generative_s": 81.32320949999848,
+        "cumulative_step_s": [
+          19.57030009999289,
+          40.27213569999731,
+          60.551920999991125,
+          80.32035679998808
+        ]
+      },
+      "diagnosis": {
+        "whole": {
+          "text": "AA C",
+          "expected": "CAFÉ MIGUEL",
+          "cer": 0.8181818181818182,
+          "confidence": 52
+        },
+        "fixed": {
+          "text": "CAFÉ MIGUEL",
+          "expected": "CAFÉ MIGUEL",
+          "cer": 0.0,
+          "confidence": 95
+        }
+      },
+      "corrected_file_sha256": null,
+      "review_seconds": 0.274230399998487
+    },
+    "cafe-12572": {
+      "generation": {
+        "case": "cafe",
+        "task": "generate",
+        "seed": 12572,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "9dbbaf033db6149abfa0dd5c2e7708f762dae783258275b41d3104b9f2c4370d",
+        "rgb_sha256": "963830daa4b01ebac6bf0fe49dfca87a4495d3e93abd058320db5427935f08e5",
+        "protected_boxes": [],
+        "input_rgb_sha256": null,
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "cafe",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "4ef1c7a176785d8ca17412c4bb4d46132d089e1f4cc65bdd5deb0f8a0adc86fc",
+          "embedding_sha256": "321a56ac758ebe4ec22a966d3ee8dcb13db5ab77ac4bc0f1a5ef9839f9620401",
+          "batch": [
+            "cafe",
+            "clock"
+          ],
+          "batch_seconds": 27.733032299991464,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1207578624
+        },
+        "gpu_peak_bytes": 928833536,
+        "gpu_reserved_bytes": 1396703232,
+        "sampled_rss_bytes": 1596358656,
+        "generative_s": 74.96020750000025,
+        "cumulative_step_s": [
+          18.02432840000256,
+          36.04790109999885,
+          55.664851400011685,
+          74.47491720000107
+        ]
+      },
+      "diagnosis": {
+        "whole": {
+          "text": "1 | CAF S MIGUEL => SS —",
+          "expected": "CAFÉ MIGUEL",
+          "cer": 1.2727272727272727,
+          "confidence": 75
+        },
+        "fixed": {
+          "text": "-MIGUEL",
+          "expected": "CAFÉ MIGUEL",
+          "cer": 0.45454545454545453,
+          "confidence": 59
+        }
+      },
+      "corrected_file_sha256": null,
+      "review_seconds": 0.36686870000266936
+    },
+    "cafe-12573": {
+      "generation": {
+        "case": "cafe",
+        "task": "generate",
+        "seed": 12573,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "83bef172a81765599e1176c508e060e2995e393b88cba26011dc083fbbd14c09",
+        "rgb_sha256": "e7a5f5e2e429c4fb97462e4704e6b613b1197511c7584bc4fc584a5a31768dcb",
+        "protected_boxes": [],
+        "input_rgb_sha256": null,
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "cafe",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "4ef1c7a176785d8ca17412c4bb4d46132d089e1f4cc65bdd5deb0f8a0adc86fc",
+          "embedding_sha256": "321a56ac758ebe4ec22a966d3ee8dcb13db5ab77ac4bc0f1a5ef9839f9620401",
+          "batch": [
+            "cafe",
+            "clock"
+          ],
+          "batch_seconds": 27.733032299991464,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1207578624
+        },
+        "gpu_peak_bytes": 928833536,
+        "gpu_reserved_bytes": 1396703232,
+        "sampled_rss_bytes": 732901376,
+        "generative_s": 73.67137090000324,
+        "cumulative_step_s": [
+          18.265644500002963,
+          35.85476690001087,
+          53.82919390000461,
+          73.199783700009
+        ]
+      },
+      "diagnosis": {
+        "whole": {
+          "text": "CAFE MIGUEL 0 TT SAA",
+          "expected": "CAFÉ MIGUEL",
+          "cer": 0.9090909090909091,
+          "confidence": 56
+        },
+        "fixed": {
+          "text": "CAFÉ MIGUEL",
+          "expected": "CAFÉ MIGUEL",
+          "cer": 0.0,
+          "confidence": 96
+        }
+      },
+      "corrected_file_sha256": null,
+      "review_seconds": 0.40412419999483973
+    },
+    "clock-12583": {
+      "generation": {
+        "case": "clock",
+        "task": "generate",
+        "seed": 12583,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "cdb315e230b01b7a377a92db69b61478b9d964706a97256e092ecd8096a63afd",
+        "rgb_sha256": "8a732c265da5d4156ce12006b9168f243d5e0d9853491e10d41fb498e63e0cf4",
+        "protected_boxes": [],
+        "input_rgb_sha256": null,
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "clock",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "d3e48dfb877c3c89100efa1ba5a17edf28314469f73a2f34515606e1007b1aac",
+          "embedding_sha256": "e1daadc57aa0739bf639864f4abe18c6aa97f966320ef7f1c2eadd67344a94b9",
+          "batch": [
+            "cafe",
+            "clock"
+          ],
+          "batch_seconds": 27.733032299991464,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1223405568
+        },
+        "gpu_peak_bytes": 928833536,
+        "gpu_reserved_bytes": 1396703232,
+        "sampled_rss_bytes": 1541480448,
+        "generative_s": 79.07832889999554,
+        "cumulative_step_s": [
+          19.909393900001305,
+          38.61422199998924,
+          58.20141509998939,
+          78.57834860000003
+        ]
+      },
+      "diagnosis": {
+        "accepted": true,
+        "target": [
+          318.5,
+          222.0
+        ],
+        "before": {
+          "x": 192.0,
+          "y": 190.07999999999998,
+          "radius": 155.51999999999998,
+          "hour": 311.0,
+          "minute": 61.0,
+          "hour_length": 0.5850000000000004,
+          "minute_length": 0.7250000000000005,
+          "score": 0.9999000430107117
+        },
+        "after": {
+          "x": 192.0,
+          "y": 190.07999999999998,
+          "radius": 155.51999999999998,
+          "hour": 318.5,
+          "minute": 222.0,
+          "hour_length": 0.4450000000000003,
+          "minute_length": 0.6100000000000004,
+          "score": 0.8894241452217102
+        },
+        "reason": "verified",
+        "initial_errors": {
+          "hour_degrees": 7.5,
+          "minute_degrees": 161.0
+        },
+        "outside_unchanged": true,
+        "digit_fragments_unchanged": true,
+        "protected_dark_pixels": 77,
+        "changed_pixels": 5418,
+        "proposed_errors": {
+          "hour_degrees": 0.0,
+          "minute_degrees": 0.0
+        },
+        "check_before": {
+          "angles": [
+            311.9839966414857,
+            59.64679530768941
+          ],
+          "errors": [
+            6.516003358514297,
+            162.35320469231058
+          ]
+        },
+        "check_after": {
+          "angles": [
+            319.91815819037583,
+            223.1438834380936
+          ],
+          "errors": [
+            1.4181581903758342,
+            1.14388343809361
+          ]
+        }
+      },
+      "corrected_file_sha256": "7ab93809529a9453261b694cdf383ca608a9ebad0ddf912001833e51963b2450",
+      "review_seconds": 0.7955197999981465
+    },
+    "clock-12584": {
+      "generation": {
+        "case": "clock",
+        "task": "generate",
+        "seed": 12584,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "c12784eb401e71796642018f08483b2627d0f3853f60b57314ba4ebcb972a1fc",
+        "rgb_sha256": "8f490d4c621cc78f4822562252c11d52afae98bf300ef3858c9b102dd4041fab",
+        "protected_boxes": [],
+        "input_rgb_sha256": null,
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "clock",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "d3e48dfb877c3c89100efa1ba5a17edf28314469f73a2f34515606e1007b1aac",
+          "embedding_sha256": "e1daadc57aa0739bf639864f4abe18c6aa97f966320ef7f1c2eadd67344a94b9",
+          "batch": [
+            "cafe",
+            "clock"
+          ],
+          "batch_seconds": 27.733032299991464,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1223405568
+        },
+        "gpu_peak_bytes": 927784960,
+        "gpu_reserved_bytes": 1396703232,
+        "sampled_rss_bytes": 1587666944,
+        "generative_s": 73.8290382999985,
+        "cumulative_step_s": [
+          18.03361389999918,
+          35.99583260000509,
+          54.36484980001114,
+          72.9531549000094
+        ]
+      },
+      "diagnosis": {
+        "accepted": true,
+        "target": [
+          318.5,
+          222.0
+        ],
+        "before": {
+          "x": 190.07999999999998,
+          "y": 190.07999999999998,
+          "radius": 167.04,
+          "hour": 307.5,
+          "minute": 55.5,
+          "hour_length": 0.5450000000000004,
+          "minute_length": 0.7250000000000005,
+          "score": 0.9983517527580261
+        },
+        "after": {
+          "x": 190.07999999999998,
+          "y": 190.07999999999998,
+          "radius": 167.04,
+          "hour": 318.5,
+          "minute": 222.0,
+          "hour_length": 0.4450000000000003,
+          "minute_length": 0.6100000000000004,
+          "score": 0.888860285282135
+        },
+        "reason": "verified",
+        "initial_errors": {
+          "hour_degrees": 11.0,
+          "minute_degrees": 166.5
+        },
+        "outside_unchanged": true,
+        "digit_fragments_unchanged": true,
+        "protected_dark_pixels": 397,
+        "changed_pixels": 5670,
+        "proposed_errors": {
+          "hour_degrees": 0.0,
+          "minute_degrees": 0.0
+        },
+        "check_before": {
+          "angles": [
+            307.84051538024124,
+            53.07762385166813
+          ],
+          "errors": [
+            10.659484619758757,
+            168.92237614833186
+          ]
+        },
+        "check_after": {
+          "angles": [
+            318.3203720006267,
+            224.23656062008118
+          ],
+          "errors": [
+            0.179627999373281,
+            2.2365606200811783
+          ]
+        }
+      },
+      "corrected_file_sha256": "89206ab495d68d4b1f2e85dafe3d1b10b58658e6344c66362fc6b5dbfc2c5288",
+      "review_seconds": 0.5917862000060268
+    },
+    "clock-12585": {
+      "generation": {
+        "case": "clock",
+        "task": "generate",
+        "seed": 12585,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "df3a1fe8ea82f49cd5a62ba210cc336b68d40250b9ceded31531106143addfc3",
+        "rgb_sha256": "278821a5a0934f3d4c47bb066abaaac8f4bc49a5c414ba3329ae778fbdc50595",
+        "protected_boxes": [],
+        "input_rgb_sha256": null,
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "clock",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "d3e48dfb877c3c89100efa1ba5a17edf28314469f73a2f34515606e1007b1aac",
+          "embedding_sha256": "e1daadc57aa0739bf639864f4abe18c6aa97f966320ef7f1c2eadd67344a94b9",
+          "batch": [
+            "cafe",
+            "clock"
+          ],
+          "batch_seconds": 27.733032299991464,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1223405568
+        },
+        "gpu_peak_bytes": 928833536,
+        "gpu_reserved_bytes": 1396703232,
+        "sampled_rss_bytes": 1504395264,
+        "generative_s": 77.51888000000326,
+        "cumulative_step_s": [
+          19.117265100008808,
+          39.58718720001343,
+          58.5849304000003,
+          77.04462490000878
+        ]
+      },
+      "diagnosis": {
+        "accepted": true,
+        "target": [
+          318.5,
+          222.0
+        ],
+        "before": {
+          "x": 192.0,
+          "y": 193.92,
+          "radius": 149.76,
+          "hour": 308.5,
+          "minute": 53.0,
+          "hour_length": 0.6300000000000004,
+          "minute_length": 0.7250000000000005,
+          "score": 0.9999725818634033
+        },
+        "after": {
+          "x": 192.0,
+          "y": 193.92,
+          "radius": 149.76,
+          "hour": 318.5,
+          "minute": 222.0,
+          "hour_length": 0.4450000000000003,
+          "minute_length": 0.6100000000000004,
+          "score": 0.889581024646759
+        },
+        "reason": "verified",
+        "initial_errors": {
+          "hour_degrees": 10.0,
+          "minute_degrees": 169.0
+        },
+        "outside_unchanged": true,
+        "digit_fragments_unchanged": true,
+        "protected_dark_pixels": 0,
+        "changed_pixels": 4943,
+        "proposed_errors": {
+          "hour_degrees": 0.0,
+          "minute_degrees": 0.0
+        },
+        "check_before": {
+          "angles": [
+            307.00049767352976,
+            54.3189375200664
+          ],
+          "errors": [
+            11.499502326470235,
+            167.6810624799336
+          ]
+        },
+        "check_after": {
+          "angles": [
+            316.9258339861611,
+            220.8429973759432
+          ],
+          "errors": [
+            1.5741660138389193,
+            1.157002624056787
+          ]
+        }
+      },
+      "corrected_file_sha256": "e9fb7c6c21825d8f3ed7743e69bc01e3a09895c9e014216d61a79591be6c91b8",
+      "review_seconds": 0.5675488999986555
+    },
+    "history-12655": {
+      "generation": {
+        "case": "history",
+        "task": "restore",
+        "seed": 12655,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "1063789536e00467f7dec65ffb4ddc6c74aa439cb4b54eccba7a30ad0b924d50",
+        "rgb_sha256": "24b5724baf5edc5282fdf7bf9e329152a0a75f409a8a6056d4c380faa5d0db2c",
+        "protected_boxes": [],
+        "input_rgb_sha256": "31f90596944b2dd02644cd2912fa3d9ba566eeed09afd3e7d64eba10d9638733",
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "history",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "e7a1eb1908692f5e564a8d1d05d4aa750287fe6185512b66f11e150966bc6c54",
+          "embedding_sha256": "f9e95daaf1838868ad83b26b979d2ca63478b82eab34a9c586eba17cef2bc1b9",
+          "batch": [
+            "poster",
+            "history"
+          ],
+          "batch_seconds": 21.38740279999911,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1323823104
+        },
+        "gpu_peak_bytes": 1027786752,
+        "gpu_reserved_bytes": 1593835520,
+        "sampled_rss_bytes": 1558708224,
+        "generative_s": 80.31938390000141,
+        "cumulative_step_s": [
+          21.326657199999318,
+          41.587961500001256,
+          60.653555900003994,
+          79.84437269999762
+        ]
+      },
+      "diagnosis": {
+        "degraded": {
+          "mae": 0.0057698304983933605,
+          "psnr": 33.57425996673895,
+          "ssim": 0.942958436742222,
+          "lpips_squeeze": 0.08299997448921204
+        },
+        "unsharp": {
+          "mae": 0.005529315171520571,
+          "psnr": 34.37285577694659,
+          "ssim": 0.9450621374920329,
+          "lpips_squeeze": 0.07421700656414032
+        },
+        "flux": {
+          "mae": 0.0086613190126204,
+          "psnr": 31.50551738302245,
+          "ssim": 0.9275799336689797,
+          "lpips_squeeze": 0.042971424758434296
+        }
+      },
+      "corrected_file_sha256": null,
+      "review_seconds": 3.161825500006671
+    },
+    "nature-12631": {
+      "generation": {
+        "case": "nature",
+        "task": "generate",
+        "seed": 12631,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "ee1e9aa95772231a36debbc2530174c92ffb5000a6a289e6b733bc4510d5c48b",
+        "rgb_sha256": "c475aad836852541dee9073bf36f8af85d33e703d65f0f8d4d811cfa1593fba9",
+        "protected_boxes": [],
+        "input_rgb_sha256": null,
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "nature",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "5824e591bc9e16d7e614f6595d92c6cea49a39478c81b7bc5ac21391a4dee957",
+          "embedding_sha256": "d654b96876cb3dad788dc0645919a30511da9abb6125d3a945a43330a1cde5b8",
+          "batch": [
+            "water",
+            "nature"
+          ],
+          "batch_seconds": 22.34305179999501,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1336221696
+        },
+        "gpu_peak_bytes": 925949952,
+        "gpu_reserved_bytes": 1398800384,
+        "sampled_rss_bytes": 1555886080,
+        "generative_s": 70.80467900000804,
+        "cumulative_step_s": [
+          17.57853700000851,
+          35.17719020000368,
+          52.62602239999978,
+          70.31360219999624
+        ]
+      },
+      "diagnosis": {
+        "noise_proxy": 0.016191178090988002,
+        "blur_proxy": 0.6428451130915354,
+        "repeat_proxy": 0.009091194247177707,
+        "repeat_lag_yx": [
+          0,
+          32
+        ],
+        "near_nyquist": 0.026248190634162772,
+        "halo_proxy": 0.0178133497508511
+      },
+      "corrected_file_sha256": null,
+      "review_seconds": 0.0810283999890089
+    },
+    "poster-12643": {
+      "generation": {
+        "case": "poster",
+        "task": "edit",
+        "seed": 12643,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "8fd5ee6a9cc62ee976e52536553f3f852e54493639f3e6f650681a313cd4df74",
+        "rgb_sha256": "8fa16b4b5d6592c07e952ffd80d548252c16d1b8387bbca96fef9a7972b34510",
+        "protected_boxes": [
+          [
+            96,
+            96,
+            288,
+            288
+          ]
+        ],
+        "input_rgb_sha256": "61f726893b3f7ea7a483292c684dd110d2936654d23d42b07c7610f7dac75738",
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "poster",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "6345dfd4f776fd2788c4898ca93bf869425bca2642c26195aa9c97afb971bbc1",
+          "embedding_sha256": "b28a446c6333c659c1937cf128add3baabe9a3f1eec8ffeaff1e17ebb3d5b295",
+          "batch": [
+            "poster",
+            "history"
+          ],
+          "batch_seconds": 21.38740279999911,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1339547648
+        },
+        "gpu_peak_bytes": 1030408192,
+        "gpu_reserved_bytes": 1572864000,
+        "sampled_rss_bytes": 1550602240,
+        "generative_s": 81.93254250001337,
+        "cumulative_step_s": [
+          22.3253640000039,
+          40.79302130000724,
+          61.840013100008946,
+          81.43264350001118
+        ]
+      },
+      "diagnosis": {
+        "outside_unchanged": true,
+        "protected_pixels": 36864,
+        "output_change_outside": 0.49059969186782837,
+        "before": {
+          "mae": 0.13672730326652527,
+          "wrong_pixels": 36853,
+          "bits_wrong": 0,
+          "bits_total": 256,
+          "code": "V9L5G0",
+          "cer": 0.0,
+          "reference_code": "V9L5G0"
+        },
+        "after": {
+          "mae": 0.0,
+          "wrong_pixels": 0,
+          "bits_wrong": 0,
+          "bits_total": 256,
+          "code": "V9L5G0",
+          "cer": 0.0,
+          "reference_code": "V9L5G0"
+        }
+      },
+      "corrected_file_sha256": "47d8e6d5b94158e17442b6eebaecc82b3c652629b8d4ed56ecbc9e2eb3371886",
+      "review_seconds": 0.05234659998677671
+    },
+    "poster-12644": {
+      "generation": {
+        "case": "poster",
+        "task": "edit",
+        "seed": 12644,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "2d7f9814987d8b24291a33b2c7615bc68eee4e549cce7410f576439e3ce24215",
+        "rgb_sha256": "7e652bf643269f7aace20c0d3e766ee0f43c16a44652559ff29a5e64c566771a",
+        "protected_boxes": [
+          [
+            96,
+            96,
+            288,
+            288
+          ]
+        ],
+        "input_rgb_sha256": "61f726893b3f7ea7a483292c684dd110d2936654d23d42b07c7610f7dac75738",
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "poster",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "6345dfd4f776fd2788c4898ca93bf869425bca2642c26195aa9c97afb971bbc1",
+          "embedding_sha256": "b28a446c6333c659c1937cf128add3baabe9a3f1eec8ffeaff1e17ebb3d5b295",
+          "batch": [
+            "poster",
+            "history"
+          ],
+          "batch_seconds": 21.38740279999911,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1339547648
+        },
+        "gpu_peak_bytes": 1030408192,
+        "gpu_reserved_bytes": 1572864000,
+        "sampled_rss_bytes": 1596186624,
+        "generative_s": 77.46275980000792,
+        "cumulative_step_s": [
+          19.378925700002583,
+          38.88092250000045,
+          57.94755270000314,
+          76.97468339999614
+        ]
+      },
+      "diagnosis": {
+        "outside_unchanged": true,
+        "protected_pixels": 36864,
+        "output_change_outside": 0.5897660255432129,
+        "before": {
+          "mae": 0.19544965028762817,
+          "wrong_pixels": 36308,
+          "bits_wrong": 0,
+          "bits_total": 256,
+          "code": "V9L5G0",
+          "cer": 0.0,
+          "reference_code": "V9L5G0"
+        },
+        "after": {
+          "mae": 0.0,
+          "wrong_pixels": 0,
+          "bits_wrong": 0,
+          "bits_total": 256,
+          "code": "V9L5G0",
+          "cer": 0.0,
+          "reference_code": "V9L5G0"
+        }
+      },
+      "corrected_file_sha256": "27d505206756bf8431d8c58e95765d8902c207b3a75a21391aeec893a895677f",
+      "review_seconds": 0.045692700005020015
+    },
+    "poster-12645": {
+      "generation": {
+        "case": "poster",
+        "task": "edit",
+        "seed": 12645,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "bac10e0f1981f710fbf9586f5fe191342e1d69f2c7cb2c25a28fd87b98b13aac",
+        "rgb_sha256": "995eb0c04bf1e1a4675e8a21b5a9903f65eb678752dc7469cb4559277dee532d",
+        "protected_boxes": [
+          [
+            96,
+            96,
+            288,
+            288
+          ]
+        ],
+        "input_rgb_sha256": "61f726893b3f7ea7a483292c684dd110d2936654d23d42b07c7610f7dac75738",
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "poster",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "6345dfd4f776fd2788c4898ca93bf869425bca2642c26195aa9c97afb971bbc1",
+          "embedding_sha256": "b28a446c6333c659c1937cf128add3baabe9a3f1eec8ffeaff1e17ebb3d5b295",
+          "batch": [
+            "poster",
+            "history"
+          ],
+          "batch_seconds": 21.38740279999911,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1339547648
+        },
+        "gpu_peak_bytes": 1030408192,
+        "gpu_reserved_bytes": 1572864000,
+        "sampled_rss_bytes": 1372155904,
+        "generative_s": 71.6282452000014,
+        "cumulative_step_s": [
+          18.80106969999906,
+          35.95265079999808,
+          52.79742429999169,
+          71.15623469999991
+        ]
+      },
+      "diagnosis": {
+        "outside_unchanged": true,
+        "protected_pixels": 36864,
+        "output_change_outside": 0.5694796442985535,
+        "before": {
+          "mae": 0.3184000253677368,
+          "wrong_pixels": 36828,
+          "bits_wrong": 118,
+          "bits_total": 256,
+          "code": "S7S5S5",
+          "cer": 0.8333333333333334,
+          "reference_code": "V9L5G0"
+        },
+        "after": {
+          "mae": 0.0,
+          "wrong_pixels": 0,
+          "bits_wrong": 0,
+          "bits_total": 256,
+          "code": "V9L5G0",
+          "cer": 0.0,
+          "reference_code": "V9L5G0"
+        }
+      },
+      "corrected_file_sha256": "0e0170d36da50af0848abcd3bc7c309d272f2bfa6f2d589487c03f80817ec8ab",
+      "review_seconds": 0.047440199996344745
+    },
+    "shelf_edit-12607": {
+      "generation": {
+        "case": "shelf_edit",
+        "task": "edit",
+        "seed": 12607,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "2881873a67ef368b058a72b52dea956c8a849d292eabd59688fe66e8d1ea5d9e",
+        "rgb_sha256": "9cde4ed76b04b88725fb1767d1ac9a09076ad94b188fd08c09e0faf82e72ea97",
+        "protected_boxes": [
+          [
+            14,
+            192,
+            44,
+            222
+          ],
+          [
+            50,
+            192,
+            80,
+            222
+          ],
+          [
+            86,
+            192,
+            116,
+            222
+          ],
+          [
+            122,
+            192,
+            152,
+            222
+          ],
+          [
+            158,
+            192,
+            188,
+            222
+          ],
+          [
+            194,
+            192,
+            224,
+            222
+          ],
+          [
+            230,
+            192,
+            260,
+            222
+          ],
+          [
+            266,
+            192,
+            296,
+            222
+          ],
+          [
+            302,
+            192,
+            332,
+            222
+          ],
+          [
+            338,
+            192,
+            368,
+            222
+          ]
+        ],
+        "input_rgb_sha256": "9c02b31216a3b402aa318242bd2cca57df1a02443d75a550ec08a11b6d7f5cab",
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "shelf_edit",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "119ce02bfbe9eee9c73856502a03bba4a1e2fdaa5c36be2dccc8dfa6be27234b",
+          "embedding_sha256": "205af1635bfed8d4b61c98d8f1117a92696e7d2f1af802cb0920ccf543d53d6e",
+          "batch": [
+            "books",
+            "shelf_edit"
+          ],
+          "batch_seconds": 23.510989200003678,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1272688640
+        },
+        "gpu_peak_bytes": 1029883904,
+        "gpu_reserved_bytes": 1551892480,
+        "sampled_rss_bytes": 1557729280,
+        "generative_s": 85.1270191000076,
+        "cumulative_step_s": [
+          22.77872610000486,
+          42.69537270000728,
+          63.56617639999604,
+          84.54617100000905
+        ]
+      },
+      "diagnosis": {
+        "outside_unchanged": true,
+        "protected_pixels": 9000,
+        "output_change_outside": 0.5358229875564575,
+        "before": {
+          "mae": 0.3962847888469696,
+          "wrong_pixels": 9000,
+          "readable": true,
+          "decoded": [
+            "K2",
+            "R8",
+            "B4",
+            "74",
+            "XI",
+            "",
+            "PS",
+            "NG",
+            "SB",
+            "AO"
+          ],
+          "confidence": [
+            92,
+            11,
+            77,
+            26,
+            21,
+            0,
+            54,
+            94,
+            21,
+            89
+          ],
+          "exact_codes": 3,
+          "cer": 0.45
+        },
+        "after": {
+          "mae": 0.0,
+          "wrong_pixels": 0,
+          "readable": true,
+          "decoded": [
+            "K2",
+            "R8",
+            "B4",
+            "L7",
+            "X1",
+            "C9",
+            "P5",
+            "N3",
+            "S6",
+            "AO"
+          ],
+          "confidence": [
+            91,
+            0,
+            90,
+            92,
+            77,
+            0,
+            92,
+            76,
+            0,
+            96
+          ],
+          "exact_codes": 9,
+          "cer": 0.05
+        }
+      },
+      "corrected_file_sha256": "4617eca4856024ab6da97f41bf062684e6c960d326d927128628239af8ec62a0",
+      "review_seconds": 0.3245801000011852
+    },
+    "shelf_edit-12608": {
+      "generation": {
+        "case": "shelf_edit",
+        "task": "edit",
+        "seed": 12608,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "22f00fe20854aae3143aef99996bbf101c75e779b51d91c22cf8f02eb5907768",
+        "rgb_sha256": "40f09a6f2122c35183fd0544bb2e3a21ab77907fda6d6f05b6e7b3e878d714ea",
+        "protected_boxes": [
+          [
+            14,
+            192,
+            44,
+            222
+          ],
+          [
+            50,
+            192,
+            80,
+            222
+          ],
+          [
+            86,
+            192,
+            116,
+            222
+          ],
+          [
+            122,
+            192,
+            152,
+            222
+          ],
+          [
+            158,
+            192,
+            188,
+            222
+          ],
+          [
+            194,
+            192,
+            224,
+            222
+          ],
+          [
+            230,
+            192,
+            260,
+            222
+          ],
+          [
+            266,
+            192,
+            296,
+            222
+          ],
+          [
+            302,
+            192,
+            332,
+            222
+          ],
+          [
+            338,
+            192,
+            368,
+            222
+          ]
+        ],
+        "input_rgb_sha256": "9c02b31216a3b402aa318242bd2cca57df1a02443d75a550ec08a11b6d7f5cab",
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "shelf_edit",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "119ce02bfbe9eee9c73856502a03bba4a1e2fdaa5c36be2dccc8dfa6be27234b",
+          "embedding_sha256": "205af1635bfed8d4b61c98d8f1117a92696e7d2f1af802cb0920ccf543d53d6e",
+          "batch": [
+            "books",
+            "shelf_edit"
+          ],
+          "batch_seconds": 23.510989200003678,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1272688640
+        },
+        "gpu_peak_bytes": 1030408192,
+        "gpu_reserved_bytes": 1572864000,
+        "sampled_rss_bytes": 1597816832,
+        "generative_s": 74.30221870000241,
+        "cumulative_step_s": [
+          18.341679999997723,
+          36.31892439999501,
+          54.38018330000341,
+          73.80041989999881
+        ]
+      },
+      "diagnosis": {
+        "outside_unchanged": true,
+        "protected_pixels": 9000,
+        "output_change_outside": 0.5287971496582031,
+        "before": {
+          "mae": 0.4932822287082672,
+          "wrong_pixels": 9000,
+          "readable": true,
+          "decoded": [
+            "K2",
+            "R8",
+            "B4",
+            "LZ",
+            "XI",
+            "C9",
+            "P65",
+            "NS",
+            "S6",
+            "AQ"
+          ],
+          "confidence": [
+            93,
+            35,
+            91,
+            91,
+            56,
+            0,
+            67,
+            88,
+            0,
+            76
+          ],
+          "exact_codes": 5,
+          "cer": 0.25
+        },
+        "after": {
+          "mae": 0.0,
+          "wrong_pixels": 0,
+          "readable": true,
+          "decoded": [
+            "K2",
+            "R8",
+            "B4",
+            "L7",
+            "X1",
+            "C9",
+            "P5",
+            "N3",
+            "S6",
+            "AO"
+          ],
+          "confidence": [
+            91,
+            0,
+            90,
+            92,
+            77,
+            0,
+            92,
+            76,
+            0,
+            96
+          ],
+          "exact_codes": 9,
+          "cer": 0.05
+        }
+      },
+      "corrected_file_sha256": "6d290930c287912a38bd60e34963ac5d9e679df9841945e9e8dd8e91fd93e088",
+      "review_seconds": 0.7234795000113081
+    },
+    "shelf_edit-12609": {
+      "generation": {
+        "case": "shelf_edit",
+        "task": "edit",
+        "seed": 12609,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "b0e806db889372a58551e761beefeb3b7b7815df6e5ae1caf117e36efb614878",
+        "rgb_sha256": "e44405b3ae3339272a087da46bca921662dd9ebdf4f25bcb56835bb73fa52068",
+        "protected_boxes": [
+          [
+            14,
+            192,
+            44,
+            222
+          ],
+          [
+            50,
+            192,
+            80,
+            222
+          ],
+          [
+            86,
+            192,
+            116,
+            222
+          ],
+          [
+            122,
+            192,
+            152,
+            222
+          ],
+          [
+            158,
+            192,
+            188,
+            222
+          ],
+          [
+            194,
+            192,
+            224,
+            222
+          ],
+          [
+            230,
+            192,
+            260,
+            222
+          ],
+          [
+            266,
+            192,
+            296,
+            222
+          ],
+          [
+            302,
+            192,
+            332,
+            222
+          ],
+          [
+            338,
+            192,
+            368,
+            222
+          ]
+        ],
+        "input_rgb_sha256": "9c02b31216a3b402aa318242bd2cca57df1a02443d75a550ec08a11b6d7f5cab",
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "shelf_edit",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "119ce02bfbe9eee9c73856502a03bba4a1e2fdaa5c36be2dccc8dfa6be27234b",
+          "embedding_sha256": "205af1635bfed8d4b61c98d8f1117a92696e7d2f1af802cb0920ccf543d53d6e",
+          "batch": [
+            "books",
+            "shelf_edit"
+          ],
+          "batch_seconds": 23.510989200003678,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1272688640
+        },
+        "gpu_peak_bytes": 1030408192,
+        "gpu_reserved_bytes": 1572864000,
+        "sampled_rss_bytes": 1372360704,
+        "generative_s": 77.99340380000649,
+        "cumulative_step_s": [
+          19.590007200007676,
+          38.05077070000698,
+          57.99376949999714,
+          77.48991509999905
+        ]
+      },
+      "diagnosis": {
+        "outside_unchanged": true,
+        "protected_pixels": 9000,
+        "output_change_outside": 0.5103076696395874,
+        "before": {
+          "mae": 0.4037686288356781,
+          "wrong_pixels": 9000,
+          "readable": true,
+          "decoded": [
+            "K2",
+            "B38",
+            "B4",
+            "L7",
+            "X1",
+            "C",
+            "P5",
+            "NS",
+            "S6",
+            "AO"
+          ],
+          "confidence": [
+            91,
+            43,
+            90,
+            84,
+            54,
+            0,
+            71,
+            95,
+            0,
+            91
+          ],
+          "exact_codes": 6,
+          "cer": 0.25
+        },
+        "after": {
+          "mae": 0.0,
+          "wrong_pixels": 0,
+          "readable": true,
+          "decoded": [
+            "K2",
+            "R8",
+            "B4",
+            "L7",
+            "X1",
+            "C9",
+            "P5",
+            "N3",
+            "S6",
+            "AO"
+          ],
+          "confidence": [
+            91,
+            0,
+            90,
+            92,
+            77,
+            0,
+            92,
+            76,
+            0,
+            96
+          ],
+          "exact_codes": 9,
+          "cer": 0.05
+        }
+      },
+      "corrected_file_sha256": "0b4f0b96c0917a7155b05c6f9f0b69d0e3063a7c368a385330dfff7a91c38fbe",
+      "review_seconds": 1.000258500003838
+    },
+    "water-12619": {
+      "generation": {
+        "case": "water",
+        "task": "generate",
+        "seed": 12619,
+        "side": 384,
+        "steps": 4,
+        "guidance": 1.0,
+        "model": "black-forest-labs/FLUX.2-klein-4B",
+        "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+        "sha256": "ba442ac8dc044a843e6d4f5592606ee5405cc4850baa049ea02fb8ad409ede6f",
+        "rgb_sha256": "b1354a39a5985c1f740fe38259b40b8ebe91cbe1548d7eb254aabf617d693443",
+        "protected_boxes": [],
+        "input_rgb_sha256": null,
+        "device": "NVIDIA GeForce GTX 1650",
+        "torch": "2.9.1+cu128",
+        "cuda": "12.8",
+        "dtype": "float32",
+        "text": {
+          "case": "water",
+          "revision": "e7b7dc27f91deacad38e78976d1f2b499d76a294",
+          "prompt_sha256": "793bd216bcf1d599f4bc6888954320ad0792d7e4f6b14b8a417c0dc9198ae1c6",
+          "embedding_sha256": "1e2ece9e2fc03edcfa56e130b01bf2edb1f0514e0e08830e434dc61fbed6feb1",
+          "batch": [
+            "water",
+            "nature"
+          ],
+          "batch_seconds": 22.34305179999501,
+          "peak_cuda_bytes": 514478592,
+          "process_rss": 1336217600
+        },
+        "gpu_peak_bytes": 925949952,
+        "gpu_reserved_bytes": 1398800384,
+        "sampled_rss_bytes": 1555783680,
+        "generative_s": 72.43020950000209,
+        "cumulative_step_s": [
+          18.238080199997057,
+          36.063558099995134,
+          53.997207399996114,
+          71.95601239999814
+        ]
+      },
+      "diagnosis": {
+        "noise_proxy": 0.003105324697786831,
+        "blur_proxy": 0.7312554408695775,
+        "repeat_proxy": 0.3057155454863856,
+        "repeat_lag_yx": [
+          4,
+          0
+        ],
+        "near_nyquist": 0.008032275799021783,
+        "halo_proxy": 0.004043888856401336
+      },
+      "corrected_file_sha256": null,
+      "review_seconds": 0.13539969999692403
+    }
+  },
+  "selection": {
+    "poster": {
+      "names": [
+        "poster-12643",
+        "poster-12644",
+        "poster-12645"
+      ],
+      "winner": "poster-12643",
+      "winner_index": 0,
+      "history": [
+        {
+          "step": 0,
+          "losses": {
+            "protected_mae": 0.13672730326652527,
+            "insufficient_edit": 0.0
+          },
+          "accepted": false,
+          "reason": "initial"
+        },
+        {
+          "step": 1,
+          "losses": {
+            "protected_mae": 0.19544965028762817,
+            "insufficient_edit": 0.0
+          },
+          "accepted": false,
+          "reason": "no_gain",
+          "violations": []
+        },
+        {
+          "step": 2,
+          "losses": {
+            "protected_mae": 0.3184000551700592,
+            "insufficient_edit": 0.0
+          },
+          "accepted": false,
+          "reason": "no_gain",
+          "violations": []
+        }
+      ]
+    },
+    "shelf_edit": {
+      "names": [
+        "shelf_edit-12607",
+        "shelf_edit-12608",
+        "shelf_edit-12609"
+      ],
+      "winner": "shelf_edit-12607",
+      "winner_index": 0,
+      "history": [
+        {
+          "step": 0,
+          "losses": {
+            "protected_mae": 0.396284818649292,
+            "insufficient_edit": 0.0
+          },
+          "accepted": false,
+          "reason": "initial"
+        },
+        {
+          "step": 1,
+          "losses": {
+            "protected_mae": 0.4932822287082672,
+            "insufficient_edit": 0.0
+          },
+          "accepted": false,
+          "reason": "no_gain",
+          "violations": []
+        },
+        {
+          "step": 2,
+          "losses": {
+            "protected_mae": 0.4037685990333557,
+            "insufficient_edit": 0.0
+          },
+          "accepted": false,
+          "reason": "no_gain",
+          "violations": []
+        }
+      ]
+    }
+  }
+}
