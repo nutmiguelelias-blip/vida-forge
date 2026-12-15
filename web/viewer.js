@@ -3,6 +3,7 @@ const $ = id => document.getElementById(id);
 const scenes = ["blur", "noise", "down2", "missing", "pair"];
 const words = {
   generation:["Generación","Generation"],
+  measure:["Medir","Measure"],ticket:["Ficha","Ticket"],
   guide:["Guía","Guide"], title:["Laboratorio de restauración","Restoration lab"],
   experiment:["Experimento","Experiment"], compare:["Comparar","Compare"],
   before:["Antes","Before"], after:["Después","After"], chart:["Referencia","Reference"],

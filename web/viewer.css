@@ -99,3 +99,10 @@ details p {margin-top:10px;font-size:14px}
 
 
 @media(max-width:390px){header .wrap{flex-wrap:wrap;gap:4px;justify-content:center;padding:8px 0}header .brand{justify-content:center;width:100%}nav{gap:14px}}
+@media(max-width:950px){header.suite nav .gh{display:none}}
+@media(max-width:620px){
+  header.suite .wrap{flex-direction:column;gap:6px;padding:11px 0}
+  header.suite nav{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 14px}
+  header.suite nav a{font-size:13px}
+}
+@media(max-width:364px){header.suite nav{gap:5px 8px} header.suite nav a{font-size:12px}}
