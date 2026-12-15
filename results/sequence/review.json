@@ -1,0 +1,12 @@
+{
+  "method": "Separate RGB, return-channel and statistical checks",
+  "predictions": 440,
+  "maps": 240,
+  "paid_queries": 9240,
+  "groups": 5,
+  "originals": 20,
+  "bootstrap": 20000,
+  "contrasts": 26,
+  "checked": "cf61fc9bc7bc2d9c2bcff81bd99f91eb59ad0a2a4af62b5f1445441d96f6cd3a",
+  "ok": true
+}

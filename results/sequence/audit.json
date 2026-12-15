@@ -1,0 +1,13 @@
+{
+  "protocol": "G33",
+  "lock": "eadf9c63624bc0a4fb18ac3678ddee1b6cfc1e5a6f65343a1bb621dc42869666",
+  "key": "9c25ca3127965945791f5a59866314f2897858844416358fe0b51fe0623fcbd1",
+  "rows": 440,
+  "digests": {
+    "scenes.csv": "1bbde6c37c73543ff1108473ce88ac29adedfd21bdacbb9774a0d980ca7a3e59",
+    "uncertainty.csv": "8ae38bb1798e71d3a92d6f24fc4308a18ae7ff12614510d6370990f74004204b",
+    "coverage.csv": "90ded785adbb31846527b8f0727fb40f02696e78bde4e37b5e874ceb4c9e7907",
+    "summary.json": "d5bf0eacdb925fefe27ba3a923b343c9d59456d8f395a52b07132f01160b6b7d",
+    "costs.json": "7f22a0c58b3848888424e2b89a58d3977547da2a895286842d8cfe73e34f5631"
+  }
+}

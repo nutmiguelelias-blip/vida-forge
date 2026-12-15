@@ -1,0 +1,41 @@
+{
+  "protocol": "G33C",
+  "lock": "c42c973d258c7576f3af161606125771981b438c8488eea7172c57c0b23f612a",
+  "scenes": "22ae74d468ab06528f7da11c92032cf15b86fc9e71f16688801af8f3975151b3",
+  "n": 20,
+  "max_step": 1,
+  "counts": {
+    "questions": 286720,
+    "before_round": 0,
+    "after_round": 142,
+    "corrected": 0,
+    "bad_sums": 0,
+    "blocks": 141,
+    "changed": 141,
+    "unnecessary_changes": 0,
+    "chosen_outside_corners": 0,
+    "without_corners": 0,
+    "extra_bytes": 0,
+    "checked_independently": 286720,
+    "better": 95,
+    "worse": 42,
+    "unchanged_loss_but_modified": 4,
+    "delta_sse": -673
+  },
+  "start_mse": 56.549163818359375,
+  "end_mse": 56.54899266560873,
+  "wins": 10,
+  "ties": 1,
+  "losses": 9,
+  "delta_mse": {
+    "value": -0.00017115275065036074,
+    "lo": -0.00044123331705563817,
+    "hi": 6.052652994790187e-05
+  },
+  "reduction_pct": {
+    "value": 0.0003026618593304775,
+    "lo": -9.316541968451553e-05,
+    "hi": 0.0009564392193028847
+  },
+  "seconds": 181.7414204000088
+}
