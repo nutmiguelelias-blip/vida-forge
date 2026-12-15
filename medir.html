@@ -28,6 +28,7 @@
         <button data-t="good" value="good" aria-pressed="false"></button>
         <button data-t="noise" value="noise" aria-pressed="false"></button>
         <button data-t="sum" value="sum" aria-pressed="false"></button>
+        <button data-t="dual" value="dual" aria-pressed="false"></button>
       </div>
       <div class="stage">
         <div class="sample"><h3><span>A</span> <output id="aTitle"></output></h3><div class="tile" id="gridA"></div>
@@ -41,6 +42,7 @@
       <div class="controls">
         <div class="tools"><strong data-t="weights"></strong><code id="mask"></code></div>
         <label id="noiseBar" hidden><span data-t="noiseLabel"></span><input type="range" min="-2" max="2" step="1" value="1" id="delta"><output id="perturb"></output></label>
+        <label id="sumBar" hidden><span data-t="sumLabel"></span><input type="range" min="-1" max="1" step="1" value="1" id="offset"><output id="fault"></output></label>
         <div id="formula"></div>
       </div>
     </section>

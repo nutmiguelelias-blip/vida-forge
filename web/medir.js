@@ -10,11 +10,12 @@ const dictionary = {
           "The sensor adds four pixels. Then it multiplies each by a weight and adds them again. Change the last weight by one to see when two different originals become indistinguishable."],
   less:["Un peso menos", "One unit short"], good:["Peso mínimo", "Minimum weight"],
   noise:["Ruido ±1", "Noise ±1"], sum:["Suma alterada", "Wrong sum"],
+  dual:["Ambas ±1","Both ±1"], sumLabel:["Error añadido a la suma de A","Error added to the sum of A"],
   first:["Suma", "Sum"], next:["Ponderada", "Weighted"], source:["Original", "Original"],
   weights:["Pesos por filas", "Weights in row order"], noiseLabel:["Error añadido a la segunda lectura de A", "Error added to the second reading of A"],
   try:["Prueba tú", "Try it"], how:["¿Por qué funciona?", "Why does it work?"],
-  howText:["Los pesos separan los resultados que comparten suma. Si el error permitido es una unidad, hacen falta tres unidades de distancia para que los intervalos no se toquen. La suma inicial siempre debe ser exacta.",
-    "The weights separate results sharing the same sum. If a one-unit error is allowed, a gap of three keeps the possible readings apart. The initial sum must be exact."],
+  howText:["Los pesos separan los resultados que comparten suma. Si el error permitido es una unidad, hacen falta tres unidades de distancia para que los intervalos no se toquen. En «Ambas ±1» se guarda además información sobre la suma.",
+    "The weights separate results sharing the same sum. If a one-unit error is allowed, a gap of three keeps the possible readings apart. In “Both ±1” we also encode information about the sum."],
   case:["Sin lectura extra  /  64 bloques", "No extra reading  /  64 blocks"],
   cardTitle:["Dos luces encendidas", "Two lights on"],
   count:["originales compatibles", "compatible originals"], limit:["de ficha para distinguirlos", "of side information to tell them apart"],
@@ -49,6 +50,19 @@ function recover(total, reading, m, e) {
   }
   return null
 }
+function twoReadings(total,reading,m){
+  if(m===1){
+    const choices=[]
+    for(let i=0;i<16;i++){
+      const x=[i>>3,(i>>2)&1,(i>>1)&1,i&1]
+      if(Math.abs(sum(x)-total)<=1 && Math.abs(dot(x,[9,15,18,21])-reading)<=1)choices.push(x)
+    }
+    return choices.length===1?choices[0]:null
+  }
+  const combined=Math.floor((reading+1)/3)
+  const v=Math.floor((combined-total+1)/3)
+  return recover(combined-3*v,v,m,0)
+}
 function tile(id, block, m) {
   $(id).replaceChildren(...block.map(v => {
     const cell = document.createElement("div"), gray = v*255/m
@@ -80,13 +94,15 @@ function lights() {
 function draw() {
   const m=Number($("level").value), A=m===1 ? [0,1,1,0] : [0,1,192,0]
   const B=m===1 ? [1,0,0,1] : [192,0,0,1]
-  const e=mode==="noise"?1:0, jitter=e ? Number($("delta").value):0
-  const weights=(m===1 ? [0,1,2,4]:[0,127,256,49280]).map(v=>v*(2*e+1))
+  const dual=mode==="dual", e=mode==="noise"||dual?1:0
+  const jitter=e ? Number($("delta").value):0
+  const first=dual?Number($("offset").value):mode==="sum"?1:0
+  const weights=dual?(m===1?[9,15,18,21]:[3,1146,2307,443523]):(m===1 ? [0,1,2,4]:[0,127,256,49280]).map(v=>v*(2*e+1))
   if(mode==="less") weights[3]--
-  const sA=sum(A)+(mode==="sum"?1:0), sB=sum(B)
+  const sA=sum(A)+first, sB=sum(B)
   const zA=dot(A,weights)+jitter, zB=dot(B,weights)
   const same=sA===sB && zA===zB
-  const result=mode==="less"?null:recover(sA,zA,m,e)
+  const result=mode==="less"?null:dual?twoReadings(sA,zA,m):recover(sA,zA,m,e)
   const exact=result!==null && result.every((v,i)=>v===A[i])
   for(const b of $("choices").children) b.setAttribute("aria-pressed",b.value===mode)
   tile("gridA", A,m);tile("gridB",B,m)
@@ -95,6 +111,8 @@ function draw() {
   $("equal").textContent=same?"=":"≠"
   $("equal").className=same?"":"separate"
   $("noiseBar").hidden=!e
+  $("sumBar").hidden=!dual
+  $("fault").textContent=(first>0?"+":"")+first
   $("perturb").textContent=(jitter>0?"+":"")+jitter
   $("mask").textContent=showBlock(weights)
   $("formula").textContent="A → "+A.map((v,i)=>v+"×"+show(weights[i])).join(" + ")+
@@ -118,6 +136,17 @@ function draw() {
       say("Ahora las segundas lecturas difieren en uno. Estos pesos permiten distinguir los ","The weighted readings now differ by one. These weights distinguish all ")+show((m+1)**4)+
       say(" bloques posibles si ambas lecturas son exactas."," possible blocks if both readings are exact."),
       say("Activa «Ruido ±1» para ver cuánto cuesta dar margen al error.","Select “Noise ±1” to see the cost of tolerating error."))
+  } else if(dual){
+    const allowed=Math.abs(jitter)<=1
+    const range=m===255
+      ? say("El segundo canal codifica también la suma. Pagar ese margen requiere 37 bits en dos campos. Esta máscara es suficiente, aunque podría haber otra con pesos menores.",
+            "The second reading also encodes the sum. That margin needs 37 bits in two fields. This mask is sufficient, though smaller weights may exist.")
+      : say("En dos niveles bastan los pesos 9, 15, 18 y 21. Se probaron todas las combinaciones de peso máximo inferior y todas admiten alguna confusión.",
+            "At two levels, weights 9, 15, 18 and 21 suffice. Every smaller maximum weight was ruled out by a collision.")
+    text(allowed?say("Dos errores protegidos","Two errors covered"):say("Fuera de la garantía","Outside the bound"),
+      exact?say("Regresó el original","The original came back"):result?say("Otro bloque","Different block"):say("Lectura incompatible","Incompatible reading"),
+      range,
+      say("Varía las dos lecturas entre −1 y +1. El resultado seguirá siendo A.","Vary both readings between −1 and +1. The result stays A."))
   } else if(mode==="noise"){
     const allowed=Math.abs(jitter)<=1
     text(allowed ? say("Dentro de la garantía","Within the bound") : say("Fuera de la garantía","Outside the bound"),
@@ -132,7 +161,7 @@ function draw() {
     text(say("Fallo silencioso","Silent failure"),say("La suma también importa","The sum matters too"),
       say("La suma real de A es ","The true sum of A is ")+show(sum(A))+say(" y enviamos "," and we sent ")+show(sA)+
       say(". La segunda lectura es correcta. El inversor devuelve otro bloque válido.",". The second reading is correct. The decoder returns another valid block."),
-      say("Compara el primer píxel de A y el que devolvió el inversor.","Compare the first pixel of A to the decoder output."))
+      say("Pulsa «Ambas ±1» para proteger también la suma.","Select “Both ±1” to protect the sum too."))
   }
   const caption=document.createElement("span"),value=document.createElement("b")
   caption.textContent=mode==="less"?say("Respuesta honesta","Honest answer"):t("returned")
@@ -150,7 +179,8 @@ function translate(){
 $("lang").onclick=()=>{en=1-en;translate()}
 $("level").onchange=draw
 $("delta").oninput=draw
+$("offset").oninput=draw
 $("mix").onclick=()=>{pattern=(pattern+1)%6;lights()}
-for(const b of $("choices").children) b.onclick=()=>{mode=b.value;draw()}
+for(const b of $("choices").children) b.onclick=()=>{mode=b.value;$("delta").value="1";$("offset").value="1";draw()}
 translate()
 })()

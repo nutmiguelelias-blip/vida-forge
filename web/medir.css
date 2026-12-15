@@ -1,5 +1,5 @@
 #intro{max-width:79ch;margin-bottom:24px;font-size:16px}
-.switches{display:grid;grid-template-columns:repeat(4,1fr);padding:9px;gap:4px}
+.switches{display:grid;grid-template-columns:repeat(5,1fr);padding:9px;gap:4px}
 .switches button{border:none;padding-inline:5px}
 .stage{padding:clamp(14px,2.8vw,34px);display:grid;grid-template-columns:1fr 40px 1fr;background:#172139;color:white;align-items:center}
 .sample{text-align:center;min-width:0}
@@ -63,3 +63,9 @@ footer a{color:var(--blue);text-decoration:underline}
  #intro{font-size:15px;margin-bottom:14px}
  #noiseBar span{display:block;flex-basis:100%}
 }
+#sumBar{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;margin-top:12px}
+#sumBar[hidden]{display:none}
+#sumBar input{flex:1;min-width:80px;accent-color:var(--blue)}
+#sumBar output{font-size:16px;min-width:27px;text-align:center}
+@media(max-width:930px){.switches button:last-child{grid-column:1/-1}}
+@media(max-width:540px){#sumBar span{display:block;flex-basis:100%}}
