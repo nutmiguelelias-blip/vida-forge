@@ -1,0 +1,67 @@
+{
+  "post_hoc": true,
+  "x_range": [
+    12,
+    130
+  ],
+  "y_range": [
+    12,
+    112
+  ],
+  "end_exclusive": true,
+  "threshold": 127.5,
+  "paired_differences": {
+    "frozen--plain": {
+      "mae": 0.14163110271777982,
+      "ssim": 0.6904839391065325,
+      "any_channel_changed": 0.9822235107421875
+    },
+    "frozen--protected": {
+      "mae": 0.13032852870966094,
+      "ssim": 0.7148475111049913,
+      "any_channel_changed": 0.972259521484375
+    },
+    "plain--protected": {
+      "mae": 0.03322345010595384,
+      "ssim": 0.967396129655723,
+      "any_channel_changed": 0.911865234375
+    }
+  },
+  "patch": {
+    "frozen": {
+      "white_fraction": 0.495,
+      "horizontal_disagreement": {
+        "13": 0.973047619047619,
+        "26": 0.03141304347826087
+      },
+      "vertical_disagreement": {
+        "13": 0.9754529514903565,
+        "26": 0.03721942281264315
+      }
+    },
+    "plain": {
+      "white_fraction": 0.48347457627118645,
+      "horizontal_disagreement": {
+        "13": 0.9424761904761905,
+        "26": 0.04923913043478261
+      },
+      "vertical_disagreement": {
+        "13": 0.9439898694720437,
+        "26": 0.07363719651855245
+      }
+    },
+    "protected": {
+      "white_fraction": 0.4746610169491525,
+      "horizontal_disagreement": {
+        "13": 0.9287619047619048,
+        "26": 0.06347826086956522
+      },
+      "vertical_disagreement": {
+        "13": 0.9347360218195987,
+        "26": 0.061383417315620706
+      }
+    }
+  },
+  "seconds_in_50_steps": 3189.7521173999703,
+  "max_step_allocated_bytes": 1939744768
+}
