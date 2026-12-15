@@ -1,0 +1,741 @@
+{
+  "version": "G32R",
+  "metadata_sha256": {
+    "basket": "c427eb2bba31578a6c33b045695975bac988b421ddca6c5930884e6dd9c5c96d",
+    "mineral": "fe4f170b4e2ea57f0aa0d6fb0e4c89da0ba59e749d79e80b4b76b1ff847dc766",
+    "orchid": "6eabc505a6b9228c0494d507ebc5b4e1c3d235bdba05536132008a40fb1d3bbc",
+    "quilt": "dc8e0e2b183167743e934e85dbaea8e3ce12b43257d7f28fd14ef474e32f49e8",
+    "teapot": "d5f258061ba7ac0689b7af4e2dcea2c085e8717825e871ec69666c40d7edfa6e"
+  },
+  "scope": "CC0 per media item. Sources remain at the museum.",
+  "pairs_before_full_check": 1653,
+  "minimum_before_full_check": 12,
+  "rejected": [
+    {
+      "topic": "basket",
+      "index": 0,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "basket",
+      "index": 3,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "basket",
+      "index": 5,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "mineral",
+      "index": 0,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "mineral",
+      "index": 3,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "mineral",
+      "index": 4,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "orchid",
+      "index": 0,
+      "reason": "HTTP 404"
+    },
+    {
+      "topic": "orchid",
+      "index": 1,
+      "reason": "HTTP 404"
+    },
+    {
+      "topic": "orchid",
+      "index": 2,
+      "reason": "HTTP 404"
+    },
+    {
+      "topic": "orchid",
+      "index": 3,
+      "reason": "HTTP 404"
+    },
+    {
+      "topic": "orchid",
+      "index": 4,
+      "reason": "HTTP 404"
+    },
+    {
+      "topic": "orchid",
+      "index": 5,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "orchid",
+      "index": 6,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "orchid",
+      "index": 9,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "orchid",
+      "index": 10,
+      "reason": "HTTP 404"
+    },
+    {
+      "topic": "orchid",
+      "index": 11,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "quilt",
+      "index": 0,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "quilt",
+      "index": 1,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "quilt",
+      "index": 4,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "quilt",
+      "index": 6,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "teapot",
+      "index": 0,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "teapot",
+      "index": 1,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "teapot",
+      "index": 3,
+      "reason": "registro anterior"
+    }
+  ],
+  "items": [
+    {
+      "id": "rep-basket-01",
+      "path": "rep-basket-01.jpg",
+      "source": "smithsonian",
+      "group": "basket",
+      "scene": "rep-basket-01",
+      "list_index": 1,
+      "title": "Rice fanner basket made in Senegal",
+      "unit": "NMAAHC",
+      "record": "nmaahc_2014.96.2",
+      "media_id": "NMAAHC-2014_96_2_001",
+      "page": "https://n2t.net/ark:/65665/fd570d301a1-ee30-4ceb-8aa0-3c3769e740a2",
+      "asset": "https://n2t.net/ark:/65665/az9e0160e9d-cffa-427b-aa8c-dbaf16125793",
+      "author": [
+        "Unidentified"
+      ],
+      "attribution": [
+        "Collection of the Smithsonian National Museum of African American History and Culture, Gift of Stephanie Abbott"
+      ],
+      "date": [
+        "2010"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2014_96_2_001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 111566,
+      "sha256": "0540561f3b3cdcb06485d54de350aa26c508e47275c337333714c37dab92029d",
+      "width": 768,
+      "height": 713
+    },
+    {
+      "id": "rep-basket-02",
+      "path": "rep-basket-02.jpg",
+      "source": "smithsonian",
+      "group": "basket",
+      "scene": "rep-basket-02",
+      "list_index": 2,
+      "title": "Rice fanner basket made in Senegal",
+      "unit": "NMAAHC",
+      "record": "nmaahc_2014.96.1",
+      "media_id": "NMAAHC-2014_96_1_001",
+      "page": "https://n2t.net/ark:/65665/fd5f1d6d16c-47b2-4758-a159-26d077152386",
+      "asset": "https://n2t.net/ark:/65665/az9b418cde6-62a6-4ae9-9f9b-94e1b8d85017",
+      "author": [
+        "Unidentified"
+      ],
+      "attribution": [
+        "Collection of the Smithsonian National Museum of African American History and Culture, Gift of Stephanie Abbott"
+      ],
+      "date": [
+        "2010"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2014_96_1_001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 116158,
+      "sha256": "0c6c39a0ec549762b3d62c8817c5a24617dd715223d12c7bc93c2250d5f74604",
+      "width": 761,
+      "height": 768
+    },
+    {
+      "id": "rep-basket-04",
+      "path": "rep-basket-04.jpg",
+      "source": "smithsonian",
+      "group": "basket",
+      "scene": "rep-basket-04",
+      "list_index": 4,
+      "title": "Basket with Swing Handle",
+      "unit": "ACM",
+      "record": "acm_2011.0004.0017",
+      "media_id": "ACM-acmobj-201100040017-000004",
+      "page": "https://n2t.net/ark:/65665/dl8feb0070b-4cb6-4fb1-a82e-2915b0da0c19",
+      "asset": "https://n2t.net/ark:/65665/oh60f9542cf-5d99-411b-9b4c-26d4bfea225c",
+      "author": [
+        "Ira Blount"
+      ],
+      "attribution": [
+        "Gift of Ira Blount"
+      ],
+      "date": [
+        "late 20th-early 21st Century"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=ACM-acmobj-201100040017-000004&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 48287,
+      "sha256": "58d21141841f0d770cfc0e51daa20519b54485fb7b184ca78284f2d0eb22c590",
+      "width": 540,
+      "height": 767
+    },
+    {
+      "id": "rep-basket-06",
+      "path": "rep-basket-06.jpg",
+      "source": "smithsonian",
+      "group": "basket",
+      "scene": "rep-basket-06",
+      "list_index": 6,
+      "title": "Rice fanner basket",
+      "unit": "NMAAHC",
+      "record": "nmaahc_2017.108.18.2",
+      "media_id": "NMAAHC-2017_108_18_2_001",
+      "page": "https://n2t.net/ark:/65665/fd5557d68d7-48bc-4820-b076-15fda992195e",
+      "asset": "https://n2t.net/ark:/65665/az94f65d81b-1056-43ad-8f91-6594b5c37d09",
+      "author": [
+        "Unidentified",
+        "Old Slave Mart Museum, American, founded 1937"
+      ],
+      "attribution": [
+        "Collection of the Smithsonian National Museum of African American History and Culture"
+      ],
+      "date": [
+        "before 1863"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2017_108_18_2_001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 80364,
+      "sha256": "c75f08fba36657ad1af2797bc48bbdeb0f73a067b380d2fea8e26aaf27af0b57",
+      "width": 768,
+      "height": 576
+    },
+    {
+      "id": "rep-mineral-01",
+      "path": "rep-mineral-01.jpg",
+      "source": "smithsonian",
+      "group": "mineral",
+      "scene": "rep-mineral-01",
+      "list_index": 1,
+      "title": "Analcime",
+      "unit": "NMNHMINSCI",
+      "record": "nmnhmineralsciences_1062581",
+      "media_id": "ark:/65665/m3f6a04e3233ac4da4b9d8ea943aec8cdd",
+      "page": "https://n2t.net/ark:/65665/3d2283203-1601-4558-a062-668f7fc57b11",
+      "asset": "https://n2t.net/ark:/65665/m3f6a04e32-33ac-4da4-b9d8-ea943aec8cdd",
+      "author": [
+        "Aegirine - Associated Mineral",
+        "Amphibole - Associated Mineral",
+        "Analcime - Primary Mineral",
+        "Garnet - Associated Mineral"
+      ],
+      "attribution": [],
+      "date": [],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3f6a04e3233ac4da4b9d8ea943aec8cdd?max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 185791,
+      "sha256": "ad1e909cf14c3f38edc43c88ef05888422c06cd7715aa6fb936ab768f583ff6f",
+      "width": 1280,
+      "height": 1218
+    },
+    {
+      "id": "rep-mineral-02",
+      "path": "rep-mineral-02.jpg",
+      "source": "smithsonian",
+      "group": "mineral",
+      "scene": "rep-mineral-02",
+      "list_index": 2,
+      "title": "Analcime",
+      "unit": "NMNHMINSCI",
+      "record": "nmnhmineralsciences_1165492",
+      "media_id": "ark:/65665/m3df1ebaed25ba434580dbd5c163d97299",
+      "page": "https://n2t.net/ark:/65665/357789302-e4ab-4480-92da-519e37acc024",
+      "asset": "https://n2t.net/ark:/65665/m3df1ebaed-25ba-4345-80db-d5c163d97299",
+      "author": [
+        "Aegirine - Associated Mineral",
+        "Albite - Associated Mineral",
+        "Amphibole - Associated Mineral",
+        "Analcime - Primary Mineral"
+      ],
+      "attribution": [],
+      "date": [],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3df1ebaed25ba434580dbd5c163d97299?max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 166793,
+      "sha256": "011ce36ae7dad3cce96dfc886ac2381e5dcf7c8ae98b2a8c526c1149dc0853b9",
+      "width": 1280,
+      "height": 1253
+    },
+    {
+      "id": "rep-mineral-05",
+      "path": "rep-mineral-05.jpg",
+      "source": "smithsonian",
+      "group": "mineral",
+      "scene": "rep-mineral-05",
+      "list_index": 5,
+      "title": "Mineralized breccia",
+      "unit": "NMNHMINSCI",
+      "record": "nmnhmineralsciences_1321664",
+      "media_id": "ark:/65665/m3e38d9306d3df4b12ad1f195e37a8297e",
+      "page": "https://n2t.net/ark:/65665/3943929ec-4452-4682-bc7c-f46697eb7b58",
+      "asset": "https://n2t.net/ark:/65665/m3e38d9306-d3df-4b12-ad1f-195e37a8297e",
+      "author": [
+        "Unknown",
+        "Mineralized breccia - Primary"
+      ],
+      "attribution": [],
+      "date": [],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3e38d9306d3df4b12ad1f195e37a8297e?max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 144225,
+      "sha256": "b8ab0b7b30823e020a08061e2c3a5679a2c84c8859d11c5819d2b49c9fded5a5",
+      "width": 960,
+      "height": 752
+    },
+    {
+      "id": "rep-mineral-06",
+      "path": "rep-mineral-06.jpg",
+      "source": "smithsonian",
+      "group": "mineral",
+      "scene": "rep-mineral-06",
+      "list_index": 6,
+      "title": "Sperrylite",
+      "unit": "NMNHMINSCI",
+      "record": "nmnhmineralsciences_1107455",
+      "media_id": "ark:/65665/m338bd77c3a33142a5897b08aa98ff5058",
+      "page": "https://n2t.net/ark:/65665/357477a85-777b-4b2d-b300-0325eb2ca37c",
+      "asset": "https://n2t.net/ark:/65665/m338bd77c3-a331-42a5-897b-08aa98ff5058",
+      "author": [
+        "Chalcopyrite - Associated Mineral",
+        "Magnetite - Associated Mineral",
+        "Pentlandite - Associated Mineral",
+        "Sperrylite - Primary Mineral"
+      ],
+      "attribution": [],
+      "date": [],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m338bd77c3a33142a5897b08aa98ff5058?max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 209565,
+      "sha256": "f8565dfbdf31588a3a2cf2aa87dc6d2bdf3cff2a441a2fff35162b85bccd2680",
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "id": "rep-orchid-07",
+      "path": "rep-orchid-07.jpg",
+      "source": "smithsonian",
+      "group": "orchid",
+      "scene": "rep-orchid-07",
+      "list_index": 7,
+      "title": "Anguloa clowesii",
+      "unit": "OFEO-SG",
+      "record": "ofeo-sg_2015-1584A",
+      "media_id": "SG-2015-1584A-101",
+      "page": "https://n2t.net/ark:/65665/ax7269cf1ca-a75a-4cac-9326-4afa32e95fb7",
+      "asset": "https://n2t.net/ark:/65665/hk6c3c15b07-77f2-48ad-ab3d-ca4dd390ff39",
+      "author": [],
+      "attribution": [],
+      "date": [],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=SG-2015-1584A-101&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 25377,
+      "sha256": "17428ae92fba5677611027cdee0e2afb16a0bc7a45454a5d33ad8879bb39fc3a",
+      "width": 667,
+      "height": 768
+    },
+    {
+      "id": "rep-orchid-08",
+      "path": "rep-orchid-08.jpg",
+      "source": "smithsonian",
+      "group": "orchid",
+      "scene": "rep-orchid-08",
+      "list_index": 8,
+      "title": "Dendrobium teretifolium",
+      "unit": "OFEO-SG",
+      "record": "ofeo-sg_2015-1411A",
+      "media_id": "SG-2015-1411A-101",
+      "page": "https://n2t.net/ark:/65665/ax72ffd546c-6d67-4ce4-a07e-d6029bd083e8",
+      "asset": "https://n2t.net/ark:/65665/hk64bd1c8d7-7df6-4e42-aeb8-ef849e1e2479",
+      "author": [],
+      "attribution": [],
+      "date": [],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=SG-2015-1411A-101&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 26310,
+      "sha256": "03b656a3b815277722ed1164724d128f298a92d00d013ab779b8e382a2773e2b",
+      "width": 448,
+      "height": 768
+    },
+    {
+      "id": "rep-orchid-12",
+      "path": "rep-orchid-12.jpg",
+      "source": "smithsonian",
+      "group": "orchid",
+      "scene": "rep-orchid-12",
+      "list_index": 12,
+      "title": "Ludisia discolor",
+      "unit": "OFEO-SG",
+      "record": "ofeo-sg_2011-2421F",
+      "media_id": "SG-2011-2421F-102",
+      "page": "https://n2t.net/ark:/65665/ax78a927d69-58da-4ec3-9bd5-1d2be9c7a757",
+      "asset": "https://n2t.net/ark:/65665/hk6e68e9688-d859-4fc3-bd2c-dab7b2b82db6",
+      "author": [],
+      "attribution": [],
+      "date": [],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=SG-2011-2421F-102&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 31708,
+      "sha256": "0bf19bffd7cb48304048c4eefab2078b45efa4c54fc0bc850a75fd17ff75c1a8",
+      "width": 399,
+      "height": 767
+    },
+    {
+      "id": "rep-orchid-13",
+      "path": "rep-orchid-13.jpg",
+      "source": "smithsonian",
+      "group": "orchid",
+      "scene": "rep-orchid-13",
+      "list_index": 13,
+      "title": "Cattleya Louise Odom 'Odom's Orchids'",
+      "unit": "OFEO-SG",
+      "record": "ofeo-sg_2014-0460A",
+      "media_id": "SG-2014-0460A-101",
+      "page": "https://n2t.net/ark:/65665/ax7c7b562c8-b1cc-4d79-ab1f-89c41470176c",
+      "asset": "https://n2t.net/ark:/65665/hk66669479b-c793-4a8e-927c-41626cb9d2ab",
+      "author": [],
+      "attribution": [],
+      "date": [],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=SG-2014-0460A-101&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 31613,
+      "sha256": "b5de5dfcc289164f6407470c12db7ab86dceb42d3d6faeb3d64888cf5e56e5e7",
+      "width": 768,
+      "height": 542
+    },
+    {
+      "id": "rep-quilt-02",
+      "path": "rep-quilt-02.jpg",
+      "source": "smithsonian",
+      "group": "quilt",
+      "scene": "rep-quilt-02",
+      "list_index": 2,
+      "title": "Quilting",
+      "unit": "CHNDM",
+      "record": "chndm_1955-14-6",
+      "media_id": "CHSDM-C3C143AF7B8E2-000001",
+      "page": "https://n2t.net/ark:/65665/kq47785fbd5-853c-4279-b08f-8a02d9fd192c",
+      "asset": "https://n2t.net/ark:/65665/vc93bb6c758-1b03-470d-b822-ec37ef13f70f",
+      "author": [],
+      "attribution": [
+        "Museum purchase from Au Panier Fleuri Fund"
+      ],
+      "date": [
+        "1700–1750"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-C3C143AF7B8E2-000001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 84287,
+      "sha256": "8472f3e5bd3673c6ef2a67f6021b814f8dcf985f0775344200e68f7090ceb4e2",
+      "width": 768,
+      "height": 503
+    },
+    {
+      "id": "rep-quilt-03",
+      "path": "rep-quilt-03.jpg",
+      "source": "smithsonian",
+      "group": "quilt",
+      "scene": "rep-quilt-03",
+      "list_index": 3,
+      "title": "Burgundy and Off-White Block Quilt",
+      "unit": "ACM",
+      "record": "acm_2011.0004.0129",
+      "media_id": "ACM-2011_0004_0129-r1",
+      "page": "https://n2t.net/ark:/65665/dl827f09332-2966-4ed0-82c6-277236cfcdd3",
+      "asset": "https://n2t.net/ark:/65665/oh6ceda5302-4279-4738-ac10-7d03f3472598",
+      "author": [
+        "Ira Blount"
+      ],
+      "attribution": [
+        "Gift of Ira Blount"
+      ],
+      "date": [
+        "2005"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=ACM-2011_0004_0129-r1&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 63867,
+      "sha256": "d9dceed6e751557ab70ad85565c5df8c0649b21d243c4465b13f94982f4516f9",
+      "width": 768,
+      "height": 759
+    },
+    {
+      "id": "rep-quilt-05",
+      "path": "rep-quilt-05.jpg",
+      "source": "smithsonian",
+      "group": "quilt",
+      "scene": "rep-quilt-05",
+      "list_index": 5,
+      "title": "Mary \"Betsy\" Totten's \"Rising Sun\" Quilt",
+      "unit": "NMAH",
+      "record": "nmah_556331",
+      "media_id": "NMAH-JN2026-00054-000001",
+      "page": "https://n2t.net/ark:/65665/ng49ca746a3-cbd3-704b-e053-15f76fa0b4fa",
+      "asset": "https://n2t.net/ark:/65665/bq9364dc765-36d6-42da-b434-a4d13c1f501c",
+      "author": [
+        "Totten, Mary Betsy"
+      ],
+      "attribution": [
+        "Gift of Mrs. Marvel Mildred Matthes"
+      ],
+      "date": [
+        "1825-1835"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-JN2026-00054-000001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 157814,
+      "sha256": "02f5985de3ae549af7edf5e30b038b98059a6cf9187f518f245c9a69ebc02835",
+      "width": 768,
+      "height": 650
+    },
+    {
+      "id": "rep-quilt-07",
+      "path": "rep-quilt-07.jpg",
+      "source": "smithsonian",
+      "group": "quilt",
+      "scene": "rep-quilt-07",
+      "list_index": 7,
+      "title": "1850 - 1875 Elenor Dolen's Quilt Top",
+      "unit": "NMAH",
+      "record": "nmah_556281",
+      "media_id": "NMAH-89-10653",
+      "page": "https://n2t.net/ark:/65665/ng49ca746a3-be12-704b-e053-15f76fa0b4fa",
+      "asset": "https://n2t.net/ark:/65665/bq99ca746b5-f856-704b-e053-15f76fa0b4fa",
+      "author": [
+        "unknown"
+      ],
+      "attribution": [
+        "Gift of Dr. and Mrs. Arthur M. Greenwood"
+      ],
+      "date": [
+        "1850-1875"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-89-10653&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 187607,
+      "sha256": "159e7a863b4268545a15b9bf3dccae8056d194904a1c283529ce7972331e4592",
+      "width": 768,
+      "height": 765
+    },
+    {
+      "id": "rep-teapot-02",
+      "path": "rep-teapot-02.jpg",
+      "source": "smithsonian",
+      "group": "teapot",
+      "scene": "rep-teapot-02",
+      "list_index": 2,
+      "title": "Teapot",
+      "unit": "CHNDM",
+      "record": "chndm_1976-109-1-a",
+      "media_id": "CHSDM-E5203B1056152-000001",
+      "page": "https://n2t.net/ark:/65665/kq43d97bb3f-50d6-49d9-b37f-39132a125427",
+      "asset": "https://n2t.net/ark:/65665/vc9286e97e3-e679-4eb4-b571-a10aeb7d622d",
+      "author": [
+        "Samuel Kirk & Son, Baltimore, Maryland, USA, 1815 - 1979"
+      ],
+      "attribution": [
+        "Gift of Allyn Cox"
+      ],
+      "date": [
+        "1830–1846"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-E5203B1056152-000001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 54306,
+      "sha256": "dec0e93e3c5ae0d6d3a349ab32b29eea9e96df3a426c367072a374e5a623fd59",
+      "width": 768,
+      "height": 639
+    },
+    {
+      "id": "rep-teapot-04",
+      "path": "rep-teapot-04.jpg",
+      "source": "smithsonian",
+      "group": "teapot",
+      "scene": "rep-teapot-04",
+      "list_index": 4,
+      "title": "Teapot",
+      "unit": "CHNDM",
+      "record": "chndm_1994-3-1",
+      "media_id": "CHSDM-CH4015",
+      "page": "https://n2t.net/ark:/65665/kq4309291ea-b5b4-4202-bf99-c4705576ea86",
+      "asset": "https://n2t.net/ark:/65665/vc9d3f2e764-33aa-42c8-aa42-29f86144712c",
+      "author": [
+        "Joseph Angell II, English, 1816 – 1891"
+      ],
+      "attribution": [
+        "Museum purchase from Decorative Arts Association Acquisition Fund in memory of Dona Guimaraes"
+      ],
+      "date": [
+        "1852"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CH4015&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 72231,
+      "sha256": "cd0aa3a9afa407ae0a6ac167c1b3d8205e9e0e79e772f9281837244f0df42b7d",
+      "width": 768,
+      "height": 710
+    },
+    {
+      "id": "rep-teapot-05",
+      "path": "rep-teapot-05.jpg",
+      "source": "smithsonian",
+      "group": "teapot",
+      "scene": "rep-teapot-05",
+      "list_index": 5,
+      "title": "Teapot",
+      "unit": "CHNDM",
+      "record": "chndm_1931-64-22",
+      "media_id": "CHSDM-F072E9B044462-000001",
+      "page": "https://n2t.net/ark:/65665/kq4b56063bc-b02c-43ae-ac5f-9b5227c6e270",
+      "asset": "https://n2t.net/ark:/65665/vc91b3bdc47-69f3-4ec8-8c4f-12a7857e0938",
+      "author": [
+        "Henry Chawner, British, 1764 – 1851"
+      ],
+      "attribution": [
+        "Gift of Eleanor and Sarah Hewitt"
+      ],
+      "date": [
+        "1790–91"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-F072E9B044462-000001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 39276,
+      "sha256": "af2fb8e2ea3ed761b0684b74e1806301c6e9b4fc54b3e0bc71237c4bdb7ec2b7",
+      "width": 768,
+      "height": 472
+    },
+    {
+      "id": "rep-teapot-06",
+      "path": "rep-teapot-06.jpg",
+      "source": "smithsonian",
+      "group": "teapot",
+      "scene": "rep-teapot-06",
+      "list_index": 6,
+      "title": "Teapot with Lion Head Spout",
+      "unit": "CHNDM",
+      "record": "chndm_1946-76-1-a_b",
+      "media_id": "CHSDM-A6B7CD8BDA602-000001",
+      "page": "https://n2t.net/ark:/65665/kq4e57b9b9f-ee78-47e4-b5bd-75a69e6b9bcc",
+      "asset": "https://n2t.net/ark:/65665/vc9d026a52b-b82d-49d7-b01f-e6e12f05329b",
+      "author": [
+        "Charles Nicolas Odiot, French, 1789 – 1868"
+      ],
+      "attribution": [
+        "Gift of James Hazen Hyde"
+      ],
+      "date": [
+        "1825–1838"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-A6B7CD8BDA602-000001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 35171,
+      "sha256": "0019dacb59677db01ea23cfac3078d2f3563c68ec0cec0ecdc8c4ce5be64b84d",
+      "width": 768,
+      "height": 544
+    }
+  ]
+}
