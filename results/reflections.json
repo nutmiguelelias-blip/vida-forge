@@ -1,0 +1,29 @@
+{
+  "red_occluded_by_blue": 4001,
+  "shadow_rays": 6626,
+  "ray_counts": {
+    "red": 6693,
+    "blue": 26177,
+    "water_red": 8027,
+    "water_blue": 17202,
+    "mirror_red": 486,
+    "mirror_blue": 565,
+    "double_red": 53,
+    "double_blue": 0
+  },
+  "generated": {
+    "waterline_y": 246,
+    "thresholded_colors": {
+      "red": {
+        "center_x_above": 148.30498388296553,
+        "center_x_below": 148.18226355559247,
+        "gap_px": 0.12272032737305949
+      },
+      "blue": {
+        "center_x_above": 262.8734476641041,
+        "center_x_below": 252.04612159329142,
+        "gap_px": 10.827326070812688
+      }
+    }
+  }
+}

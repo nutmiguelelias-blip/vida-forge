@@ -1,4 +1,4 @@
-"""Ruta de inferencia de poca VRAM para Klein 4B rápido, sin fusionar pesos.
+"""Ruta de inferencia de poca VRAM para Klein 4B, sin fusionar pesos.
 
 La memoria de cada parámetro se materializa solo durante la operación que lo usa.
 Requiere exactamente la versión de Diffusers y Transformers del proyecto.
@@ -131,8 +131,8 @@ def embed_prompts(folder, prompts, device="cuda", max_length=512):
     from transformers import Qwen3Config, Qwen3Model, Qwen2TokenizerFast
 
     root = Path(folder)
-    if not isinstance(prompts, list) or not prompts or not all(isinstance(s, str) and s for s in prompts):
-        raise ValueError("Se requiere una lista de descripciones no vacías")
+    if not isinstance(prompts, list) or not prompts or not all(isinstance(s, str) for s in prompts):
+        raise ValueError("Se requiere una lista de textos")
     tok = Qwen2TokenizerFast.from_pretrained(root/"tokenizer", local_files_only=True)
     config = Qwen3Config.from_pretrained(root/"text_encoder", local_files_only=True)
     if config.num_hidden_layers < 28:
@@ -155,13 +155,15 @@ def embed_prompts(folder, prompts, device="cuda", max_length=512):
 
 
 @contextmanager
-def low_memory_pipeline(folder, device="cuda"):
+def low_memory_pipeline(folder, device="cuda", *, variant="fast"):
     """Crea el pipeline oficial. Los textos ya codificados se pasan como prompt_embeds."""
     from diffusers import (AutoencoderKLFlux2, FlowMatchEulerDiscreteScheduler,
                            Flux2KleinPipeline, Flux2Transformer2DModel)
     root = Path(folder)
-    if json.loads((root/"model_index.json").read_text(encoding="utf-8")).get("is_distilled") is not True:
-        raise ValueError("Esta ruta está limitada al modelo rápido")
+    meta = json.loads((root/"model_index.json").read_text(encoding="utf-8"))
+    distilled = bool(meta.get("is_distilled", False))
+    if variant not in ("fast", "base") or distilled != (variant == "fast"):
+        raise ValueError("La variante solicitada no coincide con los archivos")
 
     class StreamPipeline(Flux2KleinPipeline):
         @property
@@ -177,7 +179,7 @@ def low_memory_pipeline(folder, device="cuda"):
     vae.eval().to(device)
     vae.enable_slicing()
     scheduler = FlowMatchEulerDiscreteScheduler.from_pretrained(root/"scheduler", local_files_only=True)
-    pipe = StreamPipeline(scheduler, vae, None, None, transformer, is_distilled=True)
+    pipe = StreamPipeline(scheduler, vae, None, None, transformer, is_distilled=distilled)
     pipe.set_progress_bar_config(disable=True)
     try:
         yield pipe

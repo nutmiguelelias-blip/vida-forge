@@ -9,23 +9,39 @@ import time
 from vida_forge.flux import MODELS
 
 
-def verify_files(dest, allow_download=False):
-    manifest = Path(__file__).resolve().parents[1]/"data/fast-files.json"
+def verify_files(dest, allow_download=False, variant="fast", reuse=None):
+    if variant not in MODELS:
+        raise ValueError("Variante desconocida")
+    manifest = Path(__file__).resolve().parents[1]/"data"/(variant+"-files.json")
     spec = json.loads(manifest.read_text(encoding="utf-8"))
-    repo, rev, _, _ = MODELS["fast"]
+    repo, rev, _, _ = MODELS[variant]
     if spec["revision"] != rev or spec["source"] != "https://huggingface.co/"+repo:
         raise ValueError("Revisión inesperada")
     dest.mkdir(parents=True, exist_ok=True)
     files = spec["files"]
     if any(not (dest/f["path"]).resolve().is_relative_to(dest.resolve()) for f in files):
         raise ValueError("Ruta fuera del destino")
+    if reuse is not None:
+        import os
+        if variant != "base":
+            raise ValueError("La reutilización solo se admite desde fast hacia base")
+        verify_files(reuse)
+        fast = json.loads(manifest.with_name("fast-files.json").read_text(encoding="utf-8"))
+        common = [r for r in files if r in fast["files"]]
+        for record in common:
+            p = dest/record["path"]
+            if not p.exists():
+                p.parent.mkdir(exist_ok=True, parents=True)
+                os.link(reuse/record["path"],p)
     if allow_download:
         from huggingface_hub import snapshot_download
         size = sum(f["bytes"] for f in files if not (dest/f["path"]).is_file())
         if shutil.disk_usage(dest).free < size+2*1024**3:
             raise OSError("Espacio libre insuficiente")
-        snapshot_download(repo, revision=rev, local_dir=str(dest), token=False,
-                          max_workers=1, allow_patterns=[entry["path"] for entry in files])
+        if size:
+            snapshot_download(repo, revision=rev, local_dir=str(dest), token=False,
+                          max_workers=1, allow_patterns=[entry["path"] for entry in files
+                                                        if not (dest/entry["path"]).is_file()])
     records = {}
     for item in files:
         p = dest/item["path"]
@@ -51,9 +67,11 @@ if __name__ == "__main__":
     parser.add_argument("--model", required=True, type=Path)
     parser.add_argument("--download", action="store_true")
     parser.add_argument("--record", type=Path)
+    parser.add_argument("--variant", choices=("fast", "base"), default="fast")
+    parser.add_argument("--reuse-fast", type=Path)
     args = parser.parse_args()
     t = time.perf_counter()
-    data = verify_files(args.model, args.download)
+    data = verify_files(args.model, args.download, args.variant, args.reuse_fast)
     if args.record:
         args.record.write_text(json.dumps(data, indent=2)+"\n", encoding="utf8", newline="\n")
     print(len(data["sha256"]), "files", round(time.perf_counter()-t, 2), "s")
