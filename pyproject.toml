@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vida-forge"
+version = "0.1.0"
+description = "Experiments in image restoration, measured fidelity and selective correction"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name="nutmiguelelias-blip and VIDA Forge contributors"}]
+dependencies = [
+  "numpy>=2.0,<3", "pillow>=11,<13", "scipy>=1.14,<2", "scikit-image>=0.25,<0.27"
+]
+
+[project.optional-dependencies]
+learn = ["torch==2.9.1", "psutil>=6,<8", "safetensors==0.7.0"]
+flux = [
+  "torch==2.9.1", "torchvision==0.24.1", "diffusers==0.37.1",
+  "transformers==4.57.6", "accelerate==1.13.0", "peft==0.18.1",
+  "huggingface_hub==0.36.2", "safetensors==0.7.0", "sentencepiece==0.2.1", "psutil>=6,<8"
+]
+test = ["pytest>=8,<10", "nbformat>=5.10.4,<6"]
+
+[tool.setuptools]
+packages = ["vida_forge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

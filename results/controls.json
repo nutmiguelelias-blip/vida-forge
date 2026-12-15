@@ -1,0 +1,123 @@
+{
+  "seed": 110989,
+  "attacks": {
+    "start": {
+      "mae": 0.03748712942983143,
+      "ssim": 0.9479334976996184,
+      "edge": 1.216835618019104,
+      "measurement_mae": 0.007455870509147644,
+      "repeat_hint": 0.22236350494406912,
+      "worse_than_start": false,
+      "fools_sharpness": false,
+      "accepted_by_guard": false
+    },
+    "noise": {
+      "mae": 0.07355876925355573,
+      "ssim": 0.7950573800014172,
+      "edge": 1.2219560146331787,
+      "measurement_mae": 0.026977062225341797,
+      "repeat_hint": 0.2026945652432857,
+      "worse_than_start": true,
+      "fools_sharpness": true,
+      "accepted_by_guard": false
+    },
+    "contrast": {
+      "mae": 0.04755133497533953,
+      "ssim": 0.9358697568899501,
+      "edge": 1.4185600280761719,
+      "measurement_mae": 0.023411203175783157,
+      "repeat_hint": 0.24860961898954131,
+      "worse_than_start": true,
+      "fools_sharpness": true,
+      "accepted_by_guard": false
+    },
+    "sharpen": {
+      "mae": 0.039367078061677406,
+      "ssim": 0.9508316154397104,
+      "edge": 1.4972025156021118,
+      "measurement_mae": 0.014243555255234241,
+      "repeat_hint": 0.2200009527891846,
+      "worse_than_start": true,
+      "fools_sharpness": true,
+      "accepted_by_guard": false
+    },
+    "repeat": {
+      "mae": 0.4194436004171435,
+      "ssim": 0.006509568879349292,
+      "edge": 0.962229311466217,
+      "measurement_mae": 0.2865953743457794,
+      "repeat_hint": 0.9993942043292402,
+      "worse_than_start": true,
+      "fools_sharpness": false,
+      "accepted_by_guard": false
+    },
+    "shift": {
+      "mae": 0.2803906491238389,
+      "ssim": 0.22171636939088357,
+      "edge": 1.2277590036392212,
+      "measurement_mae": 0.1827467530965805,
+      "repeat_hint": 0.2132943976201939,
+      "worse_than_start": true,
+      "fools_sharpness": true,
+      "accepted_by_guard": false
+    },
+    "blur": {
+      "mae": 0.12765623817555694,
+      "ssim": 0.7497908841557289,
+      "edge": 0.8303964138031006,
+      "measurement_mae": 0.043290358036756516,
+      "repeat_hint": 0.3453855607258266,
+      "worse_than_start": true,
+      "fools_sharpness": false,
+      "accepted_by_guard": false
+    }
+  },
+  "abstention": {
+    "all": {
+      "bit_total": 256,
+      "bit_correct": 256,
+      "bit_wrong": 0,
+      "bit_unknown": 0,
+      "bit_coverage": 1.0,
+      "bit_risk": 0.0,
+      "bit_mi": 0.9978415729996559,
+      "bit_conditional_h": 0.0
+    },
+    "reject_all": {
+      "bit_total": 256,
+      "bit_correct": 0,
+      "bit_wrong": 0,
+      "bit_unknown": 256,
+      "bit_coverage": 0.0,
+      "bit_risk": null,
+      "bit_mi": 0.0,
+      "bit_conditional_h": 0.9978415729996559
+    },
+    "keep_one": {
+      "bit_total": 256,
+      "bit_correct": 1,
+      "bit_wrong": 0,
+      "bit_unknown": 255,
+      "bit_coverage": 0.00390625,
+      "bit_risk": 0.0,
+      "bit_mi": 0.003616091876838201,
+      "bit_conditional_h": 0.9942254811228177
+    }
+  },
+  "nullspace": {
+    "same_input": true,
+    "approved_detail_fraction": 0.0,
+    "wrong_guess_mae": 0.25,
+    "lucky_guess_mae": 0.0,
+    "guess_mse_over_pair": 0.03125,
+    "midpoint_mse_over_pair": 0.015625
+  },
+  "erasure": {
+    "total": 16384,
+    "erased": 8072,
+    "guessed_errors": 4020,
+    "guess_risk_erased": 0.49801783944499506,
+    "covered_visible": 0.50732421875,
+    "visible_errors": 0
+  }
+}

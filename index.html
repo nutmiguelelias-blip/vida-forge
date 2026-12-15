@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>V.I.D.A. Forge</title>
+  <link rel="stylesheet" href="web/viewer.css">
+  <script defer src="web/demo/data.js"></script>
+  <script defer src="web/viewer.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><span aria-hidden="true"></span>V.I.D.A. <b>Forge</b></div>
+    <nav>
+      <a data-i="guide" href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/VIEWER.md"></a>
+      <a href="https://github.com/nutmiguelelias-blip/vida-forge">GitHub ↗</a>
+      <button id="lang"></button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <noscript>Activa JavaScript para comparar las imágenes. Enable JavaScript for the image comparison.</noscript>
+  <div class="heading">
+    <h1 data-i="title"></h1>
+    <label><span data-i="experiment"></span><select id="experiment"></select></label>
+  </div>
+  <div class="layout">
+    <section>
+      <div id="modes" role="group"></div>
+      <div class="bench">
+        <div id="frame">
+          <img id="right" alt="">
+          <div id="layer"><img id="left" alt=""></div>
+          <div id="divider"><span aria-hidden="true">‹ ›</span></div>
+          <input type="range" id="split" min="0" max="100" value="48">
+        </div>
+      </div>
+      <div class="caption">
+        <div id="legend"></div>
+        <button id="zoom" aria-pressed="false"></button>
+      </div>
+    </section>
+    <aside aria-live="polite">
+      <div class="meta" id="meta"></div>
+      <h2 id="name"></h2>
+      <p id="method"></p>
+      <div id="results"></div>
+      <div class="reading">
+        <strong id="insight"></strong>
+        <p id="note"></p>
+      </div>
+      <details>
+        <summary data-i="how"></summary>
+        <p id="detail"></p>
+      </details>
+    </aside>
+  </div>
+</main>
+</body>
+</html>

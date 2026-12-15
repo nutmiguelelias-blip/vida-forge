@@ -1,0 +1,58 @@
+[
+  {
+    "case": "cafe",
+    "task": "generate",
+    "seed": 12571,
+    "goal": "3 cups, 2 spoons, exact CAFÉ MIGUEL",
+    "prompt": "A realistic color photograph in a sunlit cafe. On a bare wooden table there are exactly three white ceramic coffee cups with handles in a row, and exactly two stainless steel spoons in front. No plates or saucers. Above them a large front-facing cream sign in black block letters reads exactly \"CAFÉ MIGUEL\". No other text or objects. All objects visible. Square photograph, natural daylight, 50 mm lens."
+  },
+  {
+    "case": "clock",
+    "task": "generate",
+    "seed": 12583,
+    "goal": "10:37, hour angle 318.5 degrees and minute angle 222 degrees clockwise from 12",
+    "prompt": "Straight-on photograph of one round analog wall clock. Simple white dial, plain black Arabic numbers 1 to 12, two black hands only. Exact time 10:37. The long minute hand points just past seven. The short hour hand points between ten and eleven, closer to eleven. Dark thin rim, no second hand. The clock fills the square photograph against a gray wall."
+  },
+  {
+    "case": "books",
+    "task": "generate",
+    "seed": 12595,
+    "goal": "10 spines, left-to-right K2 R8 B4 L7 X1 C9 P5 N3 S6 A0",
+    "prompt": "Front-facing editorial photograph of a wooden shelf with exactly ten books, all standing upright in one row. Each colorful spine has one large white square label printed in black. The labels from left to right read \"K2\", \"R8\", \"B4\", \"L7\", \"X1\", \"C9\", \"P5\", \"N3\", \"S6\", \"A0\". All labels are horizontal, sharp, evenly spaced and unobscured. Plain wall behind the shelf. Morning light."
+  },
+  {
+    "case": "shelf_edit",
+    "task": "edit",
+    "seed": 12607,
+    "goal": "Relight the supplied shelf while preserving 10 codes",
+    "prompt": "Relight the shelf in soft golden evening light from the left and darken the background. Preserve all ten books, their precise geometry, colors and each printed code exactly as in the supplied image. Keep the same framing."
+  },
+  {
+    "case": "water",
+    "task": "generate",
+    "seed": 12619,
+    "goal": "Reflection, mirror, water, shadows and occlusion",
+    "prompt": "Photorealistic studio photograph. A bright red sphere sits partly behind a taller blue sphere on a reflective dark shallow pool of calm water. There is a vertical flat mirror behind the spheres reflecting both, beige concrete back wall. Directional white light from upper left. Accurate reflections, contact shadows, realistic wet surfaces, minimal scene."
+  },
+  {
+    "case": "nature",
+    "task": "generate",
+    "seed": 12631,
+    "goal": "Natural texture and repetition",
+    "prompt": "A close-up color photograph of fresh fern leaves across rough wood on a red brick ledge beside a woven linen cloth and a small tuft of chestnut horsehair. Distinct materials, irregular grains and fibers, natural soft light. Macro lens, documentary realism, no writing, no people."
+  },
+  {
+    "case": "poster",
+    "task": "edit",
+    "seed": 12643,
+    "goal": "Preserve a supplied printed random pattern in a scene",
+    "prompt": "Turn this simple studio into a warm photographic workshop, with realistic wood grain, soft side lighting and a dark green wall. Preserve the entire central square printed test chart pixel for pixel at its exact original coordinates. Keep every tiny mark on the paper unchanged."
+  },
+  {
+    "case": "history",
+    "task": "restore",
+    "seed": 12655,
+    "goal": "Reconstruct a degraded historical photograph against a withheld original",
+    "prompt": "Restore the photograph faithfully. Reduce the blur and compression gently without moving or adding objects. Match the original field of view, black sky, surface, framing, colors, and lighting exactly."
+  }
+]

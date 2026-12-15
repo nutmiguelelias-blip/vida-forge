@@ -1,0 +1,24 @@
+{
+  "key_sha256": "529417554a5b1f8d587a0215dded028536b10a9a3baded74f1baac72ea7f945b",
+  "inputs": "9dbc72a1d622e68009b0a459a37ec991be71b1aa67ada37ae5910dd751a7ae0d",
+  "count": 288,
+  "protocol": {
+    "split": "external",
+    "charts": 24,
+    "twins": 8,
+    "size": 192
+  },
+  "files": {
+    "vida_forge/learn.py": "c9dd552fc11c6f809a6d223cade1d34d360ade0378e7dc8484dc3e571010f675",
+    "vida_forge/patterns.py": "33bee1a52a62a41affaa09888bdcea90e84e9138b186a7c1d5118bbbfbda121b",
+    "vida_forge/restore.py": "2b606bd18ba306c2018d9aef679cd1ff9aae5279f4f3409a5c86c4ce02e1a551",
+    "vida_forge/correct.py": "eeeac0d292f3895d2fac36100e69a68e20b94532d077b9f683864a1a01abe3c4",
+    "vida_forge/verifier.py": "26e632ce876465a6084d4f3fd3fa4d8136e0d498aa06434e9ad1c5e6cd1d0146",
+    "vida_forge/assessment.py": "5445140b63748abdd8c9e396005d2356239328dee37230b6d5599cfc9e281505",
+    "vida_forge/evaluator.py": "f2b008dba9f172ced64ce68a97f00eace62f82282b89bcafdd2c4c4be6648738",
+    "scripts/exam.py": "daa57a144351726ac198c1a9395cde2174e096a2806c8528fafbb26ac8cbee64",
+    "scripts/predict.py": "2c12445ecda4d1aad06ad459ed39f705fe4f8208b39071a241c1647363014ef5",
+    "scripts/summary.py": "8e4343a410ab243babb36c73a35b0a291e5318dbaa8159e8427b746c2a525110",
+    "data/manifest.json": "05e5b353dbbd1d523ed891a754b7dca141c60ca55a83a8a2bf9e7c492e2ee7d8"
+  }
+}
