@@ -1,0 +1,810 @@
+{
+  "version": "G33",
+  "metadata_sha256": {
+    "basket": "c427eb2bba31578a6c33b045695975bac988b421ddca6c5930884e6dd9c5c96d",
+    "mineral": "fe4f170b4e2ea57f0aa0d6fb0e4c89da0ba59e749d79e80b4b76b1ff847dc766",
+    "bowl": "cbbd6d6e6123660644caa7fc27b11e15a3be1d06566f3ce96f894fbe6582f7fa",
+    "quilt": "dc8e0e2b183167743e934e85dbaea8e3ce12b43257d7f28fd14ef474e32f49e8",
+    "teapot": "d5f258061ba7ac0689b7af4e2dcea2c085e8717825e871ec69666c40d7edfa6e"
+  },
+  "scope": "CC0 per media item. Sources remain at the museum.",
+  "pairs_before_full_check": 1653,
+  "minimum_before_full_check": 12,
+  "rejected": [
+    {
+      "topic": "basket",
+      "index": 0,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "basket",
+      "index": 1,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "basket",
+      "index": 2,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "basket",
+      "index": 3,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "basket",
+      "index": 4,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "basket",
+      "index": 5,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "basket",
+      "index": 6,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "basket",
+      "index": 7,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "mineral",
+      "index": 0,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "mineral",
+      "index": 1,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "mineral",
+      "index": 2,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "mineral",
+      "index": 3,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "mineral",
+      "index": 4,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "mineral",
+      "index": 5,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "mineral",
+      "index": 6,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "bowl",
+      "index": 0,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "bowl",
+      "index": 4,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "bowl",
+      "index": 5,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "bowl",
+      "index": 6,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "quilt",
+      "index": 0,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "quilt",
+      "index": 1,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "quilt",
+      "index": 2,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "quilt",
+      "index": 3,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "quilt",
+      "index": 4,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "quilt",
+      "index": 5,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "quilt",
+      "index": 6,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "quilt",
+      "index": 7,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "teapot",
+      "index": 0,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "teapot",
+      "index": 1,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "teapot",
+      "index": 2,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "teapot",
+      "index": 3,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "teapot",
+      "index": 4,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "teapot",
+      "index": 5,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "teapot",
+      "index": 6,
+      "reason": "registro anterior"
+    },
+    {
+      "topic": "teapot",
+      "index": 8,
+      "reason": "registro anterior"
+    }
+  ],
+  "items": [
+    {
+      "id": "seq-basket-08",
+      "path": "seq-basket-08.jpg",
+      "source": "smithsonian",
+      "group": "basket",
+      "scene": "seq-basket-08",
+      "list_index": 8,
+      "title": "Basket",
+      "unit": "CHNDM",
+      "record": "chndm_1985-108-2",
+      "media_id": "CHSDM-CHP8063",
+      "page": "https://n2t.net/ark:/65665/kq47d6d4f3b-10d8-4501-ba2a-3c6a02208c94",
+      "asset": "https://n2t.net/ark:/65665/vc901ed560b-4675-4639-85b1-07081c08aecb",
+      "author": [
+        "Gorham Manufacturing Company, Providence, Rhode Island, USA, founded 1818"
+      ],
+      "attribution": [
+        "Gift of Mrs. Ruth Brown"
+      ],
+      "date": [
+        "ca. 1905"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP8063&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 35313,
+      "sha256": "a3d448c4f787f6109fd9f634bebdfaba64fb95e53be09a8e42b6c83a3855029a",
+      "width": 768,
+      "height": 503
+    },
+    {
+      "id": "seq-basket-09",
+      "path": "seq-basket-09.jpg",
+      "source": "smithsonian",
+      "group": "basket",
+      "scene": "seq-basket-09",
+      "list_index": 9,
+      "title": "Decorative Basket with Base",
+      "unit": "ACM",
+      "record": "acm_2011.0004.0061",
+      "media_id": "ACM-acmobj-201100040061-000004",
+      "page": "https://n2t.net/ark:/65665/dl8d59ff249-f857-4744-9a54-4224c0651482",
+      "asset": "https://n2t.net/ark:/65665/oh63961a7a8-6eaa-427b-935f-48fc56dbcf23",
+      "author": [
+        "Ira Blount"
+      ],
+      "attribution": [
+        "Gift of Ira Blount"
+      ],
+      "date": [
+        "1998"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=ACM-acmobj-201100040061-000004&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 54222,
+      "sha256": "d62e62444762e6de6472d5ba66e55c937d753b115fbec3d174318b76bc73f49d",
+      "width": 768,
+      "height": 511
+    },
+    {
+      "id": "seq-basket-10",
+      "path": "seq-basket-10.jpg",
+      "source": "smithsonian",
+      "group": "basket",
+      "scene": "seq-basket-10",
+      "list_index": 10,
+      "title": "Basket with Single-Lashed Rim",
+      "unit": "ACM",
+      "record": "acm_2011.0004.0015",
+      "media_id": "ACM-acmobj-201100040015-r1-000004",
+      "page": "https://n2t.net/ark:/65665/dl83f6f2f91-9c88-4e17-8930-f6efdc5a0ad9",
+      "asset": "https://n2t.net/ark:/65665/oh644761a29-e800-44f6-9d3a-731539a8e952",
+      "author": [
+        "Ira Blount"
+      ],
+      "attribution": [
+        "Gift of Ira Blount"
+      ],
+      "date": [
+        "1998"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=ACM-acmobj-201100040015-r1-000004&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 71145,
+      "sha256": "8be38cdf819ae6efb458a8284d9fdb96c2329791354f636eb61a290e8037c59d",
+      "width": 694,
+      "height": 768
+    },
+    {
+      "id": "seq-basket-11",
+      "path": "seq-basket-11.jpg",
+      "source": "smithsonian",
+      "group": "basket",
+      "scene": "seq-basket-11",
+      "list_index": 11,
+      "title": "Leather tool basket",
+      "unit": "NMAAHC",
+      "record": "nmaahc_2017.108.23.56",
+      "media_id": "NMAAHC-2017_108_23_56_002",
+      "page": "https://n2t.net/ark:/65665/fd5ec1fbb3d-1294-4362-aabc-57fe6d693b2d",
+      "asset": "https://n2t.net/ark:/65665/az9eabc90b2-b8e1-4606-9d16-489ad85e91e5",
+      "author": [
+        "Unidentified",
+        "Acacia Historical Arts International, Inc., American, founded 1989"
+      ],
+      "attribution": [
+        "Collection of the Smithsonian National Museum of African American History and Culture"
+      ],
+      "date": [
+        "mid 19th-mid 20th century"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAAHC-2017_108_23_56_002&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 23869,
+      "sha256": "4052bf09fc666e3cba22797fa799886a2ab508edc45fcaebc0f7883b0396ec32",
+      "width": 767,
+      "height": 548
+    },
+    {
+      "id": "seq-mineral-07",
+      "path": "seq-mineral-07.jpg",
+      "source": "smithsonian",
+      "group": "mineral",
+      "scene": "seq-mineral-07",
+      "list_index": 7,
+      "title": "Boltwoodite",
+      "unit": "NMNHMINSCI",
+      "record": "nmnhmineralsciences_1074650",
+      "media_id": "ark:/65665/m3590d59a2751146d6957586b2cfeb2a54",
+      "page": "https://n2t.net/ark:/65665/3fdfb2ac9-58c2-44c6-b4d5-e6ce25475706",
+      "asset": "https://n2t.net/ark:/65665/m3590d59a2-7511-46d6-9575-86b2cfeb2a54",
+      "author": [
+        "Boltwoodite - Primary Mineral",
+        "Calcite - Associated Mineral",
+        "Smithsonite - Associated Mineral",
+        "Unknown - Associated Mineral"
+      ],
+      "attribution": [],
+      "date": [],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3590d59a2751146d6957586b2cfeb2a54?max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 323317,
+      "sha256": "a748f7429c1348b8c6288fc68bba01772e3c1223d89b8fdaf5b1857a3ef021ae",
+      "width": 1999,
+      "height": 1333
+    },
+    {
+      "id": "seq-mineral-08",
+      "path": "seq-mineral-08.jpg",
+      "source": "smithsonian",
+      "group": "mineral",
+      "scene": "seq-mineral-08",
+      "list_index": 8,
+      "title": "Galena",
+      "unit": "NMNHMINSCI",
+      "record": "nmnhmineralsciences_1167378",
+      "media_id": "ark:/65665/m39fe758dda348483886c16ece15fd7a1c",
+      "page": "https://n2t.net/ark:/65665/395f6f06b-a829-4772-9711-52f55581a585",
+      "asset": "https://n2t.net/ark:/65665/m39fe758dd-a348-4838-86c1-6ece15fd7a1c",
+      "author": [
+        "Calcite - Associated Mineral",
+        "Galena - Primary Mineral",
+        "Quartz - Associated Mineral",
+        "Sphalerite - Associated Mineral"
+      ],
+      "attribution": [],
+      "date": [],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m39fe758dda348483886c16ece15fd7a1c?max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 170468,
+      "sha256": "f2436017aa58a85287d146200e027c7278b5eaad582130bc1687f1ff6cdf8029",
+      "width": 1280,
+      "height": 960
+    },
+    {
+      "id": "seq-mineral-09",
+      "path": "seq-mineral-09.jpg",
+      "source": "smithsonian",
+      "group": "mineral",
+      "scene": "seq-mineral-09",
+      "list_index": 9,
+      "title": "Yugawaralite",
+      "unit": "NMNHMINSCI",
+      "record": "nmnhmineralsciences_1165982",
+      "media_id": "ark:/65665/m3b62dda7f4718494890e696c5150c3549",
+      "page": "https://n2t.net/ark:/65665/3fb69d67b-9b0a-432c-a918-b1cfa35db237",
+      "asset": "https://n2t.net/ark:/65665/m3b62dda7f-4718-4948-90e6-96c5150c3549",
+      "author": [
+        "Gyrolite - Associated Mineral",
+        "Okenite - Associated Mineral",
+        "Quartz - Associated Mineral",
+        "Yugawaralite - Primary Mineral"
+      ],
+      "attribution": [],
+      "date": [],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m3b62dda7f4718494890e696c5150c3549?max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 142213,
+      "sha256": "ff7cade39ed131aa5cfc96dc8cfcd8972d56984b77fa40afbbfc32dc010f880a",
+      "width": 1280,
+      "height": 1019
+    },
+    {
+      "id": "seq-mineral-10",
+      "path": "seq-mineral-10.jpg",
+      "source": "smithsonian",
+      "group": "mineral",
+      "scene": "seq-mineral-10",
+      "list_index": 10,
+      "title": "Chabazite",
+      "unit": "NMNHMINSCI",
+      "record": "nmnhmineralsciences_1051967",
+      "media_id": "ark:/65665/m37ccb8b91dcc3422e9f696cde3e6c407a",
+      "page": "https://n2t.net/ark:/65665/32460b0c8-a9b7-41ca-aabf-8a622e24e20f",
+      "asset": "https://n2t.net/ark:/65665/m37ccb8b91-dcc3-422e-9f69-6cde3e6c407a",
+      "author": [
+        "Calcite - Associated Mineral",
+        "Chabazite - Primary Mineral",
+        "Natrolite - Associated Mineral",
+        "Ptilolite - Primary Mineral Synonym"
+      ],
+      "attribution": [],
+      "date": [],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m37ccb8b91dcc3422e9f696cde3e6c407a?max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 167635,
+      "sha256": "0f5f72306d0c96b729966e562cf2f8d6349fdd0634f4251590a8ace59c79ea7b",
+      "width": 1280,
+      "height": 923
+    },
+    {
+      "id": "seq-bowl-01",
+      "path": "seq-bowl-01.jpg",
+      "source": "smithsonian",
+      "group": "bowl",
+      "scene": "seq-bowl-01",
+      "list_index": 1,
+      "title": "Folding Fork and Spoon Bowl",
+      "unit": "CHNDM",
+      "record": "chndm_1985-103-77-a_b",
+      "media_id": "CHSDM-12FA98A8C2F62-000001",
+      "page": "https://n2t.net/ark:/65665/kq4168c4bd2-3722-4f71-b430-c813b3accb83",
+      "asset": "https://n2t.net/ark:/65665/vc992aa7b3c-71dc-4d1e-b8ef-eb4c67bb3c4e",
+      "author": [],
+      "attribution": [
+        "The Robert L. Metzenberg Collection, gift of Eleanor L. Metzenberg"
+      ],
+      "date": [
+        "ca. 1690"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-12FA98A8C2F62-000001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 21106,
+      "sha256": "1795d550d00959689a978df7f31a01faa9e7a923c36c7c99c9d009aaa84b0fff",
+      "width": 442,
+      "height": 768
+    },
+    {
+      "id": "seq-bowl-02",
+      "path": "seq-bowl-02.jpg",
+      "source": "smithsonian",
+      "group": "bowl",
+      "scene": "seq-bowl-02",
+      "list_index": 2,
+      "title": "Sugar Bowl",
+      "unit": "CHNDM",
+      "record": "chndm_1982-39-5-a_b",
+      "media_id": "CHSDM-22B11DE786BD2-000001",
+      "page": "https://n2t.net/ark:/65665/kq43d2f353d-ee0b-450f-b957-456213e4343f",
+      "asset": "https://n2t.net/ark:/65665/vc9b6a2993f-c59b-4cc5-820e-48785c61a261",
+      "author": [],
+      "attribution": [
+        "Gift of Phelps Warren"
+      ],
+      "date": [
+        "1798"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-22B11DE786BD2-000001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 35619,
+      "sha256": "4358655f08f75e8211a0a616b3b6ed9d5cc3691c8967c863aa717fa0d8c5eda8",
+      "width": 669,
+      "height": 768
+    },
+    {
+      "id": "seq-bowl-03",
+      "path": "seq-bowl-03.jpg",
+      "source": "smithsonian",
+      "group": "bowl",
+      "scene": "seq-bowl-03",
+      "list_index": 3,
+      "title": "Gilt Demitasse Spoon, Part of Set of Ten",
+      "unit": "CHNDM",
+      "record": "chndm_1986-113-6",
+      "media_id": "CHSDM-CHA2433",
+      "page": "https://n2t.net/ark:/65665/kq4f3f79596-fad5-4ed4-a985-ed0bf6ebae5f",
+      "asset": "https://n2t.net/ark:/65665/vc9abaf5f1c-a31a-4fb6-bb1a-624f22bfd062",
+      "author": [
+        "Gorham Manufacturing Company, Providence, Rhode Island, USA, founded 1818"
+      ],
+      "attribution": [
+        "Gift of Dona Guimaraes"
+      ],
+      "date": [
+        "1880"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHA2433&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 33213,
+      "sha256": "f880b061d9d4a51c30f4a01c72b4615917119ed94a9bde2443ba0774542e1735",
+      "width": 532,
+      "height": 369
+    },
+    {
+      "id": "seq-bowl-07",
+      "path": "seq-bowl-07.jpg",
+      "source": "smithsonian",
+      "group": "bowl",
+      "scene": "seq-bowl-07",
+      "list_index": 7,
+      "title": "Folding Fork and Spoon Bowl with Eagle Finial",
+      "unit": "CHNDM",
+      "record": "chndm_1985-103-102-a_b",
+      "media_id": "CHSDM-182101_01-000001",
+      "page": "https://n2t.net/ark:/65665/kq4b58ce9c6-5513-4db2-978f-3645ae02192f",
+      "asset": "https://n2t.net/ark:/65665/vc9d9c293a2-be30-405f-a75e-ceb3aabc2a6a",
+      "author": [],
+      "attribution": [
+        "The Robert L. Metzenberg Collection, gift of Eleanor L. Metzenberg"
+      ],
+      "date": [
+        "early 17th century"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-182101_01-000001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 16263,
+      "sha256": "16648f9e59b10e4ccb68e36cb4e4009f5ac2cc1f42b593244c0fbc5edaa9ec22",
+      "width": 364,
+      "height": 767
+    },
+    {
+      "id": "seq-quilt-08",
+      "path": "seq-quilt-08.jpg",
+      "source": "smithsonian",
+      "group": "quilt",
+      "scene": "seq-quilt-08",
+      "list_index": 8,
+      "title": "Quilt",
+      "unit": "CHNDM",
+      "record": "chndm_1937-35-3",
+      "media_id": "CHSDM-2CC460B05BA42-000001",
+      "page": "https://n2t.net/ark:/65665/kq47bf85a4a-a02f-4dfa-9667-5e4158db4651",
+      "asset": "https://n2t.net/ark:/65665/vc9c2cf077d-e055-4267-b3fd-362045a15a8d",
+      "author": [],
+      "attribution": [
+        "Given by Miss Helen S. Stone and Bromley S. Stone"
+      ],
+      "date": [
+        "ca. 1850"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-2CC460B05BA42-000001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 30060,
+      "sha256": "9f2d156daf74cb195bfbbaa1f6f916ca3d99be8b14c982589e95de0b7cdd1726",
+      "width": 768,
+      "height": 538
+    },
+    {
+      "id": "seq-quilt-09",
+      "path": "seq-quilt-09.jpg",
+      "source": "smithsonian",
+      "group": "quilt",
+      "scene": "seq-quilt-09",
+      "list_index": 9,
+      "title": "Cathedral Window Quilt",
+      "unit": "ACM",
+      "record": "acm_1995.5009.0003",
+      "media_id": "ACM-1995_5009_0003-r1-000001",
+      "page": "https://n2t.net/ark:/65665/dl8dfedec49-9f7b-44de-bcab-c8d878d31839",
+      "asset": "https://n2t.net/ark:/65665/oh66aa459ad-3950-499d-9f8c-a717de23ddb8",
+      "author": [],
+      "attribution": [
+        "Anacostia Community Museum, Smithsonian Institution"
+      ],
+      "date": [],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=ACM-1995_5009_0003-r1-000001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 137259,
+      "sha256": "343506847747ea861790a35866511d8526144cce74abf0a2694411edb623b286",
+      "width": 679,
+      "height": 768
+    },
+    {
+      "id": "seq-quilt-10",
+      "path": "seq-quilt-10.jpg",
+      "source": "smithsonian",
+      "group": "quilt",
+      "scene": "seq-quilt-10",
+      "list_index": 10,
+      "title": "Quilted glazed wool petticoat, 18th century",
+      "unit": "NMAH",
+      "record": "nmah_640707",
+      "media_id": "NMAH-85-17603",
+      "page": "https://n2t.net/ark:/65665/ng49ca746a4-90d8-704b-e053-15f76fa0b4fa",
+      "asset": "https://n2t.net/ark:/65665/bq99ca783b5-7ee9-7e84-e053-15f76fa05eb7",
+      "author": [
+        "unknown"
+      ],
+      "attribution": [],
+      "date": [
+        "18th century"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=NMAH-85-17603&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 61445,
+      "sha256": "edbb4c95a0e4bedf4affb9f188167fe8026e860e5ebe4b61ca44426176f9b066",
+      "width": 768,
+      "height": 512
+    },
+    {
+      "id": "seq-quilt-11",
+      "path": "seq-quilt-11.jpg",
+      "source": "smithsonian",
+      "group": "quilt",
+      "scene": "seq-quilt-11",
+      "list_index": 11,
+      "title": "Quilt",
+      "unit": "CHNDM",
+      "record": "chndm_1951-46-1",
+      "media_id": "CHSDM-46D898C88C2D2-000001",
+      "page": "https://n2t.net/ark:/65665/kq4621ee7db-9159-4ea8-adf3-adbdb007e517",
+      "asset": "https://n2t.net/ark:/65665/vc97ab9a724-a511-4ef3-8816-5d8990aaad79",
+      "author": [],
+      "attribution": [
+        "Museum purchase through gift of Mrs. Samuel W. Bridgham"
+      ],
+      "date": [
+        "early 18th century"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-46D898C88C2D2-000001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 125930,
+      "sha256": "aba59d752bde3c089850c7aadff16d6ac3751394c650a7bb3340b4dbd35157cd",
+      "width": 768,
+      "height": 577
+    },
+    {
+      "id": "seq-teapot-07",
+      "path": "seq-teapot-07.jpg",
+      "source": "smithsonian",
+      "group": "teapot",
+      "scene": "seq-teapot-07",
+      "list_index": 7,
+      "title": "Teapot with Dark Celadon Glaze",
+      "unit": "CHNDM",
+      "record": "chndm_1984-135-3-a_b",
+      "media_id": "CHSDM-181405_02",
+      "page": "https://n2t.net/ark:/65665/kq4f479c4c5-e58b-434c-80d1-c5f41576300c",
+      "asset": "https://n2t.net/ark:/65665/vc9fdfb9ee4-7a6f-43a5-bfa0-76663a91d846",
+      "author": [
+        "Meissen Porcelain Manufactory, German, active from 1710 to the present",
+        "Johann Christoph Hesse, German, 1705 - 1745"
+      ],
+      "attribution": [
+        "Gift of Michele Beiny in memory of her grandfather Hanns Weinberg"
+      ],
+      "date": [
+        "1730–1735"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-181405_02&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 26843,
+      "sha256": "b9e199046a08e6f148deb16466fc56f961b4299d0a41f380dcbd5ca84be2d68e",
+      "width": 768,
+      "height": 545
+    },
+    {
+      "id": "seq-teapot-09",
+      "path": "seq-teapot-09.jpg",
+      "source": "smithsonian",
+      "group": "teapot",
+      "scene": "seq-teapot-09",
+      "list_index": 9,
+      "title": "Barge Pot, \"I Like It Good\"",
+      "unit": "CHNDM",
+      "record": "chndm_1994-48-1-a_b",
+      "media_id": "CHSDM-CHP2756",
+      "page": "https://n2t.net/ark:/65665/kq466b746a5-a9b8-4efb-8f49-2d8a494699e8",
+      "asset": "https://n2t.net/ark:/65665/vc99688a2f0-47ba-484a-9ef7-8f88d34108be",
+      "author": [],
+      "attribution": [
+        "Gift of Pauline Meyer"
+      ],
+      "date": [
+        "18th–19th century"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-CHP2756&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 63155,
+      "sha256": "2ce29e7e38bf71731a50e7be801255b12e2a2fdc0571a314e18e4cb73653defe",
+      "width": 631,
+      "height": 768
+    },
+    {
+      "id": "seq-teapot-10",
+      "path": "seq-teapot-10.jpg",
+      "source": "smithsonian",
+      "group": "teapot",
+      "scene": "seq-teapot-10",
+      "list_index": 10,
+      "title": "Teapot",
+      "unit": "CHNDM",
+      "record": "chndm_1980-76-1",
+      "media_id": "CHSDM-1980-76-12ab3EllenMcDermott",
+      "page": "https://n2t.net/ark:/65665/kq44e7bf223-53d0-4a63-a15e-0362cf57f7bb",
+      "asset": "https://n2t.net/ark:/65665/vc992e80dcb-6ab6-4013-8686-dfea0c8181f6",
+      "author": [],
+      "attribution": [
+        "Gift of Arthur Ross"
+      ],
+      "date": [
+        "ca. 1838"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-1980-76-12ab3EllenMcDermott&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 37962,
+      "sha256": "80d9a3f7f8c39ab142913281e6c89e0bd228e030307af7951e0be5ac22c5d24a",
+      "width": 768,
+      "height": 768
+    },
+    {
+      "id": "seq-teapot-11",
+      "path": "seq-teapot-11.jpg",
+      "source": "smithsonian",
+      "group": "teapot",
+      "scene": "seq-teapot-11",
+      "list_index": 11,
+      "title": "Teapot (Théière)",
+      "unit": "CHNDM",
+      "record": "chndm_1938-57-663-a_b",
+      "media_id": "CHSDM-3DD75E5AE4202-000001",
+      "page": "https://n2t.net/ark:/65665/kq41666454f-d52b-424e-9256-48f030506ef6",
+      "asset": "https://n2t.net/ark:/65665/vc9ef09374f-25b6-47ed-a53d-c70302f498a8",
+      "author": [
+        "Mennecy Porcelain Manufactory, French, active 1735 – 1773"
+      ],
+      "attribution": [
+        "Bequest of Erskine Hewitt"
+      ],
+      "date": [
+        "1755–1765"
+      ],
+      "accessed": "2026-12-15",
+      "url": "https://ids.si.edu/ids/deliveryService?id=CHSDM-3DD75E5AE4202-000001&max=768",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_access": "CC0",
+      "bytes": 25205,
+      "sha256": "9ba04fe36706b6922bcbd7b9d58b97f85d1c95d3f6864a67c72ab005f8d3fcf8",
+      "width": 768,
+      "height": 643
+    }
+  ]
+}
