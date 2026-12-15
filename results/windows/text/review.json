@@ -1,0 +1,151 @@
+{
+  "lock": "8b7d25d830336ad20dea3e7dd3726664eb1f788352ed024624491c7815e7470b",
+  "report": "0341816811035067fbed2419062e0ac76a98d675f68daf9666a44612daac825c",
+  "ok": true,
+  "files": 60,
+  "paired_seed_tests": 150,
+  "editable_pixels": 44260,
+  "unchanged_outside": true,
+  "models": {
+    "frozen": {
+      "selections": [
+        550319,
+        481109
+      ],
+      "changed": [
+        42106,
+        41932,
+        42897,
+        43491,
+        42345,
+        41988
+      ],
+      "results": {
+        "native": {
+          "passed": 0,
+          "total_gates": 2
+        },
+        "overlay": {
+          "passed": 6,
+          "total_gates": 30
+        },
+        "selected": {
+          "passed": 0,
+          "total_gates": 1
+        }
+      }
+    },
+    "plain": {
+      "selections": [
+        550319,
+        481109
+      ],
+      "changed": [
+        41874,
+        41504,
+        42633,
+        42072,
+        41624,
+        41041
+      ],
+      "results": {
+        "native": {
+          "passed": 0,
+          "total_gates": 2
+        },
+        "overlay": {
+          "passed": 6,
+          "total_gates": 30
+        },
+        "selected": {
+          "passed": 0,
+          "total_gates": 1
+        }
+      }
+    },
+    "protected": {
+      "selections": [
+        550319,
+        481109
+      ],
+      "changed": [
+        41901,
+        41480,
+        42616,
+        42112,
+        41644,
+        41236
+      ],
+      "results": {
+        "native": {
+          "passed": 0,
+          "total_gates": 2
+        },
+        "overlay": {
+          "passed": 6,
+          "total_gates": 30
+        },
+        "selected": {
+          "passed": 0,
+          "total_gates": 1
+        }
+      }
+    },
+    "fast": {
+      "selections": [
+        212845,
+        328901
+      ],
+      "changed": [
+        42932,
+        40733,
+        38974,
+        42398,
+        42354,
+        41365
+      ],
+      "results": {
+        "native": {
+          "passed": 0,
+          "total_gates": 1
+        },
+        "overlay": {
+          "passed": 6,
+          "total_gates": 30
+        },
+        "selected": {
+          "passed": 0,
+          "total_gates": 1
+        }
+      }
+    },
+    "tiny": {
+      "selections": [
+        212845,
+        481109
+      ],
+      "changed": [
+        44031,
+        44164,
+        43508,
+        43445,
+        44221,
+        43869
+      ],
+      "results": {
+        "native": {
+          "passed": 0,
+          "total_gates": 0
+        },
+        "overlay": {
+          "passed": 6,
+          "total_gates": 30
+        },
+        "selected": {
+          "passed": 0,
+          "total_gates": 0
+        }
+      }
+    }
+  }
+}

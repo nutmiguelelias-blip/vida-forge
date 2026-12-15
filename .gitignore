@@ -68,3 +68,8 @@ Thumbs.db
 *.olean
 *.ilean
 *.trace
+!docs/figures/windows/550319-frozen.png
+!docs/figures/windows/550319-protected.png
+!docs/figures/windows/550319-fast.png
+!docs/figures/windows/212845-fast.png
+!docs/figures/windows/212845-fast-overlay.png
