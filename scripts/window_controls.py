@@ -36,7 +36,8 @@ def run(inbox,models,folder):
             record=out/"controls.json"
             if record.exists():
                 data=read(record)
-                if (data["inputs"]!=sha(inbox/(name+".sum")) or
+                if (data["inputs"]!=sha(inbox/(name+".sum")) or data["models"]!=expected or
+                    data["seed"]!=effective_seed(name,seed) or
                     any(sha(out/(k+".png"))!=data["sha256"][k] for k in CONTROLS)):
                     raise ValueError("Control guardado inconsistente")
                 continue

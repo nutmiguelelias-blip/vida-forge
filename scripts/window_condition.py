@@ -18,6 +18,7 @@ from vida_forge.flux import MODELS
 from vida_forge.head import assemble, decode, read_heads, safe_write
 from vida_forge.stream import low_memory_pipeline
 from vida_forge.window_policy import guidance_map, named_seed
+from vida_forge.window_round import EXTRA, extra_rates
 
 TAIL=CONTRACT["tail_steps"]
 START=STEPS-TAIL
@@ -60,6 +61,12 @@ def predict_all(pipe,heads,state,anchor,gains,sigma,cond,null,ids,time,together,
     return torch.cat((plain,guided))
 
 
+def predict_extra(pipe,heads,state,anchor,gains,sigma,cond,null,ids,time,together,first):
+    """G30. Tres controles con el mismo ajuste protegido y señales diferentes."""
+    raw=predict_group(pipe,protected_hook(heads["protected"]),state,cond,null,ids,time,together)
+    return guided_velocity(state,raw,anchor,gains,sigma)
+
+
 def rates(y,name):
     # Misma permutación para ambas semillas. Varía únicamente el ruido generativo.
     seed=named_seed("shuffle",name)
@@ -73,7 +80,8 @@ def resume(folder,params,initial):
         return [],initial,True
     rec=read(log)
     history=rec["history"]
-    if not 1<=len(history)<=TAIL or rec["params"]!=params:
+    if (not 1<=len(history)<=TAIL or rec["params"]!=params or
+            [h["index"] for h in history]!=list(range(START,START+len(history)))):
         raise ValueError("Los parámetros guardados son de otro experimento")
     end=START+len(history)
     path=folder/f"conditional-{(end-1)%2}.safetensors"
@@ -92,20 +100,23 @@ def fingerprint(x):
 
 def validate_existing(path,identity):
     rec=read(path)
-    if (any(rec["params"].get(k)!=v for k,v in identity.items()) or len(rec["history"])!=TAIL
-            or any(sha(path.with_name(k+".png"))!=rec["sha256"][k] for k in BASE)):
+    if (any(rec["params"].get(k)!=v for k,v in identity.items())
+            or [h["index"] for h in rec["history"]]!=list(range(START,STEPS))
+            or any(sha(path.with_name(k+".png"))!=rec["sha256"][k] for k in identity["methods"])):
         raise ValueError("Ejecución guardada incompatible")
 
 
 @torch.inference_mode()
-def base_one(pipe,heads,embeddings,fit,folder,y,name,nominal,input_hash,text_hash,*,joint=True):
+def base_one(pipe,heads,embeddings,fit,folder,y,name,nominal,input_hash,text_hash,*,joint=True,extra=False):
     device=torch.device("cuda")
     seed=effective_seed(name,nominal)
     rgb=condition(y)
-    rates_np=rates(y,name)
+    labels=EXTRA if extra else BASE
+    estimate=predict_extra if extra else predict_all
+    rates_np=extra_rates(y) if extra else rates(y,name)
     identity=dict(model=MODELS["base"][0],revision=MODELS["base"][1],prompt=PROMPT,
                   input_hash=input_hash,fit_digest=fit,contract=sha(CONFIG),text=text_hash,
-                  methods=list(BASE),seed=seed,nominal=nominal,guidance=GUIDANCE,
+                  methods=list(labels),seed=seed,nominal=nominal,guidance=GUIDANCE,
                   steps=STEPS,tail=TAIL,side=SIDE,condition=sha256(rgb.tobytes()).hexdigest(),
                   gains=sha256(rates_np.tobytes()).hexdigest())
     record=folder/"base.json"
@@ -130,7 +141,7 @@ def base_one(pipe,heads,embeddings,fit,folder,y,name,nominal,input_hash,text_has
     original=(1-scales[0])*anchor+scales[0]*noise
     params=dict(**identity,anchor_tensor=fingerprint(anchor),noise=fingerprint(noise),
                 times=times[START:].cpu().tolist(),sigmas=scales.cpu().tolist())
-    history,state,together=resume(folder,params,original.expand(6,-1,-1).clone().contiguous())
+    history,state,together=resume(folder,params,original.expand(len(labels),-1,-1).clone().contiguous())
     together=joint and together
     pipe.scheduler.set_begin_index(START+len(history))
     setup=perf_counter()-t0
@@ -141,14 +152,14 @@ def base_one(pipe,heads,embeddings,fit,folder,y,name,nominal,input_hash,text_has
         retry=False
         args=(pipe,heads,state,anchor,gains,scales[i-START],cond,null,ids,times[i])
         try:
-            v=predict_all(*args,together,i==START)
+            v=estimate(*args,together,i==START)
         except torch.cuda.OutOfMemoryError:
             if not together:
                 raise
             together,retry=False,True
         if retry:
             torch.cuda.empty_cache()
-            v=predict_all(*args,False,i==START)
+            v=estimate(*args,False,i==START)
         state=pipe.scheduler.step(v,times[i],state,return_dict=False)[0]
         if not torch.isfinite(state).all():
             raise FloatingPointError("Trayectoria no finita")
@@ -156,16 +167,16 @@ def base_one(pipe,heads,embeddings,fit,folder,y,name,nominal,input_hash,text_has
         safe_write(slot,{"state":state})
         elapsed=perf_counter()-t0
         history.append(dict(index=i,seconds=elapsed,joint_cfg=together,retry=retry,
-             shared_velocity=i==START,peak_cuda_bytes=torch.cuda.max_memory_allocated(),
+             shared_velocity=not extra and i==START,peak_cuda_bytes=torch.cuda.max_memory_allocated(),
              reserved_bytes=torch.cuda.max_memory_reserved(),sampled_rss_bytes=psutil.Process().memory_info().rss))
         save(folder/"checkpoint.json",dict(params=params,history=history,state_file=slot.name,sha256=sha(slot)))
         print("step",i+1,"/",STEPS,"s",round(elapsed,2),"peak",history[-1]["peak_cuda_bytes"],flush=True)
     t0=perf_counter()
     torch.cuda.reset_peak_memory_stats()
     hashes={}
-    for labels,part in zip((BASE[:3],BASE[3:]),state.split(3)):
+    for j,part in enumerate(state.split(3)):
         decoded=decode(pipe.vae,part)
-        for k,image in zip(labels,decoded):
+        for k,image in zip(labels[3*j:3*j+3],decoded):
             hashes[k]=write_png(folder,k,np.rint(255*image).astype(np.uint8))
     decode_time=perf_counter()-t0
     save(record,dict(params=params,history=history,sha256=hashes,
@@ -191,7 +202,7 @@ def main(args):
         del pipe,encoded
         gc.collect()
         torch.cuda.empty_cache()
-    if args.phase in ("base","both"):
+    if args.phase in ("base","both","rounding"):
         root=args.context/"base"
         prepare_prompt(args.base,root,PROMPT)
         path=root/"text.safetensors"
@@ -205,11 +216,15 @@ def main(args):
             for i,name in enumerate(names):
                 y=measurement(args.inbox,name)
                 input_hash=sha(args.inbox/(name+".sum"))
-                for nominal in SEEDS:
-                    print("base scene",i+1,"/",len(names),"seed",nominal,flush=True)
+                extra=args.phase=="rounding"
+                for nominal in (SEEDS[:1] if extra else SEEDS):
+                    print("supplement" if extra else "base scene",i+1,"/",len(names),"seed",nominal,flush=True)
                     folder=run_dir(args.out,name,nominal)
+                    if extra:
+                        folder=folder/"rounding"
+                        folder.mkdir(exist_ok=True)
                     base_one(pipe,heads,embeddings,fit,folder,y,name,nominal,input_hash,text_hash,
-                             joint=not args.separate)
+                             joint=not args.separate,extra=extra)
                     gc.collect()
 
 
@@ -217,7 +232,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     for k in ("inbox","fast","base","heads","out","context"):
         p.add_argument("--"+k,type=Path,required=True)
-    p.add_argument("--phase",choices=("fast","base","both"),default="both")
+    p.add_argument("--phase",choices=("fast","base","both","rounding"),default="both")
     p.add_argument("--separate",action="store_true")
     p.add_argument("--first",type=int,default=0)
     p.add_argument("--limit",type=int,default=20)

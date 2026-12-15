@@ -111,3 +111,30 @@ def test_long_clip_prompt_is_not_cut():
     assert torch.all(windows[3:,0]==180)
     assert torch.all(windows[3:,1]==181)
     assert torch.all(windows[3:,2:]==0)
+
+
+def test_g30_preserves_guidance_and_excludes_rounded_residue():
+    from scripts.window_condition import predict_extra
+    from vida_forge.window_round import extra_rates, quantized, rounded_mask
+
+    y=np.random.default_rng(18).integers(-1,1022,(128,128,3))
+    coarse=quantized(y)
+    gains=extra_rates(y)
+    assert np.array_equal(quantized(coarse),coarse)
+    assert np.array_equal(extra_rates(coarse)[0],gains[0])
+    assert np.array_equal(rounded_mask(coarse,"a",112),rounded_mask(y,"a",112))
+    np.testing.assert_allclose(gains.mean(axis=1),.25,rtol=1e-6)
+    assert np.all((gains>=.1)&(gains<=.4))
+
+    pipe=SimpleNamespace(transformer=Mini(),_prepare_text_ids=lambda v:torch.zeros_like(v))
+    heads=dict(protected=lambda x:-x*.25)
+    state=torch.randn(3,256,5)
+    z=torch.randn(1,256,5)
+    ids=torch.zeros(3,256,4)
+    c=torch.ones(3,5,5)
+    e=torch.zeros_like(c)
+    t=torch.tensor(250.)
+    rates_np=torch.from_numpy(gains)
+    v=predict_extra(pipe,heads,state,z,rates_np,.25,c,e,ids,t,True,False)
+    expected=(1-rates_np)*.75*(state+.25+4)+rates_np*(state-z)/.25
+    torch.testing.assert_close(v,expected)
