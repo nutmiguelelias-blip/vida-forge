@@ -1,0 +1,1868 @@
+{
+  "instrument_A": [
+    {
+      "M": 1,
+      "e": 0,
+      "W": 4,
+      "masks": [
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          0,
+          2,
+          3,
+          4
+        ]
+      ],
+      "search": [
+        {
+          "W": 1,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 2,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 3,
+          "tested": 1,
+          "valid": 0
+        },
+        {
+          "W": 4,
+          "tested": 3,
+          "valid": 2
+        }
+      ],
+      "readings_per_mask": 16,
+      "simple_weights": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "negative_control": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 1,
+      "e": 1,
+      "W": 12,
+      "masks": [
+        [
+          0,
+          3,
+          6,
+          12
+        ],
+        [
+          0,
+          6,
+          9,
+          12
+        ]
+      ],
+      "search": [
+        {
+          "W": 1,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 2,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 3,
+          "tested": 1,
+          "valid": 0
+        },
+        {
+          "W": 4,
+          "tested": 3,
+          "valid": 0
+        },
+        {
+          "W": 5,
+          "tested": 6,
+          "valid": 0
+        },
+        {
+          "W": 6,
+          "tested": 10,
+          "valid": 0
+        },
+        {
+          "W": 7,
+          "tested": 15,
+          "valid": 0
+        },
+        {
+          "W": 8,
+          "tested": 21,
+          "valid": 0
+        },
+        {
+          "W": 9,
+          "tested": 28,
+          "valid": 0
+        },
+        {
+          "W": 10,
+          "tested": 36,
+          "valid": 0
+        },
+        {
+          "W": 11,
+          "tested": 45,
+          "valid": 0
+        },
+        {
+          "W": 12,
+          "tested": 55,
+          "valid": 2
+        }
+      ],
+      "readings_per_mask": 48,
+      "simple_weights": [
+        0,
+        3,
+        6,
+        12
+      ],
+      "negative_control": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 1,
+      "e": 2,
+      "W": 20,
+      "masks": [
+        [
+          0,
+          5,
+          10,
+          20
+        ],
+        [
+          0,
+          10,
+          15,
+          20
+        ]
+      ],
+      "search": [
+        {
+          "W": 1,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 2,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 3,
+          "tested": 1,
+          "valid": 0
+        },
+        {
+          "W": 4,
+          "tested": 3,
+          "valid": 0
+        },
+        {
+          "W": 5,
+          "tested": 6,
+          "valid": 0
+        },
+        {
+          "W": 6,
+          "tested": 10,
+          "valid": 0
+        },
+        {
+          "W": 7,
+          "tested": 15,
+          "valid": 0
+        },
+        {
+          "W": 8,
+          "tested": 21,
+          "valid": 0
+        },
+        {
+          "W": 9,
+          "tested": 28,
+          "valid": 0
+        },
+        {
+          "W": 10,
+          "tested": 36,
+          "valid": 0
+        },
+        {
+          "W": 11,
+          "tested": 45,
+          "valid": 0
+        },
+        {
+          "W": 12,
+          "tested": 55,
+          "valid": 0
+        },
+        {
+          "W": 13,
+          "tested": 66,
+          "valid": 0
+        },
+        {
+          "W": 14,
+          "tested": 78,
+          "valid": 0
+        },
+        {
+          "W": 15,
+          "tested": 91,
+          "valid": 0
+        },
+        {
+          "W": 16,
+          "tested": 105,
+          "valid": 0
+        },
+        {
+          "W": 17,
+          "tested": 120,
+          "valid": 0
+        },
+        {
+          "W": 18,
+          "tested": 136,
+          "valid": 0
+        },
+        {
+          "W": 19,
+          "tested": 153,
+          "valid": 0
+        },
+        {
+          "W": 20,
+          "tested": 171,
+          "valid": 2
+        }
+      ],
+      "readings_per_mask": 80,
+      "simple_weights": [
+        0,
+        5,
+        10,
+        20
+      ],
+      "negative_control": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 1,
+      "e": 3,
+      "W": 28,
+      "masks": [
+        [
+          0,
+          7,
+          14,
+          28
+        ],
+        [
+          0,
+          14,
+          21,
+          28
+        ]
+      ],
+      "search": [
+        {
+          "W": 1,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 2,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 3,
+          "tested": 1,
+          "valid": 0
+        },
+        {
+          "W": 4,
+          "tested": 3,
+          "valid": 0
+        },
+        {
+          "W": 5,
+          "tested": 6,
+          "valid": 0
+        },
+        {
+          "W": 6,
+          "tested": 10,
+          "valid": 0
+        },
+        {
+          "W": 7,
+          "tested": 15,
+          "valid": 0
+        },
+        {
+          "W": 8,
+          "tested": 21,
+          "valid": 0
+        },
+        {
+          "W": 9,
+          "tested": 28,
+          "valid": 0
+        },
+        {
+          "W": 10,
+          "tested": 36,
+          "valid": 0
+        },
+        {
+          "W": 11,
+          "tested": 45,
+          "valid": 0
+        },
+        {
+          "W": 12,
+          "tested": 55,
+          "valid": 0
+        },
+        {
+          "W": 13,
+          "tested": 66,
+          "valid": 0
+        },
+        {
+          "W": 14,
+          "tested": 78,
+          "valid": 0
+        },
+        {
+          "W": 15,
+          "tested": 91,
+          "valid": 0
+        },
+        {
+          "W": 16,
+          "tested": 105,
+          "valid": 0
+        },
+        {
+          "W": 17,
+          "tested": 120,
+          "valid": 0
+        },
+        {
+          "W": 18,
+          "tested": 136,
+          "valid": 0
+        },
+        {
+          "W": 19,
+          "tested": 153,
+          "valid": 0
+        },
+        {
+          "W": 20,
+          "tested": 171,
+          "valid": 0
+        },
+        {
+          "W": 21,
+          "tested": 190,
+          "valid": 0
+        },
+        {
+          "W": 22,
+          "tested": 210,
+          "valid": 0
+        },
+        {
+          "W": 23,
+          "tested": 231,
+          "valid": 0
+        },
+        {
+          "W": 24,
+          "tested": 253,
+          "valid": 0
+        },
+        {
+          "W": 25,
+          "tested": 276,
+          "valid": 0
+        },
+        {
+          "W": 26,
+          "tested": 300,
+          "valid": 0
+        },
+        {
+          "W": 27,
+          "tested": 325,
+          "valid": 0
+        },
+        {
+          "W": 28,
+          "tested": 351,
+          "valid": 2
+        }
+      ],
+      "readings_per_mask": 112,
+      "simple_weights": [
+        0,
+        7,
+        14,
+        28
+      ],
+      "negative_control": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 2,
+      "e": 0,
+      "W": 8,
+      "masks": [
+        [
+          0,
+          1,
+          3,
+          8
+        ],
+        [
+          0,
+          5,
+          7,
+          8
+        ]
+      ],
+      "search": [
+        {
+          "W": 1,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 2,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 3,
+          "tested": 1,
+          "valid": 0
+        },
+        {
+          "W": 4,
+          "tested": 3,
+          "valid": 0
+        },
+        {
+          "W": 5,
+          "tested": 6,
+          "valid": 0
+        },
+        {
+          "W": 6,
+          "tested": 10,
+          "valid": 0
+        },
+        {
+          "W": 7,
+          "tested": 15,
+          "valid": 0
+        },
+        {
+          "W": 8,
+          "tested": 21,
+          "valid": 2
+        }
+      ],
+      "readings_per_mask": 81,
+      "simple_weights": [
+        0,
+        1,
+        3,
+        8
+      ],
+      "negative_control": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 3,
+      "e": 0,
+      "W": 14,
+      "masks": [
+        [
+          0,
+          1,
+          4,
+          14
+        ],
+        [
+          0,
+          10,
+          13,
+          14
+        ]
+      ],
+      "search": [
+        {
+          "W": 1,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 2,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 3,
+          "tested": 1,
+          "valid": 0
+        },
+        {
+          "W": 4,
+          "tested": 3,
+          "valid": 0
+        },
+        {
+          "W": 5,
+          "tested": 6,
+          "valid": 0
+        },
+        {
+          "W": 6,
+          "tested": 10,
+          "valid": 0
+        },
+        {
+          "W": 7,
+          "tested": 15,
+          "valid": 0
+        },
+        {
+          "W": 8,
+          "tested": 21,
+          "valid": 0
+        },
+        {
+          "W": 9,
+          "tested": 28,
+          "valid": 0
+        },
+        {
+          "W": 10,
+          "tested": 36,
+          "valid": 0
+        },
+        {
+          "W": 11,
+          "tested": 45,
+          "valid": 0
+        },
+        {
+          "W": 12,
+          "tested": 55,
+          "valid": 0
+        },
+        {
+          "W": 13,
+          "tested": 66,
+          "valid": 0
+        },
+        {
+          "W": 14,
+          "tested": 78,
+          "valid": 2
+        }
+      ],
+      "readings_per_mask": 256,
+      "simple_weights": [
+        0,
+        1,
+        4,
+        14
+      ],
+      "negative_control": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 4,
+      "e": 0,
+      "W": 21,
+      "masks": [
+        [
+          0,
+          2,
+          5,
+          21
+        ],
+        [
+          0,
+          16,
+          19,
+          21
+        ]
+      ],
+      "search": [
+        {
+          "W": 1,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 2,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 3,
+          "tested": 1,
+          "valid": 0
+        },
+        {
+          "W": 4,
+          "tested": 3,
+          "valid": 0
+        },
+        {
+          "W": 5,
+          "tested": 6,
+          "valid": 0
+        },
+        {
+          "W": 6,
+          "tested": 10,
+          "valid": 0
+        },
+        {
+          "W": 7,
+          "tested": 15,
+          "valid": 0
+        },
+        {
+          "W": 8,
+          "tested": 21,
+          "valid": 0
+        },
+        {
+          "W": 9,
+          "tested": 28,
+          "valid": 0
+        },
+        {
+          "W": 10,
+          "tested": 36,
+          "valid": 0
+        },
+        {
+          "W": 11,
+          "tested": 45,
+          "valid": 0
+        },
+        {
+          "W": 12,
+          "tested": 55,
+          "valid": 0
+        },
+        {
+          "W": 13,
+          "tested": 66,
+          "valid": 0
+        },
+        {
+          "W": 14,
+          "tested": 78,
+          "valid": 0
+        },
+        {
+          "W": 15,
+          "tested": 91,
+          "valid": 0
+        },
+        {
+          "W": 16,
+          "tested": 105,
+          "valid": 0
+        },
+        {
+          "W": 17,
+          "tested": 120,
+          "valid": 0
+        },
+        {
+          "W": 18,
+          "tested": 136,
+          "valid": 0
+        },
+        {
+          "W": 19,
+          "tested": 153,
+          "valid": 0
+        },
+        {
+          "W": 20,
+          "tested": 171,
+          "valid": 0
+        },
+        {
+          "W": 21,
+          "tested": 190,
+          "valid": 2
+        }
+      ],
+      "readings_per_mask": 625,
+      "simple_weights": [
+        0,
+        1,
+        5,
+        22
+      ],
+      "negative_control": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 5,
+      "e": 0,
+      "W": 32,
+      "masks": [
+        [
+          0,
+          1,
+          6,
+          32
+        ],
+        [
+          0,
+          2,
+          11,
+          32
+        ],
+        [
+          0,
+          21,
+          30,
+          32
+        ],
+        [
+          0,
+          26,
+          31,
+          32
+        ]
+      ],
+      "search": [
+        {
+          "W": 1,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 2,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 3,
+          "tested": 1,
+          "valid": 0
+        },
+        {
+          "W": 4,
+          "tested": 3,
+          "valid": 0
+        },
+        {
+          "W": 5,
+          "tested": 6,
+          "valid": 0
+        },
+        {
+          "W": 6,
+          "tested": 10,
+          "valid": 0
+        },
+        {
+          "W": 7,
+          "tested": 15,
+          "valid": 0
+        },
+        {
+          "W": 8,
+          "tested": 21,
+          "valid": 0
+        },
+        {
+          "W": 9,
+          "tested": 28,
+          "valid": 0
+        },
+        {
+          "W": 10,
+          "tested": 36,
+          "valid": 0
+        },
+        {
+          "W": 11,
+          "tested": 45,
+          "valid": 0
+        },
+        {
+          "W": 12,
+          "tested": 55,
+          "valid": 0
+        },
+        {
+          "W": 13,
+          "tested": 66,
+          "valid": 0
+        },
+        {
+          "W": 14,
+          "tested": 78,
+          "valid": 0
+        },
+        {
+          "W": 15,
+          "tested": 91,
+          "valid": 0
+        },
+        {
+          "W": 16,
+          "tested": 105,
+          "valid": 0
+        },
+        {
+          "W": 17,
+          "tested": 120,
+          "valid": 0
+        },
+        {
+          "W": 18,
+          "tested": 136,
+          "valid": 0
+        },
+        {
+          "W": 19,
+          "tested": 153,
+          "valid": 0
+        },
+        {
+          "W": 20,
+          "tested": 171,
+          "valid": 0
+        },
+        {
+          "W": 21,
+          "tested": 190,
+          "valid": 0
+        },
+        {
+          "W": 22,
+          "tested": 210,
+          "valid": 0
+        },
+        {
+          "W": 23,
+          "tested": 231,
+          "valid": 0
+        },
+        {
+          "W": 24,
+          "tested": 253,
+          "valid": 0
+        },
+        {
+          "W": 25,
+          "tested": 276,
+          "valid": 0
+        },
+        {
+          "W": 26,
+          "tested": 300,
+          "valid": 0
+        },
+        {
+          "W": 27,
+          "tested": 325,
+          "valid": 0
+        },
+        {
+          "W": 28,
+          "tested": 351,
+          "valid": 0
+        },
+        {
+          "W": 29,
+          "tested": 378,
+          "valid": 0
+        },
+        {
+          "W": 30,
+          "tested": 406,
+          "valid": 0
+        },
+        {
+          "W": 31,
+          "tested": 435,
+          "valid": 0
+        },
+        {
+          "W": 32,
+          "tested": 465,
+          "valid": 4
+        }
+      ],
+      "readings_per_mask": 1296,
+      "simple_weights": [
+        0,
+        1,
+        6,
+        32
+      ],
+      "negative_control": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 6,
+      "e": 0,
+      "W": 40,
+      "masks": [
+        [
+          0,
+          3,
+          7,
+          40
+        ],
+        [
+          0,
+          33,
+          37,
+          40
+        ]
+      ],
+      "search": [
+        {
+          "W": 1,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 2,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 3,
+          "tested": 1,
+          "valid": 0
+        },
+        {
+          "W": 4,
+          "tested": 3,
+          "valid": 0
+        },
+        {
+          "W": 5,
+          "tested": 6,
+          "valid": 0
+        },
+        {
+          "W": 6,
+          "tested": 10,
+          "valid": 0
+        },
+        {
+          "W": 7,
+          "tested": 15,
+          "valid": 0
+        },
+        {
+          "W": 8,
+          "tested": 21,
+          "valid": 0
+        },
+        {
+          "W": 9,
+          "tested": 28,
+          "valid": 0
+        },
+        {
+          "W": 10,
+          "tested": 36,
+          "valid": 0
+        },
+        {
+          "W": 11,
+          "tested": 45,
+          "valid": 0
+        },
+        {
+          "W": 12,
+          "tested": 55,
+          "valid": 0
+        },
+        {
+          "W": 13,
+          "tested": 66,
+          "valid": 0
+        },
+        {
+          "W": 14,
+          "tested": 78,
+          "valid": 0
+        },
+        {
+          "W": 15,
+          "tested": 91,
+          "valid": 0
+        },
+        {
+          "W": 16,
+          "tested": 105,
+          "valid": 0
+        },
+        {
+          "W": 17,
+          "tested": 120,
+          "valid": 0
+        },
+        {
+          "W": 18,
+          "tested": 136,
+          "valid": 0
+        },
+        {
+          "W": 19,
+          "tested": 153,
+          "valid": 0
+        },
+        {
+          "W": 20,
+          "tested": 171,
+          "valid": 0
+        },
+        {
+          "W": 21,
+          "tested": 190,
+          "valid": 0
+        },
+        {
+          "W": 22,
+          "tested": 210,
+          "valid": 0
+        },
+        {
+          "W": 23,
+          "tested": 231,
+          "valid": 0
+        },
+        {
+          "W": 24,
+          "tested": 253,
+          "valid": 0
+        },
+        {
+          "W": 25,
+          "tested": 276,
+          "valid": 0
+        },
+        {
+          "W": 26,
+          "tested": 300,
+          "valid": 0
+        },
+        {
+          "W": 27,
+          "tested": 325,
+          "valid": 0
+        },
+        {
+          "W": 28,
+          "tested": 351,
+          "valid": 0
+        },
+        {
+          "W": 29,
+          "tested": 378,
+          "valid": 0
+        },
+        {
+          "W": 30,
+          "tested": 406,
+          "valid": 0
+        },
+        {
+          "W": 31,
+          "tested": 435,
+          "valid": 0
+        },
+        {
+          "W": 32,
+          "tested": 465,
+          "valid": 0
+        },
+        {
+          "W": 33,
+          "tested": 496,
+          "valid": 0
+        },
+        {
+          "W": 34,
+          "tested": 528,
+          "valid": 0
+        },
+        {
+          "W": 35,
+          "tested": 561,
+          "valid": 0
+        },
+        {
+          "W": 36,
+          "tested": 595,
+          "valid": 0
+        },
+        {
+          "W": 37,
+          "tested": 630,
+          "valid": 0
+        },
+        {
+          "W": 38,
+          "tested": 666,
+          "valid": 0
+        },
+        {
+          "W": 39,
+          "tested": 703,
+          "valid": 0
+        },
+        {
+          "W": 40,
+          "tested": 741,
+          "valid": 2
+        }
+      ],
+      "readings_per_mask": 2401,
+      "simple_weights": [
+        0,
+        1,
+        7,
+        44
+      ],
+      "negative_control": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "M": 7,
+      "e": 0,
+      "W": 52,
+      "masks": [
+        [
+          0,
+          3,
+          8,
+          52
+        ],
+        [
+          0,
+          44,
+          49,
+          52
+        ]
+      ],
+      "search": [
+        {
+          "W": 1,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 2,
+          "tested": 0,
+          "valid": 0
+        },
+        {
+          "W": 3,
+          "tested": 1,
+          "valid": 0
+        },
+        {
+          "W": 4,
+          "tested": 3,
+          "valid": 0
+        },
+        {
+          "W": 5,
+          "tested": 6,
+          "valid": 0
+        },
+        {
+          "W": 6,
+          "tested": 10,
+          "valid": 0
+        },
+        {
+          "W": 7,
+          "tested": 15,
+          "valid": 0
+        },
+        {
+          "W": 8,
+          "tested": 21,
+          "valid": 0
+        },
+        {
+          "W": 9,
+          "tested": 28,
+          "valid": 0
+        },
+        {
+          "W": 10,
+          "tested": 36,
+          "valid": 0
+        },
+        {
+          "W": 11,
+          "tested": 45,
+          "valid": 0
+        },
+        {
+          "W": 12,
+          "tested": 55,
+          "valid": 0
+        },
+        {
+          "W": 13,
+          "tested": 66,
+          "valid": 0
+        },
+        {
+          "W": 14,
+          "tested": 78,
+          "valid": 0
+        },
+        {
+          "W": 15,
+          "tested": 91,
+          "valid": 0
+        },
+        {
+          "W": 16,
+          "tested": 105,
+          "valid": 0
+        },
+        {
+          "W": 17,
+          "tested": 120,
+          "valid": 0
+        },
+        {
+          "W": 18,
+          "tested": 136,
+          "valid": 0
+        },
+        {
+          "W": 19,
+          "tested": 153,
+          "valid": 0
+        },
+        {
+          "W": 20,
+          "tested": 171,
+          "valid": 0
+        },
+        {
+          "W": 21,
+          "tested": 190,
+          "valid": 0
+        },
+        {
+          "W": 22,
+          "tested": 210,
+          "valid": 0
+        },
+        {
+          "W": 23,
+          "tested": 231,
+          "valid": 0
+        },
+        {
+          "W": 24,
+          "tested": 253,
+          "valid": 0
+        },
+        {
+          "W": 25,
+          "tested": 276,
+          "valid": 0
+        },
+        {
+          "W": 26,
+          "tested": 300,
+          "valid": 0
+        },
+        {
+          "W": 27,
+          "tested": 325,
+          "valid": 0
+        },
+        {
+          "W": 28,
+          "tested": 351,
+          "valid": 0
+        },
+        {
+          "W": 29,
+          "tested": 378,
+          "valid": 0
+        },
+        {
+          "W": 30,
+          "tested": 406,
+          "valid": 0
+        },
+        {
+          "W": 31,
+          "tested": 435,
+          "valid": 0
+        },
+        {
+          "W": 32,
+          "tested": 465,
+          "valid": 0
+        },
+        {
+          "W": 33,
+          "tested": 496,
+          "valid": 0
+        },
+        {
+          "W": 34,
+          "tested": 528,
+          "valid": 0
+        },
+        {
+          "W": 35,
+          "tested": 561,
+          "valid": 0
+        },
+        {
+          "W": 36,
+          "tested": 595,
+          "valid": 0
+        },
+        {
+          "W": 37,
+          "tested": 630,
+          "valid": 0
+        },
+        {
+          "W": 38,
+          "tested": 666,
+          "valid": 0
+        },
+        {
+          "W": 39,
+          "tested": 703,
+          "valid": 0
+        },
+        {
+          "W": 40,
+          "tested": 741,
+          "valid": 0
+        },
+        {
+          "W": 41,
+          "tested": 780,
+          "valid": 0
+        },
+        {
+          "W": 42,
+          "tested": 820,
+          "valid": 0
+        },
+        {
+          "W": 43,
+          "tested": 861,
+          "valid": 0
+        },
+        {
+          "W": 44,
+          "tested": 903,
+          "valid": 0
+        },
+        {
+          "W": 45,
+          "tested": 946,
+          "valid": 0
+        },
+        {
+          "W": 46,
+          "tested": 990,
+          "valid": 0
+        },
+        {
+          "W": 47,
+          "tested": 1035,
+          "valid": 0
+        },
+        {
+          "W": 48,
+          "tested": 1081,
+          "valid": 0
+        },
+        {
+          "W": 49,
+          "tested": 1128,
+          "valid": 0
+        },
+        {
+          "W": 50,
+          "tested": 1176,
+          "valid": 0
+        },
+        {
+          "W": 51,
+          "tested": 1225,
+          "valid": 0
+        },
+        {
+          "W": 52,
+          "tested": 1275,
+          "valid": 2
+        }
+      ],
+      "readings_per_mask": 4096,
+      "simple_weights": [
+        0,
+        1,
+        8,
+        58
+      ],
+      "negative_control": [
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "instrument_B": {
+    "sum_classes": [
+      1,
+      4,
+      6,
+      4,
+      1
+    ],
+    "fixed": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "worst": 3,
+    "total": 28,
+    "n": 16,
+    "costs_by_sum": [
+      0,
+      8,
+      12,
+      8,
+      0
+    ],
+    "policy": [
+      {
+        "block": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mask": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "children": {
+          "0": {
+            "mask": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "children": {
+              "0": {
+                "block": [
+                  1,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "1": {
+                "block": [
+                  0,
+                  1,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "1": {
+            "mask": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "children": {
+              "0": {
+                "block": [
+                  0,
+                  0,
+                  1,
+                  0
+                ]
+              },
+              "1": {
+                "block": [
+                  0,
+                  0,
+                  0,
+                  1
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "mask": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "children": {
+          "0": {
+            "block": [
+              1,
+              1,
+              0,
+              0
+            ]
+          },
+          "1": {
+            "mask": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "children": {
+              "0": {
+                "block": [
+                  1,
+                  0,
+                  1,
+                  0
+                ]
+              },
+              "1": {
+                "mask": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "children": {
+                  "0": {
+                    "block": [
+                      0,
+                      1,
+                      1,
+                      0
+                    ]
+                  },
+                  "1": {
+                    "block": [
+                      1,
+                      0,
+                      0,
+                      1
+                    ]
+                  }
+                }
+              },
+              "2": {
+                "block": [
+                  0,
+                  1,
+                  0,
+                  1
+                ]
+              }
+            }
+          },
+          "2": {
+            "block": [
+              0,
+              0,
+              1,
+              1
+            ]
+          }
+        }
+      },
+      {
+        "mask": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "children": {
+          "1": {
+            "mask": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "children": {
+              "0": {
+                "block": [
+                  1,
+                  1,
+                  1,
+                  0
+                ]
+              },
+              "1": {
+                "block": [
+                  1,
+                  1,
+                  0,
+                  1
+                ]
+              }
+            }
+          },
+          "2": {
+            "mask": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "children": {
+              "0": {
+                "block": [
+                  1,
+                  0,
+                  1,
+                  1
+                ]
+              },
+              "1": {
+                "block": [
+                  0,
+                  1,
+                  1,
+                  1
+                ]
+              }
+            }
+          }
+        }
+      },
+      {
+        "block": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "replay": [
+      0,
+      2,
+      2,
+      1,
+      2,
+      2,
+      3,
+      2,
+      2,
+      3,
+      2,
+      2,
+      1,
+      2,
+      2,
+      0
+    ]
+  }
+}
