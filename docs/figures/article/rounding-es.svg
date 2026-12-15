@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="425" viewBox="0 0 1040 425" role="img">
+<title>Cuatro casillas y dos pistas</title><rect width="1040" height="425" fill="#f2f6f9" rx="12"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="178" y="46" font-size="25" fill="#11243b" font-weight="660" text-anchor="middle">Inicial</text>
+<rect x="87" y="68" width="88" height="88" fill="#a4beda" rx="6"/>
+<text x="131" y="122" font-size="27" fill="#11243b" font-weight="650" text-anchor="middle">1</text>
+<rect x="181" y="68" width="88" height="88" fill="#a4beda" rx="6"/>
+<text x="225" y="122" font-size="27" fill="#11243b" font-weight="650" text-anchor="middle">1</text>
+<rect x="87" y="162" width="88" height="88" fill="#a4beda" rx="6"/>
+<text x="131" y="216" font-size="27" fill="#11243b" font-weight="650" text-anchor="middle">1</text>
+<rect x="181" y="162" width="88" height="88" fill="#a4beda" rx="6"/>
+<text x="225" y="216" font-size="27" fill="#11243b" font-weight="650" text-anchor="middle">1</text>
+<text x="178" y="302" font-size="20" fill="#405976" font-weight="500" text-anchor="middle">Error en A, B, C y D</text>
+<text x="67" y="345" font-size="25" fill="#11243b" font-weight="710" text-anchor="middle">1</text>
+<text x="141" y="345" font-size="25" fill="#11243b" font-weight="710" text-anchor="middle">1</text>
+<text x="215" y="345" font-size="25" fill="#11243b" font-weight="710" text-anchor="middle">1</text>
+<text x="289" y="345" font-size="25" fill="#11243b" font-weight="710" text-anchor="middle">1</text>
+<text x="178" y="393" font-size="21" fill="#405976" font-weight="600" text-anchor="middle">Empate de filas</text>
+<text x="520" y="46" font-size="25" fill="#11243b" font-weight="660" text-anchor="middle">Con decimales</text>
+<rect x="429" y="68" width="88" height="88" fill="#456797" rx="6"/>
+<text x="473" y="122" font-size="27" fill="white" font-weight="650" text-anchor="middle">0,75</text>
+<rect x="523" y="68" width="88" height="88" fill="#456797" rx="6"/>
+<text x="567" y="122" font-size="27" fill="white" font-weight="650" text-anchor="middle">0,75</text>
+<rect x="429" y="162" width="88" height="88" fill="#d4e5f6" rx="6"/>
+<text x="473" y="216" font-size="27" fill="#11243b" font-weight="650" text-anchor="middle">1,25</text>
+<rect x="523" y="162" width="88" height="88" fill="#d4e5f6" rx="6"/>
+<text x="567" y="216" font-size="27" fill="#11243b" font-weight="650" text-anchor="middle">1,25</text>
+<text x="520" y="302" font-size="20" fill="#405976" font-weight="500" text-anchor="middle">Error en A, B, C y D</text>
+<text x="409" y="345" font-size="25" fill="#006a65" font-weight="710" text-anchor="middle">0,75</text>
+<text x="483" y="345" font-size="25" fill="#006a65" font-weight="710" text-anchor="middle">0,75</text>
+<text x="557" y="345" font-size="25" fill="#006a65" font-weight="710" text-anchor="middle">0,75</text>
+<text x="631" y="345" font-size="25" fill="#006a65" font-weight="710" text-anchor="middle">0,75</text>
+<text x="520" y="393" font-size="21" fill="#006a65" font-weight="600" text-anchor="middle">Cumple ambas pistas</text>
+<text x="862" y="46" font-size="25" fill="#11243b" font-weight="660" text-anchor="middle">Elegimos A</text>
+<rect x="771" y="68" width="88" height="88" fill="#0e2147" rx="6"/>
+<text x="815" y="122" font-size="27" fill="white" font-weight="650" text-anchor="middle">0</text>
+<rect x="865" y="68" width="88" height="88" fill="#a4beda" rx="6"/>
+<text x="909" y="122" font-size="27" fill="#11243b" font-weight="650" text-anchor="middle">1</text>
+<rect x="771" y="162" width="88" height="88" fill="#a4beda" rx="6"/>
+<text x="815" y="216" font-size="27" fill="#11243b" font-weight="650" text-anchor="middle">1</text>
+<rect x="865" y="162" width="88" height="88" fill="#a4beda" rx="6"/>
+<text x="909" y="216" font-size="27" fill="#11243b" font-weight="650" text-anchor="middle">1</text>
+<text x="862" y="302" font-size="20" fill="#405976" font-weight="500" text-anchor="middle">Error en A, B, C y D</text>
+<text x="751" y="345" font-size="25" fill="#006a65" font-weight="710" text-anchor="middle">0</text>
+<text x="825" y="345" font-size="25" fill="#a43418" font-weight="710" text-anchor="middle">2</text>
+<text x="899" y="345" font-size="25" fill="#a43418" font-weight="710" text-anchor="middle">2</text>
+<text x="973" y="345" font-size="25" fill="#a43418" font-weight="710" text-anchor="middle">2</text>
+<text x="862" y="393" font-size="21" fill="#006a65" font-weight="600" text-anchor="middle">Cumple ambas pistas</text>
+</g></svg>
