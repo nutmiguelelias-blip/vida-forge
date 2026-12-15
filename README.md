@@ -29,6 +29,8 @@ Proyecto experimental independiente. Incluye un [evaluador](docs/EVALUATOR.md), 
 
 ## Examen 1
 
+**[¿Qué se pierde al proteger un píxel?](docs/ARTICLE.md)** · [Artículo ilustrado en PDF](docs/ARTICLE.es.pdf) · [Estudio I en inglés](docs/ARTICLE.en.md)
+
 En diez fotos externas de GB82, cada una con ocho degradaciones, la red entrenada para conservar píxeles fiables redujo el daño del 0,391 % al 0,153 % frente a la misma red sin esa penalización. El error absoluto medio bajó un 12,7 %. La red también reparó menos píxeles, del 1,105 % al 0,639 %. La ventaja de la corrección local sobre el método clásico fue inconclusa. Las cifras corresponden al restaurador propio con una sola inicialización.
 
 [Resultados por imagen](results/exam-v1/rows.csv) · [Resumen y semilla revelada](results/exam-v1/summary.json) · [Auditoría independiente de la sesión](review/INDEPENDENT.md)
@@ -61,6 +63,8 @@ python -m pytest -q
 [Ficha de modelos](docs/MODEL_CARD.md) · [Ejecuciones y fallos](docs/RUNS.md) · [Cuaderno de cuatro píxeles](notebooks/04_ventanas.ipynb) · [Probar preferencias a ciegas](scripts/blind_review.py)
 
 ## English
+
+**[What is lost when we protect a pixel?](docs/ARTICLE.en.md)** · [Illustrated paper in PDF](docs/ARTICLE.en.pdf) · [Spanish edition](docs/ARTICLE.md)
 
 [Offline ZIP and individual tools](https://github.com/nutmiguelelias-blip/vida-forge/releases/tag/v0.1.0) · [Model card](docs/MODEL_CARD.md#english) · [Run log](docs/RUNS.md#english) · [CPU notebook](notebooks/04_ventanas.ipynb)
 

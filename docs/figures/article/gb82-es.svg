@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 285" width="720" height="285" role="img" aria-label="Cambio por escena en GB82">
+<title>Cambio por escena en GB82</title>
+<rect width="720" height="285" fill="#F3F7F9"/>
+<text x="17" y="25" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">GB82</text>
+<text x="132" y="25" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Δ MAE × 1 000</text>
+<text x="330" y="25" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Δ Daño (pp)</text>
+<text x="520" y="25" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="start">Δ Reparación (pp)</text>
+<line x1="17" y1="36" x2="702" y2="36" stroke="#D1DDE3" stroke-width="1"/>
+<line x1="236" y1="44" x2="236" y2="278" stroke="#456075" stroke-width="1"/>
+<line x1="430" y1="44" x2="430" y2="278" stroke="#456075" stroke-width="1"/>
+<line x1="622" y1="44" x2="622" y2="278" stroke="#456075" stroke-width="1"/>
+<text x="17" y="61" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">bulb</text>
+<line x1="236" y1="57" x2="174.32045487087495" y2="57" stroke="#006A69" stroke-width="3"/>
+<circle cx="174.32045487087495" cy="57" r="3.8" fill="#006A69"/>
+<text x="251" y="61" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−2,937</text>
+<line x1="430" y1="57" x2="424.4783528718475" y2="57" stroke="#006A69" stroke-width="3"/>
+<circle cx="424.4783528718475" cy="57" r="3.8" fill="#006A69"/>
+<text x="445" y="61" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,040</text>
+<line x1="622" y1="57" x2="624.3328993105878" y2="57" stroke="#B94721" stroke-width="3"/>
+<circle cx="624.3328993105878" cy="57" r="3.8" fill="#B94721"/>
+<text x="637" y="61" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">+0,027</text>
+<text x="17" y="84" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">dog</text>
+<line x1="236" y1="80" x2="185.025881931875" y2="80" stroke="#006A69" stroke-width="3"/>
+<circle cx="185.025881931875" cy="80" r="3.8" fill="#006A69"/>
+<text x="251" y="84" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−2,427</text>
+<line x1="430" y1="80" x2="420.03295898433475" y2="80" stroke="#006A69" stroke-width="3"/>
+<circle cx="420.03295898433475" cy="80" r="3.8" fill="#006A69"/>
+<text x="445" y="84" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,072</text>
+<line x1="622" y1="80" x2="610.68543836839" y2="80" stroke="#B94721" stroke-width="3"/>
+<circle cx="610.68543836839" cy="80" r="3.8" fill="#B94721"/>
+<text x="637" y="84" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,132</text>
+<text x="17" y="107" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">flowers</text>
+<line x1="236" y1="103" x2="195.52404119787502" y2="103" stroke="#006A69" stroke-width="3"/>
+<circle cx="195.52404119787502" cy="103" r="3.8" fill="#006A69"/>
+<text x="251" y="107" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−1,927</text>
+<line x1="430" y1="103" x2="383.72111003206" y2="103" stroke="#006A69" stroke-width="3"/>
+<circle cx="383.72111003206" cy="103" r="3.8" fill="#006A69"/>
+<text x="445" y="107" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,335</text>
+<line x1="622" y1="103" x2="559.8865559904827" y2="103" stroke="#B94721" stroke-width="3"/>
+<circle cx="559.8865559904827" cy="103" r="3.8" fill="#B94721"/>
+<text x="637" y="107" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,722</text>
+<text x="17" y="130" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">grass</text>
+<line x1="236" y1="126" x2="207.04331191625008" y2="126" stroke="#006A69" stroke-width="3"/>
+<circle cx="207.04331191625008" cy="126" r="3.8" fill="#006A69"/>
+<text x="251" y="130" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−1,379</text>
+<line x1="430" y1="126" x2="371.7887369721325" y2="126" stroke="#006A69" stroke-width="3"/>
+<circle cx="371.7887369721325" cy="126" r="3.8" fill="#006A69"/>
+<text x="445" y="130" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,422</text>
+<line x1="622" y1="126" x2="529.4422200432647" y2="126" stroke="#B94721" stroke-width="3"/>
+<circle cx="529.4422200432647" cy="126" r="3.8" fill="#B94721"/>
+<text x="637" y="130" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−1,076</text>
+<text x="17" y="153" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">house</text>
+<line x1="236" y1="149" x2="179.352827684" y2="149" stroke="#006A69" stroke-width="3"/>
+<circle cx="179.352827684" cy="149" r="3.8" fill="#006A69"/>
+<text x="251" y="153" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−2,697</text>
+<line x1="430" y1="149" x2="428.03466796667425" y2="149" stroke="#006A69" stroke-width="3"/>
+<circle cx="428.03466796667425" cy="149" r="3.8" fill="#006A69"/>
+<text x="445" y="153" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,014</text>
+<line x1="622" y1="149" x2="604.1533203136933" y2="149" stroke="#B94721" stroke-width="3"/>
+<circle cx="604.1533203136933" cy="149" r="3.8" fill="#B94721"/>
+<text x="637" y="153" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,208</text>
+<text x="17" y="176" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">path</text>
+<line x1="236" y1="172" x2="177.96633794562499" y2="172" stroke="#006A69" stroke-width="3"/>
+<circle cx="177.96633794562499" cy="172" r="3.8" fill="#006A69"/>
+<text x="251" y="176" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−2,764</text>
+<line x1="430" y1="172" x2="404.0763346380655" y2="172" stroke="#006A69" stroke-width="3"/>
+<circle cx="404.0763346380655" cy="172" r="3.8" fill="#006A69"/>
+<text x="445" y="176" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,188</text>
+<line x1="622" y1="172" x2="600.4790039125818" y2="172" stroke="#B94721" stroke-width="3"/>
+<circle cx="600.4790039125818" cy="172" r="3.8" fill="#B94721"/>
+<text x="637" y="176" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,250</text>
+<text x="17" y="199" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">sand</text>
+<line x1="236" y1="195" x2="209.02128171950005" y2="195" stroke="#006A69" stroke-width="3"/>
+<circle cx="209.02128171950005" cy="195" r="3.8" fill="#006A69"/>
+<text x="251" y="199" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−1,285</text>
+<line x1="430" y1="195" x2="384.9377441411425" y2="195" stroke="#006A69" stroke-width="3"/>
+<circle cx="384.9377441411425" cy="195" r="3.8" fill="#006A69"/>
+<text x="445" y="199" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,327</text>
+<line x1="622" y1="195" x2="542.47729491951" y2="195" stroke="#B94721" stroke-width="3"/>
+<circle cx="542.47729491951" cy="195" r="3.8" fill="#B94721"/>
+<text x="637" y="199" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,925</text>
+<text x="17" y="222" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">sumac</text>
+<line x1="236" y1="218" x2="196.77504937062503" y2="218" stroke="#006A69" stroke-width="3"/>
+<circle cx="196.77504937062503" cy="218" r="3.8" fill="#006A69"/>
+<text x="251" y="222" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−1,868</text>
+<line x1="430" y1="218" x2="339.68831380231524" y2="218" stroke="#006A69" stroke-width="3"/>
+<circle cx="339.68831380231524" cy="218" r="3.8" fill="#006A69"/>
+<text x="445" y="222" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,654</text>
+<line x1="622" y1="218" x2="536.7908528471003" y2="218" stroke="#B94721" stroke-width="3"/>
+<circle cx="536.7908528471003" cy="218" r="3.8" fill="#B94721"/>
+<text x="637" y="222" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,991</text>
+<text x="17" y="245" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">sunset</text>
+<line x1="236" y1="241" x2="151.288107494375" y2="241" stroke="#006A69" stroke-width="3"/>
+<circle cx="151.288107494375" cy="241" r="3.8" fill="#006A69"/>
+<text x="251" y="245" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−4,034</text>
+<line x1="430" y1="241" x2="415.7279459628152" y2="241" stroke="#006A69" stroke-width="3"/>
+<circle cx="415.7279459628152" cy="241" r="3.8" fill="#006A69"/>
+<text x="445" y="245" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,103</text>
+<line x1="622" y1="241" x2="619.4046495229122" y2="241" stroke="#B94721" stroke-width="3"/>
+<circle cx="619.4046495229122" cy="241" r="3.8" fill="#B94721"/>
+<text x="637" y="245" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,030</text>
+<text x="17" y="268" fill="#11243B" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">waves</text>
+<line x1="236" y1="264" x2="183.49628290549998" y2="264" stroke="#006A69" stroke-width="3"/>
+<circle cx="183.49628290549998" cy="264" r="3.8" fill="#006A69"/>
+<text x="251" y="268" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−2,500</text>
+<line x1="430" y1="264" x2="398.97583008151753" y2="264" stroke="#006A69" stroke-width="3"/>
+<circle cx="398.97583008151753" cy="264" r="3.8" fill="#006A69"/>
+<text x="445" y="268" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,225</text>
+<line x1="622" y1="264" x2="591.672309023" y2="264" stroke="#B94721" stroke-width="3"/>
+<circle cx="591.672309023" cy="264" r="3.8" fill="#B94721"/>
+<text x="637" y="268" fill="#11243B" font-family="Arial, sans-serif" font-size="13" font-weight="400" text-anchor="start">−0,353</text>
+</svg>
