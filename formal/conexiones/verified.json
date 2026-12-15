@@ -17,9 +17,12 @@
     "Canales": "565c268cb1da40beb537b2063a3a5012f253eb87a17ab21302e9ca75065f6b39",
     "Anchura": "f6a31e03426095c3110ca431e7db70ced3837d67eecdcb67965ee6390841b76e",
     "Niveles": "5ddac605d1ae4600b45dbe3b0e1b00c8a7a41f78ee751373324e806a963b2a00",
-    "Inversor": "23ede6ce813d76e6b5e52226b3419ef9f64ee8fe386de9e4ccf55df4ce3aaddb"
+    "Inversor": "23ede6ce813d76e6b5e52226b3419ef9f64ee8fe386de9e4ccf55df4ce3aaddb",
+    "Ley": "c96499d456a12298d96a6ce679f0a5436d0cb5ec7e86b461b0d7d3a83a813ab4",
+    "Sintesis": "daa6756fba92173983977ac058313ff0d5c3f50fcae79dbfc2442e00c8218b9b",
+    "Ficha": "3b1f4dd9c975dcced4e45840ddcd1729a640c2463285cf38f835fc612931fc50"
   },
   "toolchain": "Lean 4.36.0",
-  "theorems": 133,
+  "theorems": 161,
   "warnings": []
 }

@@ -1,0 +1,18 @@
+(1, 0)
+(1, 0)
+some (0, 0, 0, 0)
+some (1, 0, 0, 0)
+some (0, 0, 0, 0)
+some (1, 0, 0, 0)
+some (255, 255, 255, 255)
+(2, 1, 1)
+(2, 1, 1)
+Vida.ley_ventanas {X : Type} {P : X → Prop} {f : X → Nat} {c : Nat → Nat} [Inhabited X]
+  (cat : ∀ (s : Nat), Cuenta (fun x => P x ∧ f x = s) (c s)) (r e k : Nat) :
+  (∃ g, Seguro P f g r e k) ↔ ∀ (i : Nat), carga c r i * (2 * e + 1) ≤ k
+Vida.foto_minimo (e k : Nat) : (∃ f, distingue 1 (↑e) f ∧ niveles f (↑e) k) ↔ 33554176 * (2 * e + 1) ≤ k
+Vida.recuperar_todo (x : Bloque) (h : ok 255 x) (l i : Int) (hl : -1 ≤ l ∧ l ≤ 1) (hi : -1 ≤ i ∧ i ≤ 1) :
+  recuperar (total x + l) (segunda 3 1146 2307 443523 x + i) = some x
+Vida.crear_no_invierte :
+  (∃ g, ∀ (y : Int × Int × Int), (∃ x, ok 1 x ∧ C x = y) → ok 1 (g y) ∧ C (g y) = y) ∧
+    (¬∃ g, ∀ (x : Bloque), ok 1 x → g (C x) = x) ∧ Minimo (fun x => ok 1 x ∧ C x = (2, 1, 1)) 1

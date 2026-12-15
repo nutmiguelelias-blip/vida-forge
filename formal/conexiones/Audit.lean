@@ -15,6 +15,9 @@ import Canales
 import Anchura
 import Niveles
 import Inversor
+import Ley
+import Sintesis
+import Ficha
 
 #print axioms Vida.capacidad
 #print axioms Vida.minimo
@@ -149,3 +152,31 @@ import Inversor
 #print axioms Vida.valido_inversor
 #print axioms Vida.inversor_correcto
 #print axioms Vida.recuperar_todo
+#print axioms Vida.acumulada
+#print axioms Vida.cuentaVentana
+#print axioms Vida.indices
+#print axioms Vida.inyecta
+#print axioms Vida.necesidad
+#print axioms Vida.vuelta
+#print axioms Vida.numeros
+#print axioms Vida.suficientes
+#print axioms Vida.ley_ventanas
+#print axioms Vida.firmasS
+#print axioms Vida.firmasR
+#print axioms Vida.firmasD
+#print axioms Vida.cuatro_firmas
+#print axioms Vida.picos_binarios
+#print axioms Vida.sin_ruido
+#print axioms Vida.conteo_foto
+#print axioms Vida.trasladar
+#print axioms Vida.ley_foto
+#print axioms Vida.carga_foto
+#print axioms Vida.peor_ventana
+#print axioms Vida.escalar_no_basta
+#print axioms Vida.menos_del_triple
+#print axioms Vida.xor_vuelve
+#print axioms Vida.empalme
+#print axioms Vida.fila_vuelve
+#print axioms Vida.canal_vuelve
+#print axioms Vida.crear_no_invierte
+#print axioms Vida.foto_minimo
