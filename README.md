@@ -42,3 +42,15 @@ python -m pytest -q
 ## Licencia · License
 
 Código original y patrones propios bajo [MIT](LICENSE). Las licencias de imágenes, datos, fuentes, bibliotecas y modelos siguen siendo independientes. Este repositorio excluye pesos y fotos fuente. Original code and original chart designs are MIT licensed. Third-party assets retain their own terms. Model weights and source photographs are excluded.
+
+## ¿Me invitas un café? ☕
+
+Si esta herramienta te sirvió, [invítame un café de **50 MXN** en Ko-fi](https://ko-fi.com/01393067). ¡Que si no, me muero de hambre! JAJAJAJ 😄
+
+La aportación es voluntaria. La herramienta sigue siendo gratuita y de código abierto.
+
+## Buy me a coffee ☕
+
+If this helped you, [buy me a coffee for **50 MXN** on Ko-fi](https://ko-fi.com/01393067). Help keep a hungry developer fed! 😄
+
+Donations are optional. The tool stays free and open source.
