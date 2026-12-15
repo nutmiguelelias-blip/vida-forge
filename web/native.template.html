@@ -58,6 +58,17 @@ thead{color:#455a76}
  p{font-size:15px}
  main{max-width:550px}
 }
+
+.surface{position:relative;max-width:256px;width:100%;margin:auto}
+.surface svg{width:100%;height:auto;position:absolute;inset:0;pointer-events:none}
+.surface canvas{width:100%;position:absolute;inset:0;pointer-events:none}
+#paint{display:flex;gap:11px;align-items:start;flex-wrap:wrap;border-top:1px solid #dce3ef;padding:12px 0}
+#paint label{display:flex;align-items:center;color:#203866;background:#f4f6fb;padding:9px 11px;border-radius:7px;cursor:pointer}
+#paint input{width:18px;height:18px;accent-color:#2444c9}
+#paint label:nth-child(2){color:#006454}
+#paint label:last-child{color:#a13218}
+[hidden]{display:none!important}
+td{overflow-wrap:anywhere;max-width:230px}
 </style>
 </head>
 <body>
@@ -73,9 +84,14 @@ thead{color:#455a76}
 <div class="box">
 <div class="line" aria-live="polite"><h2 id="case"></h2><span id="selection"></span></div>
 <div class="frames">
-<figure><img id="before" width="256" height="256" alt="Original"><figcaption data-en="Native result">Salida nativa</figcaption><span id="first"></span></figure>
-<figure><img id="after" width="256" height="256" alt="Edición"><figcaption data-en="Redrawn by code">Redibujo por código</figcaption><span id="last"></span></figure>
+<figure><div class="surface"><img id="before" width="256" height="256" alt="Original"><svg id="zones" aria-hidden="true" viewBox="0 0 256 256"></svg></div><figcaption data-en="Native result">Salida nativa</figcaption><span id="first"></span></figure>
+<figure><div class="surface"><img id="after" width="256" height="256" alt="Edición"><canvas id="ink" width="256" height="256" hidden></canvas></div><figcaption data-en="Redrawn by code">Redibujo por código</figcaption><span id="last"></span></figure>
 <figure><canvas id="diff" width="256" height="256"></canvas><figcaption data-en="Absolute change">Cambio absoluto</figcaption><span id="fraction"></span></figure>
+</div>
+<div id="paint">
+<label><input id="fixedView" type="checkbox"><span data-en="Blue · Preset reading windows">Azul · Zonas de lectura fijas</span></label>
+<label><input id="localView" type="checkbox"><span data-en="Green · Located line and cross">Verde · Renglón y cruz detectados</span></label>
+<label><input id="residual" type="checkbox"><span data-en="Red · Dark pixels outside the redraw">Rojo · Tinta fuera del redibujo</span></label>
 </div>
 <p id="explain" class="note"></p>
 <div class="wide"><table><thead><tr><th data-en="Reader">Lector</th><th data-en="Native">Nativa</th><th data-en="Redrawn">Redibujo</th></tr></thead><tbody id="checks"></tbody></table></div>

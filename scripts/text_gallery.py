@@ -19,6 +19,13 @@ def build(source,report,out,design=False):
         raise ValueError("Generar en un directorio externo")
     rows={(r["model"],r["seed"],r["mode"]):r for r in doc["rows"]}
     if len(rows)!=60:raise ValueError("Salidas incompletas")
+    extra={}
+    if not design:
+        diagnostic=read(report/"diagnostic.json")
+        if diagnostic["fixed_report"]!=audit["report"]:
+            raise ValueError("Diagnóstico de otra tabla")
+        extra={(r["model"],r["seed"],r["mode"]):r for r in diagnostic["scenes"]}
+        if len(extra)!=60:raise ValueError("Diagnóstico incompleto")
     frames={}
     for tag in TAGS:
         records=[]
@@ -29,7 +36,7 @@ def build(source,report,out,design=False):
                 path=(source if mode=="native" else report/"patch")/str(seed)/(tag+".png")
                 if sha(path)!=r["sha256"] or r["changes_outside"]:
                     raise ValueError("Registro o región alterados")
-                case[mode]=dict(scores=r["scores"],changed=r["changed"],allowed=r["allowed_pixels"],
+                case[mode]=dict(supp=extra.get((tag,seed,mode)),scores=r["scores"],changed=r["changed"],allowed=r["allowed_pixels"],
                                pairs=r["details"]["radial"]["pairs"],word=r["details"]["word"]["text"],
                                png=b64encode(path.read_bytes()).decode("ascii"))
             records.append(case)
