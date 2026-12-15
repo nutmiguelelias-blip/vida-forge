@@ -69,23 +69,25 @@ def velocity(pipe, latents, cond, null, image_ids, time, together):
 
 
 @torch.inference_mode()
-def run(pipe, root, target, together=True):
+def run(pipe, root, target, together=True, *, seed=SEED, prompt=PROMPT, text_root=None):
     device = torch.device("cuda")
     target.mkdir(parents=True,exist_ok=True)
     heads = {k:v.to(device) for k,v in read_heads(root).items()}
-    if sha(root/"text.safetensors") != json.loads((root/"text.json").read_text())["sha256"]:
+    text_root = root if text_root is None else text_root
+    record = json.loads((text_root/"text.json").read_text(encoding="utf8"))
+    if sha(text_root/"text.safetensors") != record["sha256"] or record["prompt"] != prompt:
         raise ValueError("Huella de texto alterada")
-    text = load_file(root/"text.safetensors")
+    text = load_file(text_root/"text.safetensors")
     cond, null = [text[k].to(device).expand(3,-1,-1).contiguous() for k in ("text","empty")]
-    gen = torch.Generator(device="cpu").manual_seed(SEED)
+    gen = torch.Generator(device="cpu").manual_seed(seed)
     initial, ids = pipe.prepare_latents(1,pipe.transformer.config.in_channels//4,SIDE,SIDE,
                                         torch.float32,device,gen)
     state = initial.expand(3,-1,-1).clone().contiguous()
     image_ids = ids.expand(3,-1,-1).contiguous()
     times = schedule(pipe,state.shape[1],STEPS,device)
-    params = dict(model=MODELS["base"][0], revision=MODELS["base"][1], prompt=PROMPT,
+    params = dict(model=MODELS["base"][0], revision=MODELS["base"][1], prompt=prompt,
                   fit_digest=sha(root/"fit.json"), side=SIDE, guidance=GUIDANCE, steps=STEPS,
-                  seed=SEED, initial_sha256=sha256(initial.cpu().numpy().tobytes()).hexdigest(),
+                  seed=seed, initial_sha256=sha256(initial.cpu().numpy().tobytes()).hexdigest(),
                   times=times.cpu().tolist())
     history = []
     log = target/"progress.json"

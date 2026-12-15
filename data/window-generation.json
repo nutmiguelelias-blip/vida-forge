@@ -1,0 +1,17 @@
+{
+  "experiment": "G28",
+  "commitment": "f44d848c82498dd2c3ab827a1cdb0b878af63ea3d2e45f6bc98a028198cc3af3",
+  "side": 256,
+  "seeds": [
+    550319,
+    765031,
+    212845,
+    974113,
+    328901,
+    481109
+  ],
+  "prompt": "A flat square black-and-white optical test chart on matte white paper, straight-on, clean borders. In the upper left a square matrix of 16 by 16 independently random black or white cells. In the upper right a Siemens star of exactly 72 alternating black-and-white line pairs with a small black plus sign on a white disk at the center. Lower left the six sharp printed characters VIDA42 and an isolated slanted black edge. Lower right two targets with thin diagonal black and white stripes, one forward slash and one backslash. Crisp scientific printing, no other writing.",
+  "fast_steps": 4,
+  "base_steps": 50,
+  "base_cfg": 4
+}
