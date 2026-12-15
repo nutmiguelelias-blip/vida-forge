@@ -1,0 +1,58 @@
+{
+  "name": "G28",
+  "side": 256,
+  "held_out_photos": 16,
+  "hidden_charts": 4,
+  "scenes": 20,
+  "seeds": [
+    708093,
+    527681
+  ],
+  "sampler_steps": 50,
+  "tail_steps": 6,
+  "fast_steps": 4,
+  "conditioning_prompt": "A faithful high resolution restoration of the supplied image. Preserve its subject, edges, colors, layout and any printed marks. Natural detail and even light. No additional objects or text.",
+  "base_guidance": 4,
+  "read_error": [
+    1,
+    1
+  ],
+  "extra_question_rate": [
+    1,
+    10
+  ],
+  "bootstrap_seed": 712634,
+  "bootstrap_draws": 10000,
+  "planned_variants": [
+    "frozen",
+    "plain",
+    "protected",
+    "uniform",
+    "volume",
+    "shuffle",
+    "fast",
+    "tiny"
+  ],
+  "within_variant": [
+    "native",
+    "clip",
+    "continuous",
+    "projected",
+    "random",
+    "spread",
+    "volume",
+    "edge",
+    "edge_volume",
+    "disagreement"
+  ],
+  "text_seed": [
+    550319,
+    765031,
+    212845,
+    974113,
+    328901,
+    481109
+  ],
+  "text_candidates_per_group": 3,
+  "goal": "The unmodified generative output, a projection, and an actively measured reconstruction are reported separately."
+}

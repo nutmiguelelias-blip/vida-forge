@@ -1,0 +1,20 @@
+{
+  "protocol": "G28",
+  "scenes": 20,
+  "shape": [
+    256,
+    256,
+    3
+  ],
+  "key": "19239c47574547a34da269ec70367fd897413448afaf08727240810cdf4c87f1",
+  "inbox": "308b5fbcb33d60bd9746b9578b94884321c6acc259f8997ed6ebcfadadd5b4c6",
+  "files": {
+    "data/window-photos.json": "2fa6dc31455d2c3d6f6f759a48355bcaf0b33a4bcf0374a6174d733bfe2ef139",
+    "data/window-reconstruction.json": "610eefd8b5835f20a3972b896a91a3dbc53ec00d5ea0c360bac1c7449ea0e1f9",
+    "scripts/window_exam.py": "c66203ed01f6e897b4b066809f59b05192a53af6dc952337fd94288573f8daf2",
+    "scripts/fetch_data.py": "aa82c2c514918d46cd25af07964b794fcdc05c435c634e583d8ddb95b8d65ed5",
+    "vida_forge/windows.py": "59bc6db41346654f6f821f617ef84469b97f2ea9b9d77a854cd3c0a8eb0d53aa",
+    "vida_forge/window_policy.py": "07abc47e0256a51df267b11c61e04dad3168a554b3d75e1a9bbe090277a21e2b",
+    "vida_forge/window_chart.py": "048a70858ff4c8f791b5916f630dcd6bae8a7be4778458622b64dd802a2fedda"
+  }
+}
