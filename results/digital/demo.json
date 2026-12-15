@@ -1,0 +1,35 @@
+{
+  "scope": "Local 256x256 centre crop. Whole RGB pixels are not guaranteed.",
+  "shape": [
+    256,
+    256,
+    3
+  ],
+  "initial_bytes": 61440,
+  "additional_bytes": 2048,
+  "wire_bytes": 63488,
+  "raw_rgb_bytes": 196608,
+  "bits_per_pixel": 7.75,
+  "edge_extra_bytes": 18633,
+  "edge_mse": 958.2931111653646,
+  "prior_mse": 768.8812204996744,
+  "final_mse": 128.53448994954428,
+  "exact_quads": 8362,
+  "reduction_vs_edge_pct": 86.58714244608984,
+  "seed": 870341,
+  "packet_sha256": "3019df8d9bf769fe1f4ca689911fac64b643313dda78c69062751eae2f5f62a2",
+  "rgb_sha256": "b5e77d32c463d624ee9a61520a9c9c3d8b023f03cf8e6e18e0e09ca548cd49d9",
+  "record": {
+    "mode": 1,
+    "axis": 0,
+    "step": 243,
+    "shift": 0.0,
+    "cap": 3,
+    "used": 14180,
+    "entries": 2390,
+    "offers": 116,
+    "decoded": 3,
+    "header_crc": 64,
+    "extra_bytes": 2048
+  }
+}
