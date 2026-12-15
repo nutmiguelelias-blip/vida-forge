@@ -1,0 +1,22 @@
+{
+  "modules": {
+    "MeasuredBlock": "01bc86296b6d5cef2cb84b09621d5d7889ca6e7ade4a2a55e48a9a7d1c307234",
+    "Indice": "de46b16dbf10b32f14a214fd04ffcc500e9af62fce041832e8b11688bcd94d6d",
+    "Sumas": "3732032bea91af3ae233fe279feaab51f34cb95afde4bd2c6432e3815022dee8",
+    "Costes": "f92fad04c3bd3ed5c96047b6da7378a7718fcc1de22cf901dd8ca183f5715dba",
+    "Picos": "f9435d9c5fe6cad6471a7efc4f4341d97bb872cf9cfc872d60582bb589b12bf4",
+    "Pesos": "c830a81908671051e1442110794cf51664229ce729249f92477423ceaac18e65",
+    "Banda": "768c06a202fdc03f39ad6f37bdf108eff3b2d0b2e75dd21edc1faa24f17a9dca",
+    "Limite": "43bae843a5835375f9fca67660f662d4b8a65353bdebf65b94c7390199dddd2c",
+    "Optimo": "7cce5735ec4ba02484a77a8ddc26d67070cf57bdc3b1950a0c03105362804659",
+    "Rectangulo": "69fb916ec4075df6d6827269ead8cb586d10ed9d6bcba1efd33135e462e54011",
+    "Det": "aad04cf9761f3d9ca7107022d159e80b176764b23fdf40e343fcdae7e565ccc0",
+    "Excepcion": "21ffc91172a2db882ac0f84a45142880c7b13f32b86fa39f7cd27b5cb9ed185b",
+    "Rescate": "1a51c2f8556efaf133e31131599bbcc2d4dd4c643ec1ae3ff2fff5b70c4ec259",
+    "Consultas": "d557aef67f917a9840a46e0a8eca223e5f5b188ea035b606edae535855425426",
+    "Canales": "565c268cb1da40beb537b2063a3a5012f253eb87a17ab21302e9ca75065f6b39"
+  },
+  "toolchain": "Lean 4.36.0",
+  "theorems": 108,
+  "warnings": []
+}

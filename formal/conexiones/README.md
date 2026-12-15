@@ -1,0 +1,24 @@
+# Pruebas de conteo y medición en Lean
+
+[Teorema base](../MeasuredBlock.lean) · [Descripción del modelo](../../docs/MEDICIONES.md) · [Auditoría](axioms.txt) · [Huellas SHA-256](verified.json)
+
+Esta colección conecta el conteo de bloques posibles con las lecturas que los distinguen. Se verificó con Lean 4.36.0 y su biblioteca estándar. El archivo [Audit.lean](Audit.lean) consulta los axiomas de cada resultado adicional. El informe de la prueba base se conserva [por separado](../audit.txt).
+
+## Qué demuestra
+
+* [Indice](Indice.lean), [Sumas](Sumas.lean), [Costes](Costes.lean), [Picos](Picos.lean) y [Canales](Canales.lean) cuentan bloques compatibles. Por ejemplo, si conocemos la suma 2 para cada uno de 64 bloques binarios, un índice conjunto de longitud fija necesita 166 bits, frente a los 192 al redondear por separado. La medición inicial ya está disponible.
+* [Pesos](Pesos.lean), [Banda](Banda.lean), [Limite](Limite.lean) y [Optimo](Optimo.lean) tratan dos lecturas de cuatro intensidades enteras. Si cada intensidad va de 0 a 255, la suma es exacta y la segunda lectura tiene error entero de magnitud máxima e, el mínimo peso máximo es 49 280 × (2e + 1). La conclusión requiere pesos enteros no negativos y ausencia de saturación.
+* [Rectangulo](Rectangulo.lean), [Det](Det.lean) y [Excepcion](Excepcion.lean) estudian la familia de máximos 4n + 1 para n ≥ 1 sin ruido. [Rescate](Rescate.lean) incluye una colisión, un control de coste y una construcción suficiente para dos lecturas con error. Esa construcción carece de garantía de optimalidad.
+* [Consultas](Consultas.lean) estudia el caso binario con una suma ya conocida. Dentro del modelo de consultas de subconjuntos, bastan tres lecturas adicionales en el peor caso. El mínimo promedio uniforme es 28/16 = 1,75.
+
+Estos son resultados de modelos discretos. La representación directa de las dos lecturas de ocho bits por píxel, en la construcción sin ruido, ocupa 10 + 24 = 34 bits frente a los 32 de entrada. Distinguir los originales y ahorrar espacio son objetivos distintos. La prueba no caracteriza la óptica de una cámara física.
+
+## Cómo repetir la comprobación
+
+Desde la raíz del repositorio ejecuta `python formal/conexiones/verify.py` con Lean 4.36.0 en el PATH. También puedes pasar la ruta del ejecutable de Lean como primer argumento. El programa revisa las huellas de las fuentes, compila los módulos uno por uno en una carpeta temporal y coteja el informe de axiomas. Los archivos compilados no se distribuyen.
+
+## English
+
+This directory contains finite counting, coding and measurement proofs using Lean 4.36.0 and its standard library. With four 8-bit samples, a known exact sum, integer noise bounded by e on the second measurement, nonnegative integer weights and no clipping, the minimum largest weight is 49,280 × (2e + 1). The direct two-reading representation without noise takes 34 bits for a 32-bit input. These are mathematical results for the stated model. Physical validation is separate.
+
+Run `python formal/conexiones/verify.py` from the repository root. The script checks source hashes, compiles serially in a temporary folder and compares the printed axioms against [the recorded output](axioms.txt). The companion mathematical description is [available in English](../../docs/MEASUREMENTS.md).
