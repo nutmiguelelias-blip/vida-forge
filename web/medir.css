@@ -69,3 +69,42 @@ footer a{color:var(--blue);text-decoration:underline}
 #sumBar output{font-size:16px;min-width:27px;text-align:center}
 @media(max-width:930px){.switches button:last-child{grid-column:1/-1}}
 @media(max-width:540px){#sumBar span{display:block;flex-basis:100%}}
+
+
+/* Ampliación del medidor. Conserva los controles, el fondo y la escala de las dos lecturas. */
+#preguntar{scroll-margin-top:20px;margin-top:40px;margin-bottom:12px}
+.askSource{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+#askChart[hidden],#askFile[hidden]{display:none}
+#askIntro{max-width:82ch;margin:0 0 22px}
+#askMessage{color:#8d3818;margin:10px 0}
+.askStage{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 23px;padding:30px 26px 18px}
+.askStage canvas{display:block;width:min(100%,256px);aspect-ratio:1;margin:auto;image-rendering:pixelated;outline:1px solid #7988aa}
+#askLegend{grid-column:1/-1;margin:0;color:#dce4fb;text-align:center;font-size:14px}
+#askViews button{font-size:14px;min-width:0}
+#budget{accent-color:var(--blue);width:100%;margin:10px 0;height:25px;cursor:pointer}
+#budgetReadout{font:600 18px ui-monospace,Consolas,monospace;color:var(--blue)}
+.askStats,#askInfo{font-size:14px}
+.askStats{font-variant-numeric:tabular-nums}
+#askInfo{font-size:13px;margin:11px 0 0}
+.askLab aside{padding:24px 25px}
+#askWhy{margin-top:8px}
+#askScores{margin:17px 0;table-layout:fixed;font-size:14px}
+#askScores th,#askScores td{padding:4px 3px;white-space:nowrap;text-align:right;font-weight:500;font-variant-numeric:tabular-nums}
+#askScores th:first-child{width:43%;text-align:left}
+#askScores tr.chosen td{font-weight:700}
+#askScores button{width:100%;text-align:left;font-size:14px;min-height:35px;padding:7px 6px;border:none}
+#askScores thead th{padding:6px 3px;color:var(--gray);font-weight:600}
+.askLab details a{display:inline-block;color:var(--blue);text-decoration:underline;margin-top:10px}
+.askJump{color:var(--blue);font-weight:600;display:inline-block;margin-bottom:21px}
+#intro{margin-bottom:8px}
+@media(max-width:1060px){.askLab{grid-template-columns:minmax(0,1.4fr) minmax(330px,1fr)}.askLab aside{padding:18px}}
+@media(max-width:930px){#askViews{grid-template-columns:repeat(6,minmax(0,1fr))}#askViews button,#askViews button:last-child{grid-column:span 2}#askViews button:nth-child(4){grid-column:2/span 2}.askStage{padding:22px 14px 16px;gap:12px}}
+@media(max-width:840px){.askLab{grid-template-columns:1fr}.askLab aside{padding:21px}}
+@media(max-width:540px){#preguntar{margin-top:26px;gap:12px}.askSource{gap:6px}.askSource button{padding:8px 9px;font-size:13px}
+ .askLab aside{padding:16px}.askStage{padding:18px 10px 15px;gap:14px 10px}.askStage h3{gap:4px}.askStage h3 span{width:20px;line-height:18px;flex-shrink:0}
+ #askLegend{font-size:12px}#askIntro{font-size:15px}.askStats{font-size:13px}
+ #askViews button,#askScores button{font-size:13px}#askScores{font-size:13px}
+ #askScores th,#askScores td{padding-inline:2px}#askScores th:first-child{width:42%}}
+@media(max-width:365px){#askViews{grid-template-columns:1fr 1fr}#askViews button,#askViews button:nth-child(4){grid-column:auto}#askViews button:last-child{grid-column:1/-1}
+ #askScores,#askScores button,#askScores thead th{font-size:12px}.askStage h3 span{display:none}
+ .askSource button{padding-inline:7px;font-size:12px}#askScores button{padding:5px 2px}}

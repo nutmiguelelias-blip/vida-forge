@@ -2,6 +2,8 @@
 
 **[Prueba el experimento de los cuatro píxeles](https://nutmiguelelias-blip.github.io/vida-forge/medir.html)**. Pulsa **Un peso menos** y luego **Peso mínimo**. Dos bloques distintos dan la misma respuesta hasta que cambiamos una sola unidad de la segunda medición.
 
+**[Elige dónde medir otra vez](https://nutmiguelelias-blip.github.io/vida-forge/medir.html#preguntar)**. Compara seis estrategias en una estrella de 72 pares o en una foto tuya que se queda en el navegador. [Lee el ejemplo](docs/ASK.md) y [comprueba el límite matemático](docs/ROBUST.md).
+
 [Laboratorio interactivo](https://nutmiguelelias-blip.github.io/vida-forge/) · [Comparar dos imágenes](https://nutmiguelelias-blip.github.io/vida-forge/comparar.html) · [English](#english)
 
 [Abrir en Hugging Face](https://huggingface.co/spaces/Mikimouse2298/vida-forge) · [Ficha reversible](https://nutmiguelelias-blip.github.io/vida-forge/ficha.html) · [Mediciones](https://nutmiguelelias-blip.github.io/vida-forge/medir.html) · [Pruebas en Lean](formal/conexiones/GUIA.md)
@@ -56,7 +58,11 @@ python -m scripts.summary --run ../lab/test1 --out ../lab/test1/public
 python -m pytest -q
 ```
 
+[Ficha de modelos](docs/MODEL_CARD.md) · [Cuaderno de cuatro píxeles](notebooks/04_ventanas.ipynb) · [Probar preferencias a ciegas](scripts/blind_review.py)
+
 ## English
+
+[Choose where to measure again](https://nutmiguelelias-blip.github.io/vida-forge/medir.html#preguntar). Compare six strategies on a 72-pair star or a photo that stays in your browser. [See the teaching example](docs/ASK.md#english) and [the worst-case decision rule](docs/ROBUST.md#english).
 
 [Open the lab](https://nutmiguelelias-blip.github.io/vida-forge/) and select EN. Compare a blurred chart and a downsampled one. Both look sharper after processing, yet an image can lose fidelity. Two distinct originals can even give the same measurement. The commands above train two CPU restorers on synthetic images, create a fresh challenge, lock predictions and grade them in a separate process. [Read the evaluation protocol](docs/PROTOCOL.md).
 

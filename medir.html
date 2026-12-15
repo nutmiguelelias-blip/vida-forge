@@ -9,6 +9,9 @@
   <link rel="stylesheet" href="web/viewer.css">
   <link rel="stylesheet" href="web/medir.css">
   <script defer src="web/medir.js"></script>
+  <script defer src="web/ask-core.js"></script>
+  <script defer src="web/ask-example.js"></script>
+  <script defer src="web/ask.js"></script>
 </head>
 <body>
 <header><div class="wrap">
@@ -21,6 +24,7 @@
     <label><b data-t="levels">Niveles</b><select id="level"><option value="255">256 · 8 bits</option><option value="1">2 · 1 bit</option></select></label>
   </div>
   <p id="intro" data-t="intro"></p>
+  <a class="askJump" href="#preguntar" data-ask="jump">Probar una segunda lectura en una imagen ↓</a>
   <div class="layout">
     <section>
       <div class="switches" id="choices">
@@ -62,6 +66,56 @@
     <button id="mix" data-t="mix"></button>
     <p data-t="bitsNote"></p>
   </section>
+  <div class="heading" id="preguntar">
+    <h2 data-ask="title">¿Dónde volverías a medir?</h2>
+    <div class="askSource">
+      <button id="example72" data-ask="example" aria-pressed="true">Carta de 72 pares</button>
+      <button id="localLoad" data-ask="photo">Usar mi foto</button>
+      <button id="askLang">EN</button>
+      <input type="file" id="askFile" accept="image/jpeg,image/png,image/webp" hidden>
+      <img id="askChart" hidden alt="" width="256" height="256">
+    </div>
+  </div>
+  <p id="askIntro" data-ask="intro">La primera lectura mezcla cuatro píxeles. Decide dónde pedir otra pista y compara seis estrategias con el mismo presupuesto.</p>
+  <div id="askMessage" role="alert" hidden></div>
+  <div class="layout askLab">
+    <section>
+      <div class="switches" id="askViews" role="group" aria-label="Vista">
+        <button value="recovered" data-ask="after" aria-pressed="true">Resultado</button>
+        <button value="mask" data-ask="mask" aria-pressed="false">Consultas</button>
+        <button value="volume" data-ask="volume" aria-pressed="false">Ambigüedad</button>
+        <button value="error" data-ask="error" aria-pressed="false">Error</button>
+        <button value="original" data-ask="original" aria-pressed="false">Original</button>
+      </div>
+      <div class="stage askStage">
+        <div class="sample"><h3><span>A</span><output data-ask="start">Primera lectura</output></h3>
+          <canvas id="askLeft" width="256" height="256" role="img" aria-label="Lectura inicial"></canvas></div>
+        <div class="sample"><h3><span>B</span><output id="askCaption"></output></h3>
+          <canvas id="askRight" width="256" height="256" role="img" aria-label="Resultado"></canvas></div>
+        <p id="askLegend"></p>
+      </div>
+      <div class="controls">
+        <label for="budget" class="tools"><strong data-ask="budget">Bloques consultados</strong><output id="budgetReadout">10 %</output></label>
+        <input type="range" id="budget" min="0" max="100" step="1" value="10">
+        <div class="tools askStats"><div id="askCount"></div><b id="askBits"></b></div>
+        <p id="askInfo" data-ask="local"></p>
+      </div>
+    </section>
+    <aside>
+      <div class="meta" data-ask="choose">Elige una estrategia</div>
+      <h2 id="askName"></h2>
+      <p id="askWhy"></p>
+      <table id="askScores">
+        <thead><tr><th data-ask="policy">Estrategia</th><th data-ask="real">Error real</th><th data-ask="worst">Cota</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <div class="reading" aria-live="polite" aria-atomic="true"><strong id="askDiff"></strong><p id="askResult"></p></div>
+      <details><summary data-ask="how">¿De dónde salen estos números?</summary>
+        <p data-ask="math"></p><p data-ask="price"></p>
+        <a data-ask="proof" href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/ROBUST.md"></a>
+      </details>
+    </aside>
+  </div>
   <footer><span data-t="scope"></span> <a id="proof" href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/MEDICIONES.md" data-t="proof"></a></footer>
 </main>
 </body>
