@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>Cuatro casillas · V.I.D.A. Forge</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' stroke='%23294ada' stroke-width='9' stroke-dasharray='2.16 2.16' fill='white'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23294ada'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="decidir.css">
+  <script defer src="decidir-core.js"></script>
+  <script defer src="decidir.js"></script>
+</head>
+<body>
+<header>
+  <div class="frame">
+    <a href="https://nutmiguelelias-blip.github.io/vida-forge/" class="brand"><span class="logo" aria-hidden="true"></span>V.I.D.A. <b>Forge</b></a>
+    <nav><a href="https://nutmiguelelias-blip.github.io/vida-forge/medir.html#pistas" data-en="The one-bit challenge">Reto de un bit</a>
+      <button id="language" lang="en">English</button></nav>
+  </div>
+</header>
+<main class="frame">
+  <div class="tabs" role="group" aria-label="Experimentos" data-aria="Experiments">
+    <button id="tCut" aria-pressed="true" aria-controls="cut"><b>01</b><span data-en="Rounding">Redondear</span></button>
+    <button id="tGame" aria-pressed="false" aria-controls="game"><b>02</b><span data-en="Ask again">Volver a preguntar</span></button>
+  </div>
+  <section id="cut" aria-labelledby="hCut">
+    <div class="intro">
+      <h1 id="hCut" data-en="Which picture was it?">¿Cuál era el dibujo?</h1>
+      <p data-en="The camera gives you two clues. The four numbers add up to 4, give or take 1. The top row adds up to less than the bottom row. Can you respect both clues and keep the error from rising in every example?">La cámara te da dos pistas. Las cuatro casillas suman 4, con un margen de 1. Arriba suman menos que abajo. ¿Puedes cumplir ambas pistas y evitar que el error suba en cualquiera de los cuatro ejemplos?</p>
+    </div>
+    <div class="cards">
+      <div class="panel">
+        <div class="line"><span class="label" data-en="Your answer">Tu respuesta</span><span id="valid" class="status"></span></div>
+        <div class="modes" id="roundMode" role="group" aria-label="Respuesta" data-aria="Answer">
+          <button data-mode="base" data-en="Start">Inicial</button>
+          <button data-mode="float" data-en="Decimals">Decimales</button>
+          <button data-mode="int" data-en="Integers">Enteros</button>
+        </div>
+        <div class="focus">
+          <div id="board" class="grid"></div>
+          <dl>
+            <div><dt data-en="Total · 3 to 5">Suma total · 3 a 5</dt><dd id="sum"></dd></div>
+            <div><dt data-en="Top vs bottom">Arriba y abajo</dt><dd id="cmp"></dd></div>
+            <div><dt data-en="Worst error of four">Peor error de los cuatro</dt><dd id="worst"></dd></div>
+          </dl>
+        </div>
+        <div class="stepper">
+          <button id="prev" aria-label="Entero anterior" data-aria="Previous integer answer">←</button>
+          <input id="sample" type="range" min="1" max="51" value="1" aria-label="Soluciones enteras" data-aria="Integer solutions">
+          <button id="next" aria-label="Entero siguiente" data-aria="Next integer answer">→</button>
+        </div>
+        <output id="counter" for="sample" aria-live="polite"></output>
+        <p class="sub" id="definition" data-en="Slide through every compatible integer picture. Darker tiles are smaller. Each shade represents a number.">Desliza para probar todos los dibujos enteros compatibles. Las casillas más oscuras valen menos. Lee los números para comparar.</p>
+      </div>
+      <div class="panel">
+        <span class="label" data-en="Four possible originals">Cuatro originales posibles</span>
+        <h2 class="heading" data-en="What if this was the original?">¿Y si el original era este?</h2>
+        <p class="sub" data-en="Each starts at error 1. Try any original as your answer and watch the others.">Los cuatro empiezan con error 1. Elige uno como respuesta y mira qué ocurre con los otros tres.</p>
+        <div id="trials"></div>
+        <div class="note" role="status" id="outcome"></div>
+      </div>
+    </div>
+    <details><summary data-en="Why do the decimals win?">¿Por qué ganan los decimales?</summary>
+      <p data-en="For each square, subtract your answer from the original, square the difference and add all four squares. This is total squared error. Every individual example matters because the camera cannot tell them apart.">Resta tu respuesta del original en cada casilla, eleva cada diferencia al cuadrado y suma los cuatro resultados. Así medimos el error cuadrático total. Importan todos los originales porque la cámara no puede distinguirlos.</p>
+      <p data-en="The fractional answer 0.75, 0.75, 1.25, 1.25 reduces error by at least 0.25 on all 51 possible integer originals. Rounding it to the nearest integers gives four ones and loses the second clue. Every compatible integer answer produces error 2 or more for at least one of the four examples.">La respuesta 0,75, 0,75, 1,25, 1,25 reduce el error en al menos 0,25 para los 51 originales enteros compatibles. Al redondearla al entero más cercano vuelves a cuatro unos y pierdes la segunda pista. Cualquier respuesta entera compatible tiene error de 2 o más en al menos uno de los cuatro ejemplos.</p>
+      <p><a href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/INTEGER-CUT.md" data-en="Read the proof and the enumeration">Ver la demostración y la enumeración</a></p>
+    </details>
+  </section>
+  <section id="game" aria-labelledby="hGame" hidden>
+    <div class="intro">
+      <h1 id="hGame" data-en="Where would you look next?">¿Dónde mirarías ahora?</h1>
+      <p data-en="Exactly two of four tiles are on. Pick a possible sensor reading at each step. Sometimes the sensor gets it wrong. Follow how one answer changes the next question.">Dos de cuatro casillas están encendidas. Elige una posible lectura del sensor en cada turno. A veces el sensor se equivoca. Observa cómo una respuesta cambia la siguiente pregunta.</p>
+    </div>
+    <div class="cards">
+      <div class="panel">
+        <label for="scenario" class="label" data-en="Sensor and motion">Sensor y movimiento</label>
+        <select id="scenario"></select>
+        <div class="modes" id="plan" role="group" aria-label="Quién elige dónde preguntar" data-aria="Who chooses where to look">
+          <button data-plan="adaptive" data-en="Adaptive">Adaptativo</button>
+          <button data-plan="fixed" data-en="Fixed">Fijo</button>
+          <button data-plan="manual" data-en="My choice">Yo elijo</button>
+        </div>
+        <div class="focus">
+          <div class="grid" id="playing" role="group" aria-label="Probabilidad de estar encendida" data-aria="Probability of being on"></div>
+          <div><div class="label" id="step"></div>
+            <h3 id="question" class="heading"></h3>
+            <p class="sub" id="gameHelp"></p>
+            <div class="pairbuttons"><button id="no" data-en="Off">Apagada</button><button id="yes" data-en="On">Encendida</button></div>
+          </div>
+        </div>
+        <p class="sub" data-en="Each tile shows its chance of being on. The orange outline marks the next question.">Cada porcentaje indica la probabilidad de que esa casilla esté encendida. El marco naranja señala dónde preguntar.</p>
+        <div class="history" id="history"></div>
+        <div class="line"><button id="undo" data-en="Undo">Deshacer</button><button id="clear" data-en="Start again">Volver al inicio</button></div>
+      </div>
+      <div class="panel">
+        <div class="label" data-en="Six possible states">Seis estados posibles</div>
+        <h2 class="heading" id="path"></h2>
+        <div class="distribution" id="prob"></div>
+        <div id="stepRisk" aria-live="polite"></div>
+        <div class="before">
+          <h3 data-en="Expected final error before we start">Error final esperado antes de jugar</h3>
+          <div class="risks">
+            <div><span data-en="Best fixed plan">Mejor fijo</span><b id="fixedRisk"></b></div>
+            <div><span data-en="Best adaptive plan">Mejor adaptativo</span><b id="adaptRisk"></b></div>
+          </div>
+          <p id="advantage" class="sub"></p>
+        </div>
+        <div class="note" id="bud"></div>
+      </div>
+    </div>
+    <details><summary data-en="How do the six possibilities change?">¿Cómo cambian las seis posibilidades?</summary>
+      <p data-en="We start with six equally likely patterns. Multiply the weight of each matching pattern by the probability of a correct reading. Multiply the others by the error probability. Divide each weight by their total. If there is motion, apply it just before the next question. A reset redraws the whole pattern uniformly, possibly giving the same one. A turn is 90° clockwise when there was no reset.">Al principio los seis patrones pesan lo mismo. Multiplica el peso de los que coinciden con la lectura por la probabilidad de acierto, y los demás por la probabilidad de error. Divide cada peso por el total. Si hay movimiento, se aplica justo antes de la pregunta siguiente. Un recambio vuelve a sortear el dibujo entero y puede salir el mismo. El giro es de 90° a la derecha cuando no hubo recambio.</p>
+      <p data-en="The two plan values average all possible conversations and are computed with exact fractions in Python. The live estimate averages p × (1 − p) across tiles at this step. This game uses up to four answers per block, independently of the one-bit photo test.">Los dos planes promedian todas las conversaciones posibles y se calcularon con fracciones exactas en Python. La estimación de este paso promedia p × (1 − p) sobre las cuatro casillas. El juego usa hasta cuatro respuestas por bloque y va separado de la prueba de un bit medio en fotos.</p>
+      <p><a href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/SIX-STATES.md" data-en="See all nine tests and their assumptions">Ver las nueve pruebas y sus supuestos</a></p>
+    </details>
+  </section>
+  <footer>
+    <div data-en="V.I.D.A. Forge · Miguel coordinated this project with help from AI models.">V.I.D.A. Forge · Miguel coordinó este proyecto con ayuda de modelos de IA.</div>
+    <nav><a href="https://github.com/nutmiguelelias-blip/vida-forge" data-en="Source code">Código fuente</a>
+      <a href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/LICENSE" data-en="MIT license">Licencia MIT</a></nav>
+  </footer>
+</main>
+</body>
+</html>
