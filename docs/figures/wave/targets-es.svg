@@ -31,7 +31,7 @@
 <path d="M487.09 247.00 L487.09 259.00" stroke="#10233e" stroke-width="2" />
 <circle cx="470.91" cy="253.00" r="7" fill="#10233e" stroke="white" stroke-width="1.25"/>
 <text x="939.00" y="259.00" font-size="19" fill="#10233e" font-weight="700" text-anchor="end">11,82</text>
-<text x="1122.00" y="259.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">10,2 … 13,5</text>
+<text x="1122.00" y="259.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">10,21 … 13,55</text>
 <text x="38.00" y="314.00" font-size="19" fill="#10233e" font-weight="500" text-anchor="start">Grupos con contexto</text>
 <text x="315.00" y="314.00" font-size="18" fill="#10233e" font-weight="500" text-anchor="end">123,75</text>
 <path d="M403.31 308.00 L459.43 308.00" stroke="#10233e" stroke-width="3" />
@@ -39,7 +39,7 @@
 <path d="M459.43 302.00 L459.43 314.00" stroke="#10233e" stroke-width="2" />
 <circle cx="433.71" cy="308.00" r="7" fill="#10233e" stroke="white" stroke-width="1.25"/>
 <text x="939.00" y="314.00" font-size="19" fill="#10233e" font-weight="700" text-anchor="end">7,86</text>
-<text x="1122.00" y="314.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">4,6 … 10,6</text>
+<text x="1122.00" y="314.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">4,62 … 10,60</text>
 <text x="38.00" y="369.00" font-size="19" fill="#10233e" font-weight="500" text-anchor="start">Signos fijos</text>
 <text x="315.00" y="369.00" font-size="18" fill="#10233e" font-weight="500" text-anchor="end">108,90</text>
 <path d="M506.75 363.00 L568.93 363.00" stroke="#10233e" stroke-width="3" />
@@ -47,7 +47,7 @@
 <path d="M568.93 357.00 L568.93 369.00" stroke="#10233e" stroke-width="2" />
 <circle cx="537.46" cy="363.00" r="7" fill="#10233e" stroke="white" stroke-width="1.25"/>
 <text x="939.00" y="369.00" font-size="19" fill="#10233e" font-weight="700" text-anchor="end">18,92</text>
-<text x="1122.00" y="369.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">15,6 … 22,3</text>
+<text x="1122.00" y="369.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">15,64 … 22,27</text>
 <text x="38.00" y="424.00" font-size="19" fill="#10233e" font-weight="500" text-anchor="start">Contador directo</text>
 <text x="315.00" y="424.00" font-size="18" fill="#10233e" font-weight="500" text-anchor="end">103,97</text>
 <path d="M547.21 418.00 L597.07 418.00" stroke="#10233e" stroke-width="3" />
@@ -55,7 +55,7 @@
 <path d="M597.07 412.00 L597.07 424.00" stroke="#10233e" stroke-width="2" />
 <circle cx="571.90" cy="418.00" r="7" fill="#10233e" stroke="white" stroke-width="1.25"/>
 <text x="939.00" y="424.00" font-size="19" fill="#10233e" font-weight="700" text-anchor="end">22,59</text>
-<text x="1122.00" y="424.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">20,0 … 25,3</text>
+<text x="1122.00" y="424.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">19,96 … 25,27</text>
 <text x="38.00" y="479.00" font-size="19" fill="#244abd" font-weight="700" text-anchor="start">Dos rondas</text>
 <text x="315.00" y="479.00" font-size="18" fill="#10233e" font-weight="500" text-anchor="end">103,32</text>
 <path d="M551.86 473.00 L601.53 473.00" stroke="#244abd" stroke-width="3" />
@@ -63,7 +63,7 @@
 <path d="M601.53 467.00 L601.53 479.00" stroke="#244abd" stroke-width="2" />
 <circle cx="576.45" cy="473.00" r="7" fill="#244abd" stroke="white" stroke-width="1.25"/>
 <text x="939.00" y="479.00" font-size="19" fill="#244abd" font-weight="700" text-anchor="end">23,08</text>
-<text x="1122.00" y="479.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">20,5 … 25,7</text>
+<text x="1122.00" y="479.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">20,45 … 25,75</text>
 <text x="38.00" y="534.00" font-size="19" fill="#10233e" font-weight="500" text-anchor="start">Lecturas sin ruido</text>
 <text x="315.00" y="534.00" font-size="18" fill="#10233e" font-weight="500" text-anchor="end">101,99</text>
 <path d="M561.14 528.00 L610.78 528.00" stroke="#10233e" stroke-width="3" />
@@ -71,7 +71,7 @@
 <path d="M610.78 522.00 L610.78 534.00" stroke="#10233e" stroke-width="2" />
 <circle cx="585.73" cy="528.00" r="7" fill="#10233e" stroke="white" stroke-width="1.25"/>
 <text x="939.00" y="534.00" font-size="19" fill="#10233e" font-weight="700" text-anchor="end">24,06</text>
-<text x="1122.00" y="534.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">21,4 … 26,7</text>
+<text x="1122.00" y="534.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">21,44 … 26,74</text>
 <text x="38.00" y="589.00" font-size="19" fill="#00675f" font-weight="700" text-anchor="start">Código digital</text>
 <text x="315.00" y="589.00" font-size="18" fill="#10233e" font-weight="500" text-anchor="end">75,95</text>
 <path d="M730.34 583.00 L812.60 583.00" stroke="#00675f" stroke-width="3" />
@@ -79,7 +79,7 @@
 <path d="M812.60 577.00 L812.60 589.00" stroke="#00675f" stroke-width="2" />
 <circle cx="767.54" cy="583.00" r="7" fill="#00675f" stroke="white" stroke-width="1.25"/>
 <text x="939.00" y="589.00" font-size="19" fill="#00675f" font-weight="700" text-anchor="end">43,45</text>
-<text x="1122.00" y="589.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">39,5 … 48,3</text>
+<text x="1122.00" y="589.00" font-size="17" fill="#4e6078" font-weight="500" text-anchor="end">39,48 … 48,25</text>
 <text x="38.00" y="658.00" font-size="17" fill="#10233e" font-weight="600" text-anchor="start">80 fotos · Control de bordes, MSE 134,31</text>
 <text x="1122.00" y="658.00" font-size="16" fill="#00675f" font-weight="650" text-anchor="end">Línea discontinua · Meta del 20 %</text>
 <path d="M38.00 685.00 L1122.00 685.00" stroke="#d5ddeb" stroke-width="1" />

@@ -1,0 +1,360 @@
+{
+  "scope": "post hoc sensitivity, fixed original predictions",
+  "seed": 361216,
+  "resamples": 100000,
+  "images": 80,
+  "credits": 63,
+  "groups": 8,
+  "photos_sha256": "65bf28b52a989772ef834f03b8bc0c72f3a99f961431afc7bd886dd83842719a",
+  "manifest_sha256": "e977ffdd577c514ea2aa966db0a079b63c955b27ed3a31f90c6fbd55b983f3bb",
+  "means": {
+    "edge": 134.30933647155763,
+    "ctx_edge": 118.4289123535156,
+    "classic": 103.96827797359893,
+    "wave": 103.31604919433593,
+    "one": 76.21618868509924,
+    "gray": 75.95482762654618,
+    "full": 75.95482762654618,
+    "webp": 89.52613302866621
+  },
+  "main": {
+    "wave_vs_edge": 23.076048241653744,
+    "classic_vs_edge": 22.590431384034083,
+    "wave_vs_classic": 0.6273344062009079,
+    "wave_vs_ctx_edge": 12.761126365888675,
+    "full_vs_edge": 43.447842404737834,
+    "full_vs_ctx_edge": 35.86462451008785,
+    "full_vs_wave": 26.483031224242527,
+    "full_vs_one": 0.3429206616889613,
+    "full_vs_gray": 0.0,
+    "full_vs_webp": 15.1590434468721
+  },
+  "by_group": {
+    "bridges": {
+      "wave_vs_edge": 23.601978303214576,
+      "classic_vs_edge": 22.83027786891687,
+      "wave_vs_classic": 1.0000041635330303,
+      "wave_vs_ctx_edge": 13.718511756963192,
+      "full_vs_edge": 55.10015434222662,
+      "full_vs_ctx_edge": 49.29154683336064,
+      "full_vs_wave": 41.22904669446091,
+      "full_vs_one": 0.5486725563448314,
+      "full_vs_gray": 0.0,
+      "full_vs_webp": 21.41024092150401
+    },
+    "buildings": {
+      "wave_vs_edge": 29.22831407310744,
+      "classic_vs_edge": 28.84757934530654,
+      "wave_vs_classic": 0.5350973646400914,
+      "wave_vs_ctx_edge": 17.785005763796057,
+      "full_vs_edge": 53.79383669177782,
+      "full_vs_ctx_edge": 46.32260910123291,
+      "full_vs_wave": 34.71094731874362,
+      "full_vs_one": 1.3235298300157905,
+      "full_vs_gray": 0.0,
+      "full_vs_webp": 9.06647545816347
+    },
+    "flowers": {
+      "wave_vs_edge": 19.352406493619057,
+      "classic_vs_edge": 18.47811733529382,
+      "wave_vs_classic": 1.0724594792800968,
+      "wave_vs_ctx_edge": 3.4464291995179086,
+      "full_vs_edge": 39.00515852727935,
+      "full_vs_ctx_edge": 26.9752575551489,
+      "full_vs_wave": 24.36867757511616,
+      "full_vs_one": 0.1442798381377397,
+      "full_vs_gray": 0.0,
+      "full_vs_webp": 17.84373870595626
+    },
+    "forests": {
+      "wave_vs_edge": 15.409153497308303,
+      "classic_vs_edge": 15.048026597823617,
+      "wave_vs_classic": 0.425095362735195,
+      "wave_vs_ctx_edge": 9.036057682930254,
+      "full_vs_edge": 32.485845693188786,
+      "full_vs_ctx_edge": 27.399312196797766,
+      "full_vs_wave": 20.187399585056877,
+      "full_vs_one": 0.050631466492545574,
+      "full_vs_gray": 0.0,
+      "full_vs_webp": 12.559761451266404
+    },
+    "fruit": {
+      "wave_vs_edge": 25.858867723391054,
+      "classic_vs_edge": 25.234567209467162,
+      "wave_vs_classic": 0.8350122384404135,
+      "wave_vs_ctx_edge": 3.7904727221197088,
+      "full_vs_edge": 43.01430313712671,
+      "full_vs_ctx_edge": 26.052289890542436,
+      "full_vs_wave": 23.13889050106682,
+      "full_vs_one": 0.2608437244492334,
+      "full_vs_gray": 0.0,
+      "full_vs_webp": 13.150641603654412
+    },
+    "mountains": {
+      "wave_vs_edge": 18.12027967041091,
+      "classic_vs_edge": 17.676570960667505,
+      "wave_vs_classic": 0.5389822981394676,
+      "wave_vs_ctx_edge": 10.90764228443286,
+      "full_vs_edge": 34.57225238907052,
+      "full_vs_ctx_edge": 28.808839707647483,
+      "full_vs_wave": 20.092854069891498,
+      "full_vs_one": 0.10795055243641993,
+      "full_vs_gray": 0.0,
+      "full_vs_webp": 19.693738029542352
+    },
+    "ships": {
+      "wave_vs_edge": 30.19042234546758,
+      "classic_vs_edge": 29.717753650803203,
+      "wave_vs_classic": 0.6725292932669213,
+      "wave_vs_ctx_edge": 21.039161722895162,
+      "full_vs_edge": 55.370262800128046,
+      "full_vs_ctx_edge": 49.519799721063315,
+      "full_vs_wave": 36.06932071594569,
+      "full_vs_one": 0.2821783601664185,
+      "full_vs_gray": 0.0,
+      "full_vs_webp": 19.399074215137436
+    },
+    "waterfalls": {
+      "wave_vs_edge": 25.755459752801933,
+      "classic_vs_edge": 25.317816421550564,
+      "wave_vs_classic": 0.5860076798526404,
+      "wave_vs_ctx_edge": 13.96963856818163,
+      "full_vs_edge": 38.994128570957876,
+      "full_vs_ctx_edge": 29.30985698033729,
+      "full_vs_wave": 17.831168156039013,
+      "full_vs_one": 0.08963792273474214,
+      "full_vs_gray": 0.0,
+      "full_vs_webp": 14.274392451239182
+    }
+  },
+  "by_credit": {
+    "wave_vs_edge": [
+      19.97768823423734,
+      26.254849731469413
+    ],
+    "classic_vs_edge": [
+      19.498435238530583,
+      25.760837130209477
+    ],
+    "wave_vs_classic": [
+      0.4957682368930108,
+      0.8014222106286819
+    ],
+    "wave_vs_ctx_edge": [
+      10.579262973344353,
+      14.923945805822601
+    ],
+    "full_vs_edge": [
+      38.73970668472444,
+      49.23430730367357
+    ],
+    "full_vs_ctx_edge": [
+      31.43806516939974,
+      41.43918841675314
+    ],
+    "full_vs_wave": [
+      22.64582528250378,
+      31.60592415778771
+    ],
+    "full_vs_one": [
+      0.09387107188746135,
+      0.7753890504738404
+    ],
+    "full_vs_gray": [
+      0.0,
+      0.0
+    ],
+    "full_vs_webp": [
+      12.493970893874932,
+      17.499979429857557
+    ]
+  },
+  "by_category": {
+    "wave_vs_edge": [
+      18.72981855603989,
+      27.407380152780735
+    ],
+    "classic_vs_edge": [
+      18.274742660192267,
+      26.915309805223476
+    ],
+    "wave_vs_classic": [
+      0.5165095871608072,
+      0.8074902588998345
+    ],
+    "wave_vs_ctx_edge": [
+      9.222559919819107,
+      16.216582993112173
+    ],
+    "full_vs_edge": [
+      36.587946397911196,
+      50.93918004328542
+    ],
+    "full_vs_ctx_edge": [
+      29.195654806893682,
+      43.48496507278592
+    ],
+    "full_vs_wave": [
+      21.1335934740708,
+      33.08840178841761
+    ],
+    "full_vs_one": [
+      0.10057837584193097,
+      0.7524094373272172
+    ],
+    "full_vs_gray": [
+      0.0,
+      0.0
+    ],
+    "full_vs_webp": [
+      12.54734203756811,
+      18.478283596618837
+    ]
+  },
+  "drop_one_image": {
+    "wave_vs_edge": {
+      "minimum": 22.028837259509938,
+      "maximum": 23.931809886103185,
+      "remove_for_minimum": "wm-50982087",
+      "remove_for_maximum": "wm-58391293"
+    },
+    "classic_vs_edge": {
+      "minimum": 21.52816278077575,
+      "maximum": 23.423649044706764,
+      "remove_for_minimum": "wm-50982087",
+      "remove_for_maximum": "wm-58391293"
+    },
+    "wave_vs_classic": {
+      "minimum": 0.6081006458723892,
+      "maximum": 0.6636002304328814,
+      "remove_for_minimum": "wm-143425957",
+      "remove_for_maximum": "wm-58391293"
+    },
+    "wave_vs_ctx_edge": {
+      "minimum": 12.201980531322864,
+      "maximum": 13.40003183930648,
+      "remove_for_minimum": "wm-50982087",
+      "remove_for_maximum": "wm-58391293"
+    },
+    "full_vs_edge": {
+      "minimum": 41.143776948406774,
+      "maximum": 44.34493461786585,
+      "remove_for_minimum": "wm-50982087",
+      "remove_for_maximum": "wm-58391293"
+    },
+    "full_vs_ctx_edge": {
+      "minimum": 33.72601310903437,
+      "maximum": 36.63939048822429,
+      "remove_for_minimum": "wm-50982087",
+      "remove_for_maximum": "wm-58391293"
+    },
+    "full_vs_wave": {
+      "minimum": 24.51539648384714,
+      "maximum": 26.936210990211485,
+      "remove_for_minimum": "wm-50982087",
+      "remove_for_maximum": "wm-183626567"
+    },
+    "full_vs_one": {
+      "minimum": 0.16170478937309607,
+      "maximum": 0.3751814461671499,
+      "remove_for_minimum": "wm-50982087",
+      "remove_for_maximum": "wm-58391293"
+    },
+    "full_vs_gray": {
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "remove_for_minimum": "wm-10066145",
+      "remove_for_maximum": "wm-10066145"
+    },
+    "full_vs_webp": {
+      "minimum": 14.935699909518263,
+      "maximum": 16.146616236483148,
+      "remove_for_minimum": "wm-28548542",
+      "remove_for_maximum": "wm-50982087"
+    }
+  },
+  "drop_one_credit": {
+    "wave_vs_edge": {
+      "minimum": 22.028837259509938,
+      "maximum": 24.23617008845669
+    },
+    "classic_vs_edge": {
+      "minimum": 21.52816278077575,
+      "maximum": 23.7299934724454
+    },
+    "wave_vs_classic": {
+      "minimum": 0.6014197107281904,
+      "maximum": 0.6636640523013715
+    },
+    "wave_vs_ctx_edge": {
+      "minimum": 12.201980531322864,
+      "maximum": 13.562678514718273
+    },
+    "full_vs_edge": {
+      "minimum": 41.143776948406774,
+      "maximum": 44.817463708470875
+    },
+    "full_vs_ctx_edge": {
+      "minimum": 33.72601310903437,
+      "maximum": 37.04343305541631
+    },
+    "full_vs_wave": {
+      "minimum": 24.51539648384714,
+      "maximum": 27.16506497103367
+    },
+    "full_vs_one": {
+      "minimum": 0.16170478937309607,
+      "maximum": 0.38634154894175987
+    },
+    "full_vs_gray": {
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "full_vs_webp": {
+      "minimum": 14.935699909518263,
+      "maximum": 16.146616236483148
+    }
+  },
+  "drop_one_category": {
+    "wave_vs_edge": {
+      "minimum": 21.61134440953918,
+      "maximum": 25.233065083838746
+    },
+    "classic_vs_edge": {
+      "minimum": 21.100757685259918,
+      "maximum": 24.712424015592216
+    },
+    "wave_vs_classic": {
+      "minimum": 0.588624618905409,
+      "maximum": 0.6915365004636964
+    },
+    "wave_vs_ctx_edge": {
+      "minimum": 11.600048754533532,
+      "maximum": 13.883657552764983
+    },
+    "full_vs_edge": {
+      "minimum": 40.98471452723482,
+      "maximum": 46.531908681795656
+    },
+    "full_vs_ctx_edge": {
+      "minimum": 33.44766128168447,
+      "maximum": 38.415604877721975
+    },
+    "full_vs_wave": {
+      "minimum": 24.7145074395857,
+      "maximum": 28.486982409858097
+    },
+    "full_vs_one": {
+      "minimum": 0.15797427558494892,
+      "maximum": 0.4463453214008428
+    },
+    "full_vs_gray": {
+      "minimum": 0.0,
+      "maximum": 0.0
+    },
+    "full_vs_webp": {
+      "minimum": 14.34572346092482,
+      "maximum": 16.205549486257432
+    }
+  }
+}

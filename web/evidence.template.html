@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'sha256-##HASH##'; form-action 'none'; connect-src 'none'; base-uri 'none'">
+<title>Resultados · V.I.D.A. Forge</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' stroke='%23294ada' stroke-width='9' stroke-dasharray='2.16 2.16' fill='white'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23294ada'/%3E%3C/svg%3E">
+<style>##STYLE##</style>
+</head>
+<body>
+<header><div class="box">
+  <a href="https://nutmiguelelias-blip.github.io/vida-forge/" class="home"><i></i>V.I.D.A. <b>Forge</b></a>
+  <nav><a data-en="Source tables" href="https://github.com/nutmiguelelias-blip/vida-forge/tree/main/results">Tablas originales</a><button id="lang" lang="en">English</button></nav>
+</div></header>
+<main class="box">
+  <h1 data-en="How much did the extra information help?">¿Cuánto ayudó la pista?</h1>
+  <p data-en="Compare the same images before and after a change of method. Positive means less error. A negative value means the method made the image worse." class="intro">Compara dos métodos sobre las mismas imágenes. Un valor positivo indica que el método redujo el error. Uno negativo indica que lo aumentó.</p>
+  <div class="settings">
+    <label><span data-en="Test set">Prueba</span><select id="study"></select></label>
+    <label><span data-en="Comparison">Comparación</span><select id="mode"></select></label>
+    <label id="bitControl"><span data-en="Budget">Presupuesto</span><select id="bits"></select></label>
+    <button id="export" data-en="Save CSV">Guardar CSV</button>
+  </div>
+  <div id="alternate" hidden>
+    <label><input type="checkbox" id="useMatch"><span data-en="Secondary comparison with fewer exact edge queries">Comparación secundaria con menos consultas exactas por bordes</span></label>
+    <small id="controlNote"></small>
+  </div>
+  <p id="explain"></p>
+  <section class="result">
+    <div id="scores">
+      <div><span class="eyebrow" data-en="Relative change in mean MSE">Reducción del error medio</span><strong id="amount"></strong><span id="formula"></span></div>
+      <div><span class="eyebrow" data-en="Typical photo">Foto mediana</span><strong id="median"></strong><span id="byImage"></span></div>
+      <div><span class="eyebrow" data-en="Less error">Con menos error</span><strong id="wins"></strong><span id="cross"></span></div>
+    </div>
+    <div class="uncertainty">
+      <div><h2 id="confidence"></h2><div id="range"></div><div id="lineChart"></div></div>
+      <div id="decision" aria-live="polite"></div>
+    </div>
+    <div id="price"></div>
+  </section>
+  <section id="curve">
+    <div class="flex"><h2 data-en="Do more bits always help?">¿Ayudan siempre más bits?</h2><span id="threshold"></span></div>
+    <div id="rates"></div>
+    <p id="rateNote"></p>
+  </section>
+  <section>
+    <div class="flex"><h2 data-en="Every image counts">Resultado de cada imagen</h2>
+      <label class="sort"><span data-en="Sort">Ordenar</span><select id="order">
+        <option value="asc" data-en="Largest loss first">Mayor pérdida primero</option>
+        <option value="desc" data-en="Largest gain first">Mayor ganancia primero</option>
+        <option value="points" data-en="Largest MSE gain first">Mayor ahorro de MSE</option>
+        <option value="harm" data-en="Largest MSE loss first">Mayor aumento de MSE</option>
+        <option value="source" data-en="By source">Por procedencia</option>
+      </select></label>
+    </div>
+    <p class="intro" id="lineInfo"></p>
+    <div class="sheet" tabindex="0" role="region" aria-label="Resultados individuales" data-aria="Individual results">
+      <table><thead><tr><th data-en="Image">Imagen</th><th data-en="Group">Grupo</th>
+        <th data-en="Control MSE">MSE control</th><th data-en="Method MSE">MSE método</th>
+        <th data-en="Reduction">Reducción</th><th class="graph" data-en="Loss ← 0 → Gain">Pérdida ← 0 → Ganancia</th>
+      </tr></thead><tbody id="individual"></tbody></table>
+    </div>
+  </section>
+  <details><summary data-en="Why might the three percentages disagree?">¿Por qué pueden diferir los tres porcentajes?</summary>
+    <p data-en="The first percentage compares two averages of per-image squared errors. Images with larger starting errors affect the result more. The median sorts the individual reductions and takes the middle. The final average of percentages gives every image equal weight, including cases where a tiny initial error doubled.">El primer porcentaje compara dos medias de errores cuadrados por imagen. Las imágenes que partían de un error alto pesan más en el cociente. La mediana ordena las reducciones individuales y toma el centro. El promedio de porcentajes da el mismo peso a cada foto, incluso si su error inicial era minúsculo y se duplicó.</p>
+    <p data-en="An improvement in mean error can coexist with damaged blocks, changed text or a worse result in some scenes. A result for one set cannot be applied to another without testing.">Una mejora del error medio puede coexistir con bloques dañados, texto alterado o peores resultados en algunas escenas. Hacen falta datos para saber si la ventaja se mantiene en otras fotos.</p>
+  </details>
+  <p id="source"></p>
+  <footer data-en="Miguel coordinated this exploration with help from AI models. The viewer uses published numerical tables and loads no photos.">Miguel coordinó esta exploración con ayuda de modelos de IA. El visor usa tablas numéricas publicadas y no descarga fotografías.</footer>
+</main>
+<script>##DATA##</script>
+</body>
+</html>

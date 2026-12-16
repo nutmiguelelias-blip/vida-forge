@@ -97,7 +97,7 @@ def main_chart(s,g,lang):
             v.line(pos(p[key]),y-6,pos(p[key]),y+6,clr,2)
         v.point(pos(p["value"]),y,clr,7)
         v.text(939,y+6,v.fmt(p["value"]),19,clr,700,"end")
-        v.text(1122,y+6,v.fmt(p["lo"],1)+" … "+v.fmt(p["hi"],1),17,MUTED,500,"end")
+        v.text(1122,y+6,v.fmt(p["lo"],2)+" … "+v.fmt(p["hi"],2),17,MUTED,500,"end")
     v.text(38,658,(f'{s["n"]} fotos · Control de bordes, MSE {v.fmt(s["means"]["edge"])}',
                     f'{s["n"]} photos · Edge control, MSE {v.fmt(s["means"]["edge"])}'),17,INK,600)
     v.text(1122,658,("Línea discontinua · Meta del 20 %","Dashed line · 20% target"),16,TEAL,650,"end")

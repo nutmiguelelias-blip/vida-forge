@@ -1,0 +1,31 @@
+{
+  "scope": "Exploratory credit bootstrap, strict R < 20 percent, integer bounds",
+  "images": 80,
+  "credits": 63,
+  "wave": {
+    "draws": 63,
+    "step": 16384,
+    "cells": 2408176,
+    "unit": 72057594037927936,
+    "lost_units": 12832430,
+    "lower": 1815314751675301,
+    "upper": 1824242221958684,
+    "lower_pct": 2.519255292814522,
+    "upper_pct": 2.531644646639858,
+    "over_025": true,
+    "under_025": false
+  },
+  "full": {
+    "draws": 63,
+    "step": 524288,
+    "cells": 49582,
+    "unit": 72057594037927936,
+    "lost_units": 304043,
+    "lower": 0,
+    "upper": 304043,
+    "lower_pct": 0.0,
+    "upper_pct": 4.219444238451331e-10,
+    "over_025": false,
+    "under_025": true
+  }
+}
