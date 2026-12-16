@@ -21,14 +21,15 @@ vida_forge/__init__.py vida_forge/windows.py vida_forge/joint.py vida_forge/dual
 vida_forge/probes.py vida_forge/coded.py vida_forge/ticket.py
 review/dual_audit.py review/dual_check.js review/dual_regions.py review/dual_sieve.py
 review/dual_span.js review/dual_span.py
-tests/lecturas.test.js tests/test_census_check.py tests/test_joint.py
+tests/peso.test.js tests/lecturas.test.js tests/test_census_check.py tests/test_joint.py
 tests/test_double_bound.py tests/test_windows.py tests/test_dual.py
 web/lecturas.html web/lecturas-core.js web/lecturas.css web/lecturas.js
-web/peso.html web/peso.css web/peso.js web/peso.template.html
+web/peso.html web/peso-core.js web/peso.css web/peso.js web/peso.template.html
 formal/MeasuredBlock.lean formal/JointArchive.lean formal/DualBand.lean
 formal/verify_archive.py formal/archive-axioms.txt formal/band-axioms.txt
 formal/BandTools.lean formal/BandRegions.lean formal/BandMaximum.lean formal/BandSum.lean
 formal/BandCertificate.lean formal/verify_boxes.py formal/boxes-axioms.txt
+formal/MaskWitness.lean formal/mask-axioms.txt
 formal/conexiones/verified.json formal/conexiones/verify.py formal/conexiones/Audit.lean
 formal/conexiones/axioms.txt
 """.split()
@@ -62,10 +63,11 @@ Python 3.11.9, NumPy 2.3.5, pytest 9.0.2, Node 22+, Lean 4.36.0
 python -m scripts.census_check
 python -m review.dual_audit --full --node
 python -m pytest -q tests
-node --test tests/lecturas.test.js
+node --test tests/lecturas.test.js tests/peso.test.js
 python formal/verify_archive.py lean
 python formal/verify_archive.py lean --band
 python formal/verify_boxes.py lean
+python formal/verify_boxes.py lean --checker
 
 El archivo SHA256SUMS.txt enumera las huellas de la entrega.
 SHA256SUMS.txt lists all payload digests.

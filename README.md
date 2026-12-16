@@ -2,7 +2,7 @@
 
 **[Prueba el experimento de los cuatro píxeles](https://nutmiguelelias-blip.github.io/vida-forge/medir.html)**. Pulsa **Un peso menos** y luego **Peso mínimo**. Dos bloques distintos dan la misma respuesta hasta que cambiamos una sola unidad de la segunda medición.
 
-**[Una unidad rompe el empate](https://nutmiguelelias-blip.github.io/vida-forge/web/peso.html)**. Observa cómo se confunden dos dibujos y prueba las 25 últimas máscaras descartadas. [Cotas de 443 523 y 446 979](docs/PESO-DOBLE.md) para dos lecturas con ruido entero. [Nota para imprimir](docs/PESO-DOBLE.es.pdf).
+**[Una unidad rompe el empate](https://nutmiguelelias-blip.github.io/vida-forge/web/peso.html)**. Observa cómo se confunden dos dibujos, prueba 25 contraejemplos o [introduce tus propios pesos](https://nutmiguelelias-blip.github.io/vida-forge/web/peso.html#probar). [Cotas de 443 523 y 446 979](docs/PESO-DOBLE.md) para dos lecturas con ruido entero. [Nota para imprimir](docs/PESO-DOBLE.es.pdf).
 
 **[Guarda las dos lecturas en 36 bits](https://nutmiguelelias-blip.github.io/vida-forge/web/lecturas.html)**. Cambia de diagonal y pega el código en otra copia. La suma sola admite ambas imágenes. [Dos censos con una T4](docs/CENSO.md) · [Cuaderno 05](notebooks/05_lecturas.ipynb).
 

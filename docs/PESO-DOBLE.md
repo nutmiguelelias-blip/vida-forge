@@ -151,6 +151,18 @@ Para refutar cualquiera de los límites basta publicar una máscara entera no ne
 
 Afirmamos un resultado acotado al dominio indicado. Una máscara con signos, un sensor con saturación, errores probabilísticos no acotados, imágenes correlacionadas, mediciones adaptativas o una cámara real constituyen problemas diferentes. La prueba no valida un instrumento físico, no mide calidad visual y no usa los exámenes de fotografías.
 
+### Comprobar cualquier máscara propuesta
+
+El [buscador de empates](https://nutmiguelelias-blip.github.io/vida-forge/web/peso.html#probar) acepta cuatro pesos enteros no negativos de hasta $2^{32}-1$ en cualquier orden. Es un límite de la interfaz. Los límites óptimos del artículo se demuestran sin imponer ese máximo artificial. El programa ordena temporalmente los pesos y devuelve los píxeles en su posición inicial.
+
+Tras excluir valores demasiado cercanos se tiene $q\ge6$. Al cambiar el orden de los dos bloques siempre podemos considerar $d\ge0$. Para cada $T=-2,\ldots,2$, $U=-255,\ldots,255$ y $d=0,\ldots,255$, el único candidato para la otra diferencia es
+
+$V=\left\lfloor\frac{wd+AT-pU+2}{q}\right\rfloor.$
+
+En efecto, el intervalo de cinco enteros alrededor de $wd+AT-pU$ admite como máximo un múltiplo de $q$. Si el múltiplo queda fuera, se descarta el candidato. El programa comprueba también que las cuatro diferencias están en rango, no son todas cero y permiten un empate. Para aprobar una máscara sin empates completa $5 \times 511 \times 256 = 654\,080$ ternas. Si halla una colisión puede detenerse y mostrar los dos bloques enseguida.
+
+El [criterio aritmético](../formal/MaskWitness.lean) está probado en Lean. La [implementación de navegador](../web/peso-core.js) usa números enteros exactos dentro de los límites indicados. Se ha cotejado con la enumeración de las nueve observaciones por bloque en 600 máscaras de dominios pequeños, las 25 descartadas, permutaciones y los extremos de la interfaz. Estas pruebas no verifican formalmente el motor de JavaScript.
+
 ### Repetición
 
 Desde la raíz del repositorio, con Python 3.11 o posterior, NumPy 2 y Node.js 22 o posterior, ejecuta los dos programas. La verificación rápida solo controla la geometría, el registro y los 25 testigos. Añade ambas opciones para volver a calcular las dos búsquedas con ambos métodos.
@@ -161,15 +173,17 @@ python -m review.dual_audit --full --node
 python -m pytest -q tests/test_double_bound.py
 node review/dual_check.js
 node review/dual_span.js
+node --test tests/peso.test.js
 ```
 
 Para reunir el código y las dos demostraciones interactivas sin depender de la web, ejecuta `python -m scripts.census_release --out ../vida-forge-peso.zip` desde una copia del repositorio. Extrae el ZIP completo y abre `01-peso.html` o `02-lecturas.html`.
 
-Con Lean 4.36.0 se pueden reconstruir las dependencias en una carpeta temporal. El primer comando comprueba doce declaraciones básicas. El segundo examina el conjunto ampliado de 47, incluidas esas doce.
+Con Lean 4.36.0 se pueden reconstruir las dependencias en una carpeta temporal. El primer comando comprueba doce declaraciones básicas. El segundo examina el conjunto ampliado de 47, incluidas esas doce. El tercero comprueba las siete declaraciones adicionales del criterio del visor.
 
 ```bash
 python formal/verify_archive.py lean --band
 python formal/verify_boxes.py lean
+python formal/verify_boxes.py lean --checker
 ```
 
 * **Verificado en Lean.** El criterio necesario de diferencias, las separaciones unitarias, la cota triangular de 387, los dos lemas de empaquetado, las identidades auxiliares y el ejemplo que falla por una unidad. [Fuente](../formal/DualBand.lean) · [Axiomas](../formal/band-axioms.txt). La extensión [cuenta las filas y refleja las capas](../formal/BandTools.lean), [calcula las áreas discretas](../formal/BandRegions.lean), [prueba la reducción para el máximo](../formal/BandMaximum.lean) y [prueba la reducción para la suma](../formal/BandSum.lean). La [conclusión condicional](../formal/BandCertificate.lean) indica los dos resultados que faltaría certificar dentro de Lean, llamados PrimeraCriba y SegundaCriba. El [registro de 47 declaraciones](../formal/boxes-axioms.txt) no incluye axiomas de admisión. La construcción que alcanza el máximo usa las pruebas anteriores de [Rescate](../formal/conexiones/Rescate.lean) e [Inversor](../formal/conexiones/Inversor.lean).
@@ -188,5 +202,7 @@ La relación entre códigos y conjuntos de Sidon está estudiada en [Kovačević
 Reducing only the last weight by one makes blocks (190,0,0,1) and (0,1,192,0) indistinguishable at (192,444091). Ruling out other choices is the harder part. A valid mask excludes every nonzero difference with coordinates in [−255,255] whose ordinary and weighted sums are both within [−2,2]. Write the sorted mask as $(A,A+p,A+q,A+w)$. On a set of centered triples satisfying the two inequalities in Section 2, the residues $pb+qc+At+e$ modulo $w$ are all distinct. A collision would give a forbidden difference. Each triple therefore uses three positions. A second projection uses $pb+At+e$ modulo $q$ with the fourth difference set to zero.
 
 The region checker evaluates exact rational vertices and layer endpoints. The first reduction leaves 480,161,292 masks. The difference tests leave 13,489,260, then 25, then zero. With the maximum bound in place, a separate search for a weight sum at most 446,979 covers 24,249,415,200 combinations, then 230,177,438, then one. NumPy processes groups of masks by offsets. JavaScript solves modular equations with the Euclidean algorithm. Both implement the same mathematical reduction. The published counts refer to logical candidates, including those rejected in groups.
+
+The [interactive verifier](https://nutmiguelelias-blip.github.io/vida-forge/web/peso.html#en) accepts user-supplied nonnegative weights up to 4,294,967,295. After sorting and checking the gaps, it tests at most 654,080 triples. For each triple there is at most one possible remaining difference, since the gap of at least six exceeds the error window of five integers. A rejection includes both blocks and their additive errors. The [arithmetic criterion](../formal/MaskWitness.lean) is verified with `python formal/verify_boxes.py lean --checker`. The JavaScript implementation was also compared to direct enumeration on 600 smaller masks.
 
 Run `python -m review.dual_audit --full --node` to repeat both searches. To build the two offline demos and verification kit run `python -m scripts.census_release --out ../vida-forge-peso.zip`. Lean also verifies both reductions to finite candidate regions. Run `python formal/verify_boxes.py lean` to check 47 declarations including the [conditional conclusion](../formal/BandCertificate.lean). The two residual searches are explicit hypotheses there. They are checked by the external programs. The rational vertex computation independently checks the geometric inequalities. This is a reproducible project result with no external peer review or priority claim. A distinct sorted mask with the same minimal sum and no collisions would refute uniqueness. A valid mask with a smaller largest coefficient or smaller sum would refute the corresponding minimum.

@@ -58,6 +58,23 @@
     </div>
     <label><span data-en="Counterexample">Contraejemplo</span><select id="witness"></select></label>
   </section>
+  <section class="challenge" id="probar">
+    <h2 data-en="Try to find a smaller mask">Intenta encontrar una máscara menor</h2>
+    <p class="note" data-en="Enter four nonnegative integers up to 4,294,967,295. The verifier checks every possible difference for this model without sending your numbers anywhere.">Escribe cuatro enteros de 0 a 4.294.967.295. El verificador cubre todas las diferencias posibles del modelo sin enviar tus números a ningún sitio.</p>
+    <div id="entryweights">
+      <label><span data-en="Top left">Arriba izq.</span><input id="cw0" value="3" inputmode="numeric" maxlength="16"></label>
+      <label><span data-en="Top right">Arriba der.</span><input id="cw1" value="1146" inputmode="numeric" maxlength="16"></label>
+      <label><span data-en="Bottom left">Abajo izq.</span><input id="cw2" value="2307" inputmode="numeric" maxlength="16"></label>
+      <label><span data-en="Bottom right">Abajo der.</span><input id="cw3" value="443522" inputmode="numeric" maxlength="16"></label>
+    </div>
+    <div class="checkrow">
+      <button id="verify" data-en="Check weights">Comprobar pesos</button>
+      <button id="adopt" data-en="Use the example above">Usar el ejemplo de arriba</button>
+      <button id="useBest" data-en="Try the minimum">Probar el mínimo</button>
+    </div>
+    <div role="status" id="verdict" aria-live="polite" aria-atomic="true"></div>
+    <p class="note" data-en="Finding one tie is enough to reject a set of weights. To approve it the program must finish every check. Clipping or larger errors change the problem.">Un solo empate basta para descartar esos pesos. Para aprobarlos, el programa tiene que terminar todas las comprobaciones. Con recorte o errores mayores, el problema cambia.</p>
+  </section>
   <div class="notes">
     <article><h3 data-en="What does a single tie establish?">¿Qué prueba un solo empate?</h3><p data-en="One shared pair rules out a set of weights. To establish a minimum you must also rule out every smaller maximum. The proof combines a mathematical bound and two reproducible checks.">Una sola pareja compartida descarta esos pesos. Justificar un mínimo exige excluir también todas las opciones con un máximo menor. La prueba combina una cota matemática y dos comprobaciones reproducibles.</p></article>
     <article><h3 data-en="Conditions matter">Los supuestos importan</h3><p data-en="Four 8-bit grayscale values, nonnegative integer weights, independent errors of −1, 0 or +1 and no clipping. A camera with saturation, a different noise model or missing readings would need another test.">Cuatro valores de gris de ocho bits, pesos enteros no negativos, errores independientes de −1, 0 o +1 y sin recorte. Una cámara con saturación, otro ruido o lecturas ausentes necesitaría otra prueba.</p></article>

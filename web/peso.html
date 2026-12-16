@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-YNokllLuTyhGa80AAexV7EvnegihFExKIuWMAQqyVUk='; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ReQw1vigcfD2NXvZb6saLSvPr1KW2BkK4ZTrdq+f+/s='; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Una unidad · V.I.D.A. Forge</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' stroke='%23294ada' stroke-width='9' stroke-dasharray='2.16 2.16' fill='white'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23294ada'/%3E%3C/svg%3E">
 <style>*{box-sizing:border-box}
@@ -136,7 +136,23 @@ select{display:block;margin-top:5px;width:252px;padding:10px 8px;border-radius:7
 @media(max-width:1000px){.gridlab{grid-template-columns:minmax(0,1fr) minmax(0,1.14fr)}.images{gap:10px}.images p{font-size:12px}.two button{padding:9px 5px}.answer{padding:12px}.images p span{font-size:13px}}
 @media(max-width:840px){.gridlab{grid-template-columns:1fr}.last{display:block}.last select{width:100%}.last label{display:block;margin-top:13px}.grid{max-width:208px}.plot{padding-top:19px}.topx{margin:0 0 4px;padding-left:75px}.images>div{display:grid;justify-items:center}.images p{font-size:15px}}
 @media(max-width:510px){.heading h2{font-size:19px}.matrix{gap:3px}.vertical{font-size:11px}.key{gap:14px;font-size:13px}.images p{gap:4px}.images p span{font-size:12px}.ca,.cb{width:19px;height:22px}.last{padding:16px}.last h2{line-height:1.32}#weights b{font-size:14px}#panel{gap:3px;font-size:12px}#panel>.axis{padding-right:3px}.answer{font-size:14px}#panel button{font-size:13px}}
-@media(max-width:365px){.images p span{font-size:11px}.two button{font-size:13px}#weights b{font-size:12px}#panel{font-size:10px}.key{gap:8px}#matches{font-size:12px}.vertical{display:none}.topx{padding-left:55px}}</style>
+@media(max-width:365px){.images p span{font-size:11px}.two button{font-size:13px}#weights b{font-size:12px}#panel{font-size:10px}.key{gap:8px}#matches{font-size:12px}.vertical{display:none}.topx{padding-left:55px}}
+.challenge{margin-top:18px;padding:24px 26px}
+.challenge .note{margin-top:8px}
+#entryweights{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 15px}
+#entryweights label{font-weight:650;font-size:14px;min-width:0}
+#entryweights input{display:block;width:100%;min-width:0;font:640 17px ui-monospace,monospace;padding:10px;background:#f7faff;border:1px solid #a7b7d2;border-radius:7px;margin-top:4px}
+#entryweights input[aria-invalid=true]{border-color:#ab3218;background:#fff3eb}
+.checkrow{display:flex;gap:8px;flex-wrap:wrap}
+#verify{background:var(--blue);color:white;border-color:var(--blue)}
+#verdict{background:#f1f4fb;padding:16px 18px;color:var(--muted);font-size:15px;line-height:1.5;margin:16px 0 0;border-radius:10px;overflow-wrap:anywhere}
+#verdict.ok{background:#e6f6f0;color:#064d42}
+#verdict.no{background:#fff2dc;color:#683905}
+#verdict strong{font-size:17px}
+#verdict table{width:100%;border-collapse:collapse;text-align:left;margin-top:9px}
+#verdict th,#verdict td{border-top:1px solid #e4c99f;padding:7px 6px;vertical-align:top;font-variant-numeric:tabular-nums}
+@media(max-width:680px){.challenge{padding:16px}#entryweights{grid-template-columns:repeat(2,minmax(0,1fr))}.checkrow button{flex:auto}#verdict{padding:12px}#verdict table{font-size:13px}#verdict td,#verdict th{padding:6px 2px}#entryweights input{font-size:15px}}
+@media(max-width:480px){#verdict table,#verdict tbody,#verdict tr,#verdict td{display:block}#verdict th{display:none}#verdict tr{padding:5px 0}#verdict td{border:0;padding:1px 0}#verdict td:before{content:attr(data-t) " ";font-weight:700}#entryweights input{padding:9px 6px}}</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -188,6 +204,23 @@ select{display:block;margin-top:5px;width:252px;padding:10px 8px;border-radius:7
     </div>
     <label><span data-en="Counterexample">Contraejemplo</span><select id="witness"></select></label>
   </section>
+  <section class="challenge" id="probar">
+    <h2 data-en="Try to find a smaller mask">Intenta encontrar una máscara menor</h2>
+    <p class="note" data-en="Enter four nonnegative integers up to 4,294,967,295. The verifier checks every possible difference for this model without sending your numbers anywhere.">Escribe cuatro enteros de 0 a 4.294.967.295. El verificador cubre todas las diferencias posibles del modelo sin enviar tus números a ningún sitio.</p>
+    <div id="entryweights">
+      <label><span data-en="Top left">Arriba izq.</span><input id="cw0" value="3" inputmode="numeric" maxlength="16"></label>
+      <label><span data-en="Top right">Arriba der.</span><input id="cw1" value="1146" inputmode="numeric" maxlength="16"></label>
+      <label><span data-en="Bottom left">Abajo izq.</span><input id="cw2" value="2307" inputmode="numeric" maxlength="16"></label>
+      <label><span data-en="Bottom right">Abajo der.</span><input id="cw3" value="443522" inputmode="numeric" maxlength="16"></label>
+    </div>
+    <div class="checkrow">
+      <button id="verify" data-en="Check weights">Comprobar pesos</button>
+      <button id="adopt" data-en="Use the example above">Usar el ejemplo de arriba</button>
+      <button id="useBest" data-en="Try the minimum">Probar el mínimo</button>
+    </div>
+    <div role="status" id="verdict" aria-live="polite" aria-atomic="true"></div>
+    <p class="note" data-en="Finding one tie is enough to reject a set of weights. To approve it the program must finish every check. Clipping or larger errors change the problem.">Un solo empate basta para descartar esos pesos. Para aprobarlos, el programa tiene que terminar todas las comprobaciones. Con recorte o errores mayores, el problema cambia.</p>
+  </section>
   <div class="notes">
     <article><h3 data-en="What does a single tie establish?">¿Qué prueba un solo empate?</h3><p data-en="One shared pair rules out a set of weights. To establish a minimum you must also rule out every smaller maximum. The proof combines a mathematical bound and two reproducible checks.">Una sola pareja compartida descarta esos pesos. Justificar un mínimo exige excluir también todas las opciones con un máximo menor. La prueba combina una cota matemática y dos comprobaciones reproducibles.</p></article>
     <article><h3 data-en="Conditions matter">Los supuestos importan</h3><p data-en="Four 8-bit grayscale values, nonnegative integer weights, independent errors of −1, 0 or +1 and no clipping. A camera with saturation, a different noise model or missing readings would need another test.">Cuatro valores de gris de ocho bits, pesos enteros no negativos, errores independientes de −1, 0 o +1 y sin recorte. Una cámara con saturación, otro ruido o lecturas ausentes necesitaría otra prueba.</p></article>
@@ -196,6 +229,59 @@ select{display:block;margin-top:5px;width:252px;padding:10px 8px;border-radius:7
     <a href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/PESO-DOBLE.md" data-en="Proof and data ↗">Demostración y datos ↗</a></footer>
 </main>
 <script>const EX = {"negative":[3,1146,2307,443522],"positive":[3,1146,2307,443523],"difference":[190,-1,-192,1],"last":[{"weights":[3,12,3486,443514],"difference":[126,127,-255,2]},{"weights":[6,15,3489,443517],"difference":[126,127,-255,2]},{"weights":[3,3477,3486,443511],"difference":[255,-127,-128,2]},{"weights":[3,3477,3486,443512],"difference":[254,-127,-128,2]},{"weights":[3,3477,3486,443513],"difference":[253,-127,-128,2]},{"weights":[3,3477,3486,443514],"difference":[253,-127,-128,2]},{"weights":[3,3477,3486,443515],"difference":[255,-126,-129,2]},{"weights":[3,3477,3486,443516],"difference":[254,-126,-129,2]},{"weights":[3,3477,3486,443517],"difference":[254,-126,-129,2]},{"weights":[3,3477,3486,443518],"difference":[253,-126,-129,2]},{"weights":[3,3477,3486,443519],"difference":[255,-125,-130,2]},{"weights":[3,3477,3486,443520],"difference":[255,-125,-130,2]},{"weights":[3,3477,3486,443521],"difference":[254,-125,-130,2]},{"weights":[3,3477,3486,443522],"difference":[253,-125,-130,2]},{"weights":[6,3480,3489,443514],"difference":[254,-127,-128,2]},{"weights":[6,3480,3489,443515],"difference":[255,-126,-129,2]},{"weights":[6,3480,3489,443516],"difference":[255,-126,-129,2]},{"weights":[6,3480,3489,443517],"difference":[253,-127,-128,2]},{"weights":[6,3480,3489,443518],"difference":[254,-126,-129,2]},{"weights":[6,3480,3489,443519],"difference":[255,-125,-130,2]},{"weights":[6,3480,3489,443520],"difference":[255,-125,-130,2]},{"weights":[6,24,3507,443514],"difference":[125,125,-254,2]},{"weights":[6,3489,3507,443514],"difference":[253,-124,-130,2]},{"weights":[6,3489,3507,443520],"difference":[254,-123,-131,2]},{"weights":[12,3495,3513,443520],"difference":[254,-123,-131,2]}]};
+/* Buscar empates sin recorrer todos los bloques. JS usa enteros exactos hasta 2^53. */
+(function(root,factory){
+  if(typeof module==="object"&&module.exports)module.exports=factory();
+  else root.CheckWeights=factory();
+})(globalThis,function(){
+  "use strict";
+  const valid=w=>Number.isSafeInteger(w)&&w>=0&&w<=4294967295;
+  const sum=xs=>xs.reduce((s,v)=>s+v,0);
+  const dot=(w,x)=>x.reduce((s,v,j)=>s+w[j]*v,0);
+  // División euclídea. Evita truncar a 32 bits y corrige restos negativos.
+  function quotient(x,y){
+    const r=x%y;
+    return (x-r)/y - (r<0 ? 1:0);
+  }
+  function check(weights,maximum=255){
+    if(!Array.isArray(weights)||weights.length!==4||!Array.from(weights).every(valid)||
+       !Number.isInteger(maximum)||maximum<1||maximum>255)throw RangeError("weights");
+    const order=[0,1,2,3].sort((i,j)=>weights[i]-weights[j]);
+    const sorted=order.map(i=>weights[i]);
+    const [A,B,C,D]=sorted;
+    let trials=0;
+    function collision(delta){
+      const u=[0,0,0,0];
+      for(let j=0;j<4;j++)u[order[j]]=delta[j];
+      const x=u.map(k=>Math.max(k,0)),y=u.map(k=>Math.max(-k,0));
+      const a=[sum(x),dot(weights,x)],b=[sum(y),dot(weights,y)];
+      const common=a.map((r,i)=>Math.floor((r+b[i])/2));
+      const e=a.map((r,i)=>common[i]-r),g=b.map((r,i)=>common[i]-r);
+      if(Math.max(...x,...y)>maximum||!u.some(k=>k!==0)||[...e,...g].some(k=>Math.abs(k)>1))
+        throw Error("witness");
+      return {safe:false,first:x,second:y,clean:[a,b],common,errors:[e,g],trials};
+    }
+    if(A<3)return collision([1,0,0,0]);
+    for(let j=1;j<4;j++)if(sorted[j]-sorted[j-1]<3){
+      const delta=[0,0,0,0];delta[j]=1;delta[j-1]=-1;
+      return collision(delta);
+    }
+    const p=B-A,q=C-A,w=D-A;
+    // Si existe un par, al intercambiarlo podemos suponer d >= 0.
+    for(let d=0;d<=maximum;d++)for(let t=-2;t<=2;t++)for(let u=-maximum;u<=maximum;u++){
+      trials++;
+      const target=w*d+A*t-p*u;
+      // q >= 6. El intervalo de cinco enteros admite como máximo un múltiplo.
+      const v=quotient(target+2,q);
+      if(Math.abs(v)>maximum||q*v<target-2)continue;
+      const a=t+u+v-d;
+      if(Math.abs(a)>maximum||!(a||u||v||d))continue;
+      return collision([a,-u,-v,d]);
+    }
+    return {safe:true,trials};
+  }
+  return check;
+});
 (() => {
   "use strict";
   const $=id=>document.getElementById(id);
@@ -276,12 +362,72 @@ select{display:block;margin-top:5px;width:252px;padding:10px 8px;border-radius:7
     $("matches").classList.toggle("pass",both===0);
     (preferred||first).click();
   }
+  const fields=[0,1,2,3].map(j=>$("cw"+j));
+  let checked=false;
+  function resetChallenge(){
+    checked=false;
+    for(const input of fields)input.setAttribute("aria-invalid","false");
+    $("verdict").className="";
+    $("verdict").textContent=tr("Introduce los pesos y pulsa Comprobar pesos.","Enter the weights and select Check weights.");
+  }
+  function verify(){
+    const weights=fields.map(input=>{
+      const s=input.value.trim();
+      const n=/^[0-9]+$/.test(s)?Number(s):NaN;
+      const valid=Number.isSafeInteger(n)&&n>=0&&n<=4294967295;
+      input.setAttribute("aria-invalid",String(!valid));
+      return valid?n:null;
+    });
+    const out=$("verdict");
+    checked=true;
+    if(weights.includes(null)){
+      out.className="no";
+      out.textContent=tr("Revisa los campos marcados. Usa enteros sin separadores de miles.","Check the highlighted fields. Enter whole numbers without thousands separators.");
+      return;
+    }
+    const r=CheckWeights(weights);
+    out.className=r.safe?"ok":"no";
+    out.replaceChildren();
+    if(r.safe){
+      out.append(element("strong",tr("No hay empates dentro del modelo.","No ties under these assumptions.")));
+      out.append(element("p",num(r.trials)+tr(" casos de diferencias cubiertos. Máximo "," difference cases checked. Maximum ")+num(Math.max(...weights))+tr(" · suma "," · total ")+num(weights.reduce((a,b)=>a+b,0))+"."));
+    }else{
+      out.append(element("strong",tr("Empate en ","Tie at ")+fmt(r.common)));
+      const titles=[tr("Bloque","Block"),tr("Sin ruido","Clean"),tr("Errores","Errors")];
+      const table=element("table","");
+      const first=element("tr","");
+      for(const label of titles)first.append(element("th",label));
+      table.append(first);
+      for(const [j,x] of [r.first,r.second].entries()){
+        const row=element("tr","");
+        const values=["AB"[j]+"  ["+x.join(", ")+"]",fmt(r.clean[j]),r.errors[j].map(noise).join(", ")];
+        for(let k=0;k<3;k++){
+          const field=element("td",values[k]);field.dataset.t=titles[k];row.append(field);
+        }
+        table.append(row);
+      }
+      out.append(table);
+    }
+  }
+  function use(weights){
+    fields.forEach((box,j)=>{box.value=String(weights[j]);});
+    verify();
+  }
+  for(const input of fields){
+    input.addEventListener("input",resetChallenge);
+    input.addEventListener("keydown",e=>{if(e.key==="Enter")verify();});
+  }
+  $("verify").addEventListener("click",verify);
+  $("adopt").addEventListener("click",()=>use(mode<0?(mode===-1?EX.negative:EX.positive):EX.last[mode].weights));
+  $("useBest").addEventListener("click",()=>use(EX.positive));
+
   function translate(){
     for(const el of labels)el.textContent=el.dataset[en?"en":"es"];
     document.documentElement.lang=en?"en":"es";
     document.title=tr("Una unidad","One unit")+" · V.I.D.A. Forge";
     $("language").textContent=tr("English","Español");$("language").lang=en?"es":"en";
     build();
+    if(checked)verify();else resetChallenge();
   }
   $("down").addEventListener("click",()=>{mode=-1;build();});
   $("up").addEventListener("click",()=>{mode=-2;build();});

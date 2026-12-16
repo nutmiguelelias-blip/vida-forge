@@ -18,7 +18,8 @@ def render():
     style = "\n".join((WEB/f).read_text(encoding="utf8").strip()
                       for f in ("lecturas.css","peso.css"))
     data = json.dumps(sample,separators=(",",":")).replace("<","\\u003c")
-    script = "const EX = "+data+";\n"+(WEB/"peso.js").read_text(encoding="utf8").strip()
+    core = (WEB/"peso-core.js").read_text(encoding="utf8").strip()
+    script = "const EX = "+data+";\n"+core+"\n"+(WEB/"peso.js").read_text(encoding="utf8").strip()
     fingerprint = b64encode(sha256(script.encode()).digest()).decode()
     return text.replace("##HASH##",fingerprint).replace("##CSS##",style).replace("##PROGRAM##",script)
 

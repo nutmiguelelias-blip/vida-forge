@@ -44,3 +44,19 @@ select{display:block;margin-top:5px;width:252px;padding:10px 8px;border-radius:7
 @media(max-width:840px){.gridlab{grid-template-columns:1fr}.last{display:block}.last select{width:100%}.last label{display:block;margin-top:13px}.grid{max-width:208px}.plot{padding-top:19px}.topx{margin:0 0 4px;padding-left:75px}.images>div{display:grid;justify-items:center}.images p{font-size:15px}}
 @media(max-width:510px){.heading h2{font-size:19px}.matrix{gap:3px}.vertical{font-size:11px}.key{gap:14px;font-size:13px}.images p{gap:4px}.images p span{font-size:12px}.ca,.cb{width:19px;height:22px}.last{padding:16px}.last h2{line-height:1.32}#weights b{font-size:14px}#panel{gap:3px;font-size:12px}#panel>.axis{padding-right:3px}.answer{font-size:14px}#panel button{font-size:13px}}
 @media(max-width:365px){.images p span{font-size:11px}.two button{font-size:13px}#weights b{font-size:12px}#panel{font-size:10px}.key{gap:8px}#matches{font-size:12px}.vertical{display:none}.topx{padding-left:55px}}
+.challenge{margin-top:18px;padding:24px 26px}
+.challenge .note{margin-top:8px}
+#entryweights{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 15px}
+#entryweights label{font-weight:650;font-size:14px;min-width:0}
+#entryweights input{display:block;width:100%;min-width:0;font:640 17px ui-monospace,monospace;padding:10px;background:#f7faff;border:1px solid #a7b7d2;border-radius:7px;margin-top:4px}
+#entryweights input[aria-invalid=true]{border-color:#ab3218;background:#fff3eb}
+.checkrow{display:flex;gap:8px;flex-wrap:wrap}
+#verify{background:var(--blue);color:white;border-color:var(--blue)}
+#verdict{background:#f1f4fb;padding:16px 18px;color:var(--muted);font-size:15px;line-height:1.5;margin:16px 0 0;border-radius:10px;overflow-wrap:anywhere}
+#verdict.ok{background:#e6f6f0;color:#064d42}
+#verdict.no{background:#fff2dc;color:#683905}
+#verdict strong{font-size:17px}
+#verdict table{width:100%;border-collapse:collapse;text-align:left;margin-top:9px}
+#verdict th,#verdict td{border-top:1px solid #e4c99f;padding:7px 6px;vertical-align:top;font-variant-numeric:tabular-nums}
+@media(max-width:680px){.challenge{padding:16px}#entryweights{grid-template-columns:repeat(2,minmax(0,1fr))}.checkrow button{flex:auto}#verdict{padding:12px}#verdict table{font-size:13px}#verdict td,#verdict th{padding:6px 2px}#entryweights input{font-size:15px}}
+@media(max-width:480px){#verdict table,#verdict tbody,#verdict tr,#verdict td{display:block}#verdict th{display:none}#verdict tr{padding:5px 0}#verdict td{border:0;padding:1px 0}#verdict td:before{content:attr(data-t) " ";font-weight:700}#entryweights input{padding:9px 6px}}
