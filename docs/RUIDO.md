@@ -22,7 +22,7 @@ Con $M=255$ y $r=e=1$ la máscara suficiente es $(3,1146,2307,443523)$. Los dos 
 
 - Un millón de bloques de ocho bits, semilla 2644201. Perturbaciones de las dos lecturas entre −1 y +1 en nueve pares cíclicos. Hubo cero fallos de recuperación en esta prueba.
 - Con $M=1$ y error de radio 1 en ambas lecturas, se puede hacer mejor que la construcción general de peso máximo 39. Se descartaron todas las máscaras de máximo inferior a **21** y se validó $(9,15,18,21)$ por comparación de todos los pares. La posición cero y las cuatro entradas unitarias exigen el primer peso ≥3 y huecos ≥3. Restar un peso común sin conocer la suma verdadera cambiaría este problema.
-- El óptimo de los coeficientes para $M=255$ con ambas lecturas perturbadas queda abierto aquí. La corrección sin pérdidas exige recibir esas dos señales reales. Si el ruido supera las cotas, puede aparecer una respuesta plausible y equivocada.
+- El [estudio posterior del peso máximo y de la suma de los pesos](PESO-DOBLE.md) combina una cota geométrica con enumeración entera para $M=255$ y dos errores de radio uno. La corrección sin pérdidas exige recibir esas dos señales reales. Si el ruido supera las cotas, puede aparecer una respuesta plausible y equivocada.
 
 ### Verificación completa posterior
 
@@ -49,6 +49,6 @@ python formal/conexiones/verify.py
 
 ## English
 
-The first reading may now contain an integer error up to r as well. If v is the noiseless second measurement for a known sum, transmit $g(hv+s)$ with $h=2r+1$ and $g=2e+1$. Two successive rounding operations recover v and the true sum as above. The implementation follows the formal construction already included in the project. With two one-unit error bounds and 8-bit samples the sufficient mask is (3,1146,2307,443523). All nine error combinations were exercised across one million random blocks with no observed failures. The stored readings use 37 bits in two fixed-width fields. This alone provides no optimality claim for the largest coefficient.
+The first reading may now contain an integer error up to r as well. If v is the noiseless second measurement for a known sum, transmit $g(hv+s)$ with $h=2r+1$ and $g=2e+1$. Two successive rounding operations recover v and the true sum as above. The implementation follows the formal construction already included in the project. With two one-unit error bounds and 8-bit samples the sufficient mask is (3,1146,2307,443523). All nine error combinations were exercised across one million random blocks with no observed failures. The stored readings use 37 bits in two fixed-width fields. A [separate computer-assisted argument](PESO-DOBLE.md#english) establishes the minimum possible maximum coefficient and total weight.
 
 For four binary pixels and the same two error bounds, exhaustive search gives the smaller optimum 21 with weights (9,15,18,21). Removing a common weight requires knowing the true sum, which cannot be assumed in this version. The preceding table with exact sum records four separate finite searches. A failure outside the declared error bounds may be silent.

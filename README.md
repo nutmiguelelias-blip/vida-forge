@@ -2,6 +2,8 @@
 
 **[Prueba el experimento de los cuatro píxeles](https://nutmiguelelias-blip.github.io/vida-forge/medir.html)**. Pulsa **Un peso menos** y luego **Peso mínimo**. Dos bloques distintos dan la misma respuesta hasta que cambiamos una sola unidad de la segunda medición.
 
+**[Una unidad rompe el empate](https://nutmiguelelias-blip.github.io/vida-forge/web/peso.html)**. Observa cómo se confunden dos dibujos y prueba las 25 últimas máscaras descartadas. [Cotas de 443 523 y 446 979](docs/PESO-DOBLE.md) para dos lecturas con ruido entero. [Nota para imprimir](docs/PESO-DOBLE.es.pdf).
+
 **[Guarda las dos lecturas en 36 bits](https://nutmiguelelias-blip.github.io/vida-forge/web/lecturas.html)**. Cambia de diagonal y pega el código en otra copia. La suma sola admite ambas imágenes. [Dos censos con una T4](docs/CENSO.md) · [Cuaderno 05](notebooks/05_lecturas.ipynb).
 
 **[Elige dónde medir otra vez](https://nutmiguelelias-blip.github.io/vida-forge/medir.html#preguntar)**. Compara seis estrategias en una estrella de 72 pares o en una foto tuya que se queda en el navegador. [Lee el ejemplo](docs/ASK.md) y [comprueba el límite matemático](docs/ROBUST.md).
@@ -71,6 +73,8 @@ python -m pytest -q
 [Ficha de modelos](docs/MODEL_CARD.md) · [Ejecuciones y fallos](docs/RUNS.md) · [Cuaderno de cuatro píxeles](notebooks/04_ventanas.ipynb) · [Probar preferencias a ciegas](scripts/blind_review.py)
 
 ## English
+
+**[One unit breaks the tie](https://nutmiguelelias-blip.github.io/vida-forge/web/peso.html#en)**. Inspect 25 counterexamples and the [computer-assisted minimum for two noisy measurements](docs/PESO-DOBLE.md#english). [Printable note](docs/PESO-DOBLE.en.pdf).
 
 **[Archive both readings in 36 bits](https://nutmiguelelias-blip.github.io/vida-forge/web/lecturas.html#en)**. Test the two diagonals, change a bit and [inspect two exhaustive T4 runs](docs/CENSO.md#english) or [open notebook 05](notebooks/05_lecturas.ipynb).
 

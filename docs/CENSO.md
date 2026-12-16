@@ -18,7 +18,7 @@ Se admiten todos los bloques $x=(a,b,c,d)\in\{0,\ldots,255\}^4$. Para un solo ca
 
 Con dos campos crudos, la suma recibida tiene 1 023 valores. Su desplazamiento en el fichero es $y+1$. La [ley de ventanas](../formal/conexiones/Ley.lean) y el [resultado de anchura](../formal/conexiones/Anchura.lean) establecen el mínimo de 10 y 27 bits en este modelo. La ventana central de sumas 509, 510 y 511 reúne $W=33\,554\,176$ originales. Todos pueden dar $y=510$. Hace falta distinguir tres valores de la otra lectura por cada original. De ahí salen los 100 662 528 niveles auxiliares necesarios cuando se permite una función libre.
 
-La [máscara lineal](RUIDO.md) $f(x)=3a+1146b+2307c+443523d$ necesita 113 979 648 niveles de rango bruto, incluidos los errores. La lista circular usa 100 662 528, un 11,68 % menos de niveles. Ambas necesitan 27 bits para su campo auxiliar. La lista requiere calcular un índice del bloque original. Ese cálculo no es una lectura óptica lineal.
+La [máscara lineal](RUIDO.md) $f(x)=3a+1146b+2307c+443523d$ necesita 113 979 648 niveles de rango bruto, incluidos los errores. La lista circular usa 100 662 528, un 11,68 % menos de niveles. Ambas necesitan 27 bits para su campo auxiliar. El [estudio de pesos](PESO-DOBLE.md) establece el mínimo del intervalo lineal con coeficientes enteros no negativos. La lista requiere calcular un índice del bloque original. Ese cálculo no es una lectura óptica lineal.
 
 ## Cuenta exacta del archivo
 

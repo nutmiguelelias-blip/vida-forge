@@ -6,7 +6,6 @@ import json
 import os
 import re
 import subprocess
-import sys
 
 ROOT = Path(__file__).resolve().parent
 SOURCE = ROOT / "conexiones"
@@ -14,7 +13,12 @@ NAMES = ["casos", "separa", "cantidad", "minimo36", "grupo",
          "cinco_en_22_bytes", "lineal", "niveles_y_archivo"]
 
 
-def check(lean):
+def check(lean, *, band=False):
+    file = "DualBand.lean" if band else "JointArchive.lean"
+    names = ["sin_colision","huecos","acota","identidad","empaque",
+             "identidad_corta","empaque_corto","triangular","tres","gira",
+             "tres_lados","bajar_uno"] if band else NAMES
+    namespace = "BandaDoble" if band else "Archivo"
     version = subprocess.check_output([lean, "--version"], text=True).strip()
     print(version)
     if "4.36.0" not in version:
@@ -33,22 +37,27 @@ def check(lean):
             (work/(name+".lean")).write_bytes(raw)
             subprocess.run([lean,"-j1","-o",name+".olean",name+".lean"],
                            env=env,cwd=work,check=True,stdout=subprocess.DEVNULL)
-        raw = (ROOT/"JointArchive.lean").read_bytes().replace(b"\r\n",b"\n")
-        print("JointArchive.lean",sha256(raw).hexdigest(),flush=True)
-        (work/"JointArchive.lean").write_bytes(raw)
-        proc = subprocess.run([lean,"-j1","JointArchive.lean"],cwd=work,env=env,
+        raw = (ROOT/file).read_bytes().replace(b"\r\n",b"\n")
+        print(file,sha256(raw).hexdigest(),flush=True)
+        (work/file).write_bytes(raw)
+        proc = subprocess.run([lean,"-j1",file],cwd=work,env=env,
                               encoding="utf8",capture_output=True)
         out = proc.stdout+proc.stderr
         print(out,end="")
         if proc.returncode or "warning:" in out or "sorryAx" in out:
             raise RuntimeError("Falló la verificación.")
-        deps = re.findall(r"'Vida\.Archivo\.(\w+)' depends on axioms: \[([^\]]*)\]",out)
-        if [name for name,_ in deps] != NAMES:
-            raise RuntimeError("No figuran los ocho resultados esperados.")
-        for _, names in deps:
-            if set(names.split(", ")) - {"propext", "Classical.choice", "Quot.sound"}:
+        deps = re.findall(rf"'Vida\.{namespace}\.(\w+)' depends on axioms: \[([^\]]*)\]",out)
+        if [name for name,_ in deps] != names:
+            raise RuntimeError("No figuran todos los resultados esperados.")
+        for _, axioms in deps:
+            if set(axioms.split(", ")) - {"propext", "Classical.choice", "Quot.sound"}:
                 raise RuntimeError("La prueba requiere axiomas adicionales.")
 
 
 if __name__ == "__main__":
-    check(sys.argv[1] if len(sys.argv)>1 else "lean")
+    from argparse import ArgumentParser
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("lean", nargs="?", default="lean")
+    parser.add_argument("--band", action="store_true", help="Comprobar el lema de la banda.")
+    args = parser.parse_args()
+    check(args.lean,band=args.band)

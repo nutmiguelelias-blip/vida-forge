@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-##HASH##'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Una unidad · V.I.D.A. Forge</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' stroke='%23294ada' stroke-width='9' stroke-dasharray='2.16 2.16' fill='white'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23294ada'/%3E%3C/svg%3E">
+<style>##CSS##</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="https://nutmiguelelias-blip.github.io/vida-forge/"><i aria-hidden="true"></i>V.I.D.A. <b>Forge</b></a>
+  <nav><a class="paper" href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/PESO-DOBLE.md" data-en="Read the proof">Ver la demostración</a><button id="language" lang="en">English</button></nav>
+</div></header>
+<main class="wrap">
+  <p class="tag" data-en="LAB 06   /   MEASUREMENT ERRORS">LAB 06   /   ERRORES DE MEDIDA</p>
+  <h1 data-en="One unit breaks the tie">Una unidad rompe el empate</h1>
+  <p class="lead" data-en="Two drawings can leave exactly the same record. Increase the last weight by one and see what changes. Each sensor can be off by one in either direction.">Dos dibujos distintos pueden dejar exactamente el mismo registro. Sube el último peso una unidad y observa qué cambia. Cada sensor puede equivocarse en uno hacia arriba o hacia abajo.</p>
+  <div class="gridlab">
+    <section class="board">
+      <h2 data-en="Which drawing was it?">¿Cuál de los dos era?</h2>
+      <div class="images">
+        <div><div class="grid" id="u"></div><p><b class="ca">A</b> <span id="eu"></span></p></div>
+        <div><div class="grid" id="v"></div><p><b class="cb">B</b> <span id="ev"></span></p></div>
+      </div>
+      <p class="note" data-en="The first reading adds the four intensities. For the other, multiply each pixel by its weight and add the results. Read across each row, starting at the top.">La primera lectura suma los cuatro valores. Para la otra, multiplica cada píxel por su peso y suma los resultados. Lee de izquierda a derecha, empezando arriba.</p>
+      <h3 class="wTitle" data-en="Four weights">Cuatro pesos</h3>
+      <div id="weights"></div>
+      <div class="two">
+        <button id="down" aria-pressed="true" data-en="One less">Uno menos</button>
+        <button id="up" aria-pressed="false" data-en="Minimum that works">Mínimo que funciona</button>
+      </div>
+    </section>
+    <section class="plot">
+      <div class="heading">
+        <h2 data-en="Possible readings">Lecturas posibles</h2>
+        <span id="matches"></span>
+      </div>
+      <div class="key">
+        <span class="ka" data-en="Only A">Solo A</span><span class="kb" data-en="Only B">Solo B</span><span class="kab" data-en="Both">Ambos</span>
+      </div>
+      <div class="topx" data-en="Received sum →">Suma recibida →</div>
+      <div class="matrix">
+        <div class="vertical" data-en="Weighted reading">Lectura con pesos</div>
+        <div id="panel"></div>
+      </div>
+      <div class="answer" aria-live="polite" aria-atomic="true">
+        <strong id="answer"></strong>
+        <p id="explain"></p>
+      </div>
+      <p class="note" data-en="Select any coloured cell. Each drawing can reach nine cells. Only the shared cells make it impossible to decide between these two.">Toca una casilla de color. Cada dibujo puede llegar a nueve casillas. Solo las compartidas impiden decidir entre estos dos.</p>
+    </section>
+  </div>
+  <section class="last">
+    <div><h2 data-en="Try the last 25 rejected masks">Prueba las 25 últimas máscaras descartadas</h2>
+      <p data-en="Choose a case to see two different sources that would give the same readings. These pairs were computed from the published differences.">Elige un caso para ver dos originales diferentes que darían las mismas lecturas. Los pares se calcularon a partir de las diferencias publicadas.</p>
+    </div>
+    <label><span data-en="Counterexample">Contraejemplo</span><select id="witness"></select></label>
+  </section>
+  <div class="notes">
+    <article><h3 data-en="What does a single tie establish?">¿Qué prueba un solo empate?</h3><p data-en="One shared pair rules out a set of weights. To establish a minimum you must also rule out every smaller maximum. The proof combines a mathematical bound and two reproducible checks.">Una sola pareja compartida descarta esos pesos. Justificar un mínimo exige excluir también todas las opciones con un máximo menor. La prueba combina una cota matemática y dos comprobaciones reproducibles.</p></article>
+    <article><h3 data-en="Conditions matter">Los supuestos importan</h3><p data-en="Four 8-bit grayscale values, nonnegative integer weights, independent errors of −1, 0 or +1 and no clipping. A camera with saturation, a different noise model or missing readings would need another test.">Cuatro valores de gris de ocho bits, pesos enteros no negativos, errores independientes de −1, 0 o +1 y sin recorte. Una cámara con saturación, otro ruido o lecturas ausentes necesitaría otra prueba.</p></article>
+  </div>
+  <footer><a href="https://nutmiguelelias-blip.github.io/vida-forge/web/lecturas.html" data-en="Store the readings in 36 bits">Guardar las lecturas en 36 bits</a>
+    <a href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/PESO-DOBLE.md" data-en="Proof and data ↗">Demostración y datos ↗</a></footer>
+</main>
+<script>##PROGRAM##</script>
+</body>
+</html>

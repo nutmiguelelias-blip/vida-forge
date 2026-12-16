@@ -1,0 +1,14 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+DualBand.lean 370329ef1e14ea832c8cd5ce68eebd9d9652bf1c9b1dcdb85da591aa94c11778
+'Vida.BandaDoble.sin_colision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.huecos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.acota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.identidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.empaque' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.identidad_corta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.empaque_corto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.gira' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.tres_lados' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.bajar_uno' depends on axioms: [propext, Classical.choice, Quot.sound]
