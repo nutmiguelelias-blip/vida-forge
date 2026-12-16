@@ -1,0 +1,13 @@
+{
+  "additional": 288,
+  "hashes": {
+    "bounds": "c3af4926fa9a07fba4afb6bb93769e52dadc0a683d52854a5af33e782b3ca3d6",
+    "choices": "63b14cb9af0ae3bfe897c7d16305360257913a6b13643bd9597a9f2f0d3cd0a9",
+    "estimates": "8beded9fda6b58de0cd7e33027a5c3d534d80cc6f3f47d2d080df860e4a818ee",
+    "native": "9e3759c153a021f730c1165b3656ce9cf38c7ee418a4e1802e89eb2b1deb3404",
+    "rank": "66d28eac6a49db731392209622f0606a28405c939763906a0f8a7b1063719f2c",
+    "secondary": "d511e7af9f612d5c6128b10bffb99cceaef5fd28633e8dcf04e95dee0312d6f6"
+  },
+  "proposals": 288,
+  "variants": 3168
+}
