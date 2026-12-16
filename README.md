@@ -1,5 +1,7 @@
 # V.I.D.A. Forge
 
+**[Mira qué cambió en 80 fotografías](https://nutmiguelelias-blip.github.io/vida-forge/web/evidencia.html?study=digital)**. Cambia de método y de rival para ver las ganancias y las pérdidas. En el examen con sumas ya medidas y un bit adicional por bloque en promedio, las dos rondas simuladas redujeron el error un **23,08 %** y el código digital un **43,45 %** frente a 1 638 consultas exactas por bordes. El emisor tenía otra fuente de información. [Resultados y límites](docs/WAVE-RESULTS.md) · [Estudios](#estudios) · [English](#english)
+
 **[Prueba el experimento de los cuatro píxeles](https://nutmiguelelias-blip.github.io/vida-forge/medir.html)**. Pulsa **Un peso menos** y luego **Peso mínimo**. Dos bloques distintos dan la misma respuesta hasta que cambiamos una sola unidad de la segunda medición.
 
 **[Una unidad rompe el empate](https://nutmiguelelias-blip.github.io/vida-forge/web/peso.html)**. Observa cómo se confunden dos dibujos, prueba 25 contraejemplos o [introduce tus propios pesos](https://nutmiguelelias-blip.github.io/vida-forge/web/peso.html#probar). [Cotas de 443 523 y 446 979](docs/PESO-DOBLE.md) para dos lecturas con ruido entero. [Nota para imprimir](docs/PESO-DOBLE.es.pdf).
@@ -14,7 +16,7 @@
 
 **[Envía el ejemplo de 256 × 256](docs/PACKET.md)**. Python genera un paquete de 63 488 bytes y otro proceso lo lee sin tener acceso a la foto original. La reconstrucción es con pérdida. [Coste, fallos y control digital](docs/DIGITAL-TEST.md).
 
-[Laboratorio interactivo](https://nutmiguelelias-blip.github.io/vida-forge/) · [Comparar dos imágenes](https://nutmiguelelias-blip.github.io/vida-forge/comparar.html) · [Descargar sin conexión](https://github.com/nutmiguelelias-blip/vida-forge/releases/download/v0.2.0/vida-forge-web.zip) · [English](#english)
+[Laboratorio interactivo](https://nutmiguelelias-blip.github.io/vida-forge/) · [Comparar dos imágenes](https://nutmiguelelias-blip.github.io/vida-forge/comparar.html) · [Descargar sin conexión](https://github.com/nutmiguelelias-blip/vida-forge/releases/latest/download/vida-forge-web.zip) · [English](#english)
 
 [Abrir en Hugging Face](https://huggingface.co/spaces/Mikimouse2298/vida-forge) · [Ficha reversible](https://nutmiguelelias-blip.github.io/vida-forge/ficha.html) · [Mediciones](https://nutmiguelelias-blip.github.io/vida-forge/medir.html) · [Pruebas en Lean](formal/conexiones/GUIA.md)
 
@@ -32,6 +34,21 @@
 | Ciencia | [Cuenta los originales compatibles](formal/conexiones/GUIA.md) antes de diseñar un instrumento. Así puedes detectar preguntas que sus lecturas dejarían sin respuesta. | Comprobar los supuestos del modelo con el instrumento físico. |
 
 [**V.I.D.A. Carta**](https://nutmiguelelias-blip.github.io/vida-chart/) es la herramienta independiente para medir cuánto detalle de una carta impresa conserva una fotografía.
+
+## Estudios
+
+| Pregunta | Español | English |
+| --- | --- | --- |
+| I. ¿Qué se pierde al proteger un píxel? | [Artículo](docs/ARTICLE.md) · [PDF](docs/ARTICLE.es.pdf) | [Paper](docs/ARTICLE.en.md) · [PDF](docs/ARTICLE.en.pdf) |
+| II. ¿Dónde conviene volver a mirar? | [Artículo](docs/VENTANAS.md) · [PDF](docs/VENTANAS.es.pdf) | [Paper](docs/VENTANAS.en.md) · [PDF](docs/VENTANAS.en.pdf) |
+| III. ¿Cuánto ayuda un bit más? | [Artículo](docs/PISTAS.md) · [PDF](docs/PISTAS.es.pdf) | [Paper](docs/PISTAS.en.md) · [PDF](docs/PISTAS.en.pdf) |
+| Dos lecturas con error de hasta una unidad | [Prueba](docs/PESO-DOBLE.md) · [PDF](docs/PESO-DOBLE.es.pdf) | [Proof](docs/PESO-DOBLE.md#english) · [PDF](docs/PESO-DOBLE.en.pdf) |
+
+- **Generación.** Ninguna de las [30 cartas nativas](https://nutmiguelelias-blip.github.io/vida-forge/web/nativas.html) pasó los cinco controles iniciales. El propio [lector falló](docs/TEXT-RESULTS.md) en algunos casos. En la reconstrucción de 16 fotos, contar posibilidades ayudó a elegir dónde volver a medir. Usar el mismo criterio para guiar a FLUX.2 Klein Base dio un 7,09 % más de error que aplicar una intensidad uniforme.
+- **Información.** El [barrido de nueve a un bit](docs/RATE-RESULTS.md) mostró que la estrategia por grupos necesitó dos bits en promedio para cruzar el 20 % y tres para que lo alcanzara también el límite inferior simultáneo. Después se probaron otros métodos en [80 fotos distintas](docs/WAVE-RESULTS.md). Los lotes y los emisores son diferentes.
+- **Alcance.** El intervalo de las dos rondas depende de [cómo se agrupen las escenas](docs/SENSITIVITY.md). Con el original en el emisor digital se redujo el error medio, aunque hubo menos bloques exactos. Cuando era posible dedicar **todo** el espacio a almacenar la foto, [JPEG 4:4:4 ganó en las 80](docs/ARCHIVE-CONTROL.md).
+
+[Predicciones refutadas y controles](docs/FORECASTS.md) · [Repetir los contrastes](review/check_tables.py) · [Contribuciones y límites](docs/CONTRIBUTIONS.md)
 
 ## Componentes
 
@@ -74,13 +91,17 @@ python -m pytest -q
 
 ## English
 
+**[Explore the 80-image test](https://nutmiguelelias-blip.github.io/vida-forge/web/evidencia.html?lang=en&study=digital)**. A two-pass measurement simulation lowered mean squared error by **23.08%** against the fixed edge control. A digital sender with access to the original reduced it by **43.45%**. Both used one additional bit per four-pixel block on average after 61,440 bytes of measured sums. [Results and sensitivity](docs/WAVE-RESULTS.md#english) · [Predictions and misses](docs/FORECASTS.md#english).
+
+In [Study II](docs/VENTANAS.en.md), ranking possible originals helped choose a measurement but worsened generator guidance against uniform guidance. Inspect the [30 generated charts](https://nutmiguelelias-blip.github.io/vida-forge/web/nativas.html?lang=en) and [the nine-to-one-bit sweep](docs/RATE-RESULTS.md#english). [Study III](docs/PISTAS.en.md) tests fresh photos under different sensing assumptions. When all bytes could go to storage, [JPEG 4:4:4 won every whole-file comparison](docs/ARCHIVE-CONTROL.md#english). [All illustrated PDFs](#estudios).
+
 **[One unit breaks the tie](https://nutmiguelelias-blip.github.io/vida-forge/web/peso.html#en)**. Inspect 25 counterexamples and the [computer-assisted minimum for two noisy measurements](docs/PESO-DOBLE.md#english). [Printable note](docs/PESO-DOBLE.en.pdf).
 
 **[Archive both readings in 36 bits](https://nutmiguelelias-blip.github.io/vida-forge/web/lecturas.html#en)**. Test the two diagonals, change a bit and [inspect two exhaustive T4 runs](docs/CENSO.md#english) or [open notebook 05](notebooks/05_lecturas.ipynb).
 
 **[What is lost when we protect a pixel?](docs/ARTICLE.en.md)** · [Illustrated paper in PDF](docs/ARTICLE.en.pdf) · [Spanish edition](docs/ARTICLE.md)
 
-[Offline ZIP and individual tools](https://github.com/nutmiguelelias-blip/vida-forge/releases/tag/v0.2.0) · [Model card](docs/MODEL_CARD.md#english) · [Run log](docs/RUNS.md#english) · [CPU notebook](notebooks/04_ventanas.ipynb)
+[Offline ZIP and individual tools](https://github.com/nutmiguelelias-blip/vida-forge/releases/latest) · [Model card](docs/MODEL_CARD.md#english) · [Run log](docs/RUNS.md#english) · [CPU notebook](notebooks/04_ventanas.ipynb)
 
 [Choose where to measure again](https://nutmiguelelias-blip.github.io/vida-forge/medir.html#preguntar). Compare six strategies on a 72-pair star or a photo that stays in your browser. [See the teaching example](docs/ASK.md#english) and [the worst-case decision rule](docs/ROBUST.md#english).
 

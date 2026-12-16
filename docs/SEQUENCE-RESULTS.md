@@ -60,7 +60,7 @@ G33 P1–P4 eran controles informados de reproducción de [seis estados](SIX-STA
 
 Los cierres de [mensajes](../results/sequence/messages.json), [salidas](../results/sequence/predictions.json) y [redondeo](../results/sequence/rounding/lock.json) se registraron antes de puntuar. La [segunda implementación](../review/sequence_check.py) verificó 440 reconstrucciones, 240 mapas, 9 240 preguntas con retorno y 26 contrastes con 20 000 remuestras. [Registro](../results/sequence/review.json) · [Tiempos](../results/sequence/costs.json). Es una comprobación por otro algoritmo del mismo proyecto, sin evaluadores humanos. La emisión duró 401 s y la lectura repetida completa 488 s en una CPU local. Tras una interrupción de la aplicación se conservó la copia parcial. Las 510 salidas ya escritas coincidieron al repetir y no se contó la copia como otra muestra. El registro de tiempos no incluye el trabajo interrumpido.
 
-Estas cifras usan el lote declarado de veinte objetos. El cotejo de similitud con exámenes anteriores protege sus calendarios de apertura y se documenta por separado al cierre conjunto. Ninguna de estas veinte fotos forma parte del contraste original de dieciséis de G31.
+Estas cifras usan el lote declarado de veinte objetos. Al cerrar las pruebas se [compararon 720 pares](../results/sequence/overlap.json) con los lotes previos. La distancia mínima entre huellas fue 14 y ninguna pareja activó la regla de exclusión. Ninguna de estas veinte fotos forma parte del contraste original de dieciséis de G31.
 
 ## English
 
@@ -69,3 +69,5 @@ The registered adaptive policy reduced mean RGB squared error by 6.60% against t
 ![Paired image-level results and coverage](figures/pregunta-en.svg)
 
 The 10% lowest-dispersion subset had higher error than the whole image in every case. Finite support can collapse to an incorrect answer. G33C restored consistency for all 142 failed comparisons at zero extra measurement cost. Of the 141 modified blocks, 95 improved, 42 worsened and 4 tied. The mean error change was inconclusive. These are simulated measurements on existing files and internal reproductions, without human or physical-camera validation.
+
+The [late overlap check](../results/sequence/overlap.json) compared 720 pairs with previous sets. The closest fingerprint distance was 14 and no pair met the exclusion rule.

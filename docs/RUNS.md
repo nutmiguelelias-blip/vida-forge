@@ -4,13 +4,19 @@
 
 - Los [censos de lecturas enteras](CENSO.md) usaron una Tesla T4 en Google Colab para dos pruebas CUDA sin fotos ni pesos. Se comprobaron los mismos 38 654 705 664 casos por diseño, con cero fallos registrados. El tiempo de cálculo fue de 7,06 y 15,66 segundos. Las pruebas de generación y aprendizaje tienen su propio registro de hardware.
 
-**Klein rápido** produjo 18 salidas en ocho escenarios. **Klein Base** produjo tres variantes de una sola descripción con la misma semilla. Sus tiempos cubren operaciones distintas y no permiten comparar velocidades. La tabla usa punto decimal, segundos y bytes.
+- En el [estudio II](VENTANAS.md) se generaron 30 cartas a partir del texto, incluidas seis de Tiny-SD. Con lectura parcial, la GTX 1650 procesó las 40 tandas de Base y la ampliación de 20 para el redondeo. [Registro por escena](../results/windows/tables/costs.csv).
+- El [estudio III](PISTAS.md) incluye el [coste del contador simulado](../results/wave/costs.json), las [propuestas digitales](../results/digital/costs.json) y una [comparación posterior de archivos completos](ARCHIVE-CONTROL.md). Cada alternativa contabiliza etapas distintas. No se midió consumo eléctrico.
+
+En la primera serie, **Klein rápido** produjo 18 salidas en ocho escenarios. **Klein Base** produjo tres variantes de una sola descripción con la misma semilla. Sus tiempos cubren operaciones distintas y no permiten comparar velocidades. La tabla usa punto decimal, segundos y bytes.
 
 ## English
 
 - The [integer reading censuses](CENSO.md#english) ran two CUDA checks on a Tesla T4 in Google Colab. They covered the same 38,654,705,664 cases per design, with zero observed errors. Computation took 7.06 and 15.66 seconds. Generation and training experiments have separate hardware records.
 
-**Fast Klein** produced 18 outputs across eight scenarios. **Klein Base** produced three variants of one prompt with the same seed. Their timers cover different operations and cannot support a speed comparison. The table uses decimal points, seconds and bytes.
+- [Study II](VENTANAS.en.md) used 30 text-only charts, including six Tiny-SD outputs. For conditional reconstruction a GTX 1650 processed the 40 Base batches and 20 rounding batches. [Scene log](../results/windows/tables/costs.csv).
+- [Study III](PISTAS.en.md) reports the [simulated counter](../results/wave/costs.json), [digital proposals](../results/digital/costs.json) and a [post hoc whole-file control](ARCHIVE-CONTROL.md#english). Timers cover different stages. Electricity consumption was not measured.
+
+In the initial series, **Fast Klein** produced 18 outputs across eight scenarios. **Klein Base** produced three variants of one prompt with the same seed. Their timers cover different operations and cannot support a speed comparison. The table uses decimal points, seconds and bytes.
 
 ## Mediciones / Measurements
 

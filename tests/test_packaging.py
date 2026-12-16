@@ -1,5 +1,7 @@
 """Pruebas del paquete distribuible, sin navegador ni conexiones de red."""
 import re
+import posixpath
+from urllib.parse import urlsplit
 from base64 import b64encode
 from hashlib import sha256
 from zipfile import ZipFile
@@ -67,7 +69,9 @@ def test_local_links_and_allowlist(bundle):
             if name.endswith(".html"):
                 for link in re.findall(r'(?:href|src)="([^"]+)"', archive.read(name).decode()):
                     if not link.startswith(("https://", "data:", "#")):
-                        assert link.split("#")[0] in names
+                        # En web/ la página resuelve el enlace desde su propia carpeta.
+                        path = posixpath.join(posixpath.dirname(name), urlsplit(link).path)
+                        assert posixpath.normpath(path) in names, (name, link)
             elif name.endswith(".png"):
                 assert name.startswith(("web/demo/", "docs/figures/"))
             else:

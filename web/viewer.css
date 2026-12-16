@@ -112,3 +112,19 @@ details p {margin-top:10px;font-size:14px}
 .vida-coffee a { color:#1f409c; text-decoration:underline; text-underline-offset:3px; font:inherit; font-weight:650 }
 html[lang^="es"] .vida-coffee [lang="en"], html[lang^="en"] .vida-coffee [lang="es"] { display:none }
 @media print { .vida-coffee { display:none } }
+.more{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.more>a{background:white;display:flex;align-items:center;gap:16px;padding:19px 17px;border-radius:13px;border:1px solid var(--line);font-weight:420;min-width:0}
+.more>a:hover{border-color:#7489db;text-decoration:none;background:#fafbff}
+.more b{display:block;color:var(--blue);font-size:16px;margin-bottom:5px}
+.more div span{display:block;font-size:14px;line-height:1.45;color:var(--gray)}
+.more .icon{height:40px;width:40px;flex:none}
+.tiles{background:linear-gradient(90deg,transparent 46%,white 46% 54%,transparent 54%),linear-gradient(transparent 46%,white 46% 54%,transparent 54%),conic-gradient(#c5d2fd 0 25%,#2444c7 0 50%,#c5d2fd 0 75%,#2444c7 0);border-radius:6px}
+.star{border-radius:50%;background:radial-gradient(white 0 14%,#2444c7 15% 17%,transparent 18%),repeating-conic-gradient(var(--blue) 0 8deg,transparent 8deg 16deg)}
+.chart{border-radius:4px;background:linear-gradient(#d8e2ff 0 55%,#2444c7 55%);clip-path:polygon(0 36%,25% 36%,25% 100%,37% 100%,37% 15%,62% 15%,62% 100%,75% 100%,75% 0,100% 0,100% 100%,0 100%)}
+.more-footer{display:flex;justify-content:center;gap:9px 25px;flex-wrap:wrap;padding:6px 0;color:var(--blue)}
+@media(max-width:900px){.more{grid-template-columns:1fr;gap:10px}.more>a{padding:15px 18px}.more .icon{height:34px;width:34px}}
+@media(max-width:440px){.more-footer{display:grid;text-align:center}.more b{font-size:15px}}
+
+.masks{background:linear-gradient(to right,#254ccf 0 39%,#f4b854 39% 61%,#08746c 61%);border-radius:4px;mask-image:repeating-linear-gradient(to bottom,#000 0 11px,transparent 11px 14px)}
+.bars{background:linear-gradient(90deg,#254ccf 0 35%,#09776e 35% 100%);border-radius:3px;mask-image:repeating-linear-gradient(to right,#000 0 4px,transparent 4px 6px)}
+@media(min-width:901px){.more{grid-template-columns:repeat(6,minmax(0,1fr))}.more>a{grid-column:span 2}.more>a:nth-child(n+4){grid-column:span 3}}

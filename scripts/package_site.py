@@ -16,6 +16,15 @@ PORTABLE = {
     "ficha.html": ("web/ficha.css", ("web/vft.js", "web/ficha-example.js", "web/ficha.js")),
 }
 PAGES = ("index.html", "generacion.html", *PORTABLE)
+
+# Esta lista sirve a los dos empaquetadores. Incluye los guiones y los estilos
+# de cada herramienta que enlaza la portada, sin recoger archivos del usuario.
+EXPERIMENTS = (
+    "web/decidir.html", "web/decidir.css", "web/decidir-core.js", "web/decidir.js",
+    "web/peso.html", "web/lecturas.html", "web/lecturas.css", "web/lecturas-core.js",
+    "web/lecturas.js", "web/nativas.html", "web/evidencia.html",
+)
+
 ASSETS = (
     "LICENSE", "docs/figures/README.md", "web/viewer.css", "web/viewer.js",
     "web/gallery.css", "web/gallery.js", "web/gallery-data.js", "web/demo/data.js",
@@ -45,6 +54,7 @@ See LICENSE for code and docs/figures/README.md for image credits.
 def site_files():
     yield from PAGES
     yield from ASSETS
+    yield from EXPERIMENTS
     for css, scripts in PORTABLE.values():
         yield css
         yield from scripts

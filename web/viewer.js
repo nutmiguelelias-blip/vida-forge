@@ -2,6 +2,19 @@
 const $ = id => document.getElementById(id);
 const scenes = ["blur", "noise", "down2", "missing", "pair"];
 const words = {
+  playTitle:["Juega con cuatro casillas","Try four tiles"],
+  playSub:["Decide qué preguntar con la información que tienes.","Choose the next question using what you know."],
+  inspectTitle:["Examina 30 generaciones","Inspect 30 generations"],
+  inspectSub:["Compara cada dibujo y la corrección hecha por código.","Compare each drawing with its scripted correction."],
+  proofTitle:["Consulta los resultados","Check the results"],
+  proofSub:["Cambia el presupuesto y revisa qué fotos perdieron.","Vary the budget and find the images that lost detail."],
+  maskTitle:["Una unidad rompe el empate","One unit breaks the tie"],
+  maskSub:["Mira el punto exacto donde se confunden dos dibujos y prueba 25 contraejemplos.","Find the exact reading where two drawings become indistinguishable and try 25 counterexamples."],
+  jointTitle:["Abre un archivo de 36 bits","Open a 36-bit archive"],
+  jointSub:["Recupera cuatro píxeles y las dos lecturas que tomó el instrumento, con su ruido.","Recover four pixels and the two noisy readings recorded by the instrument."],
+  packetTitle:["Paquete fotográfico en Python ↗","Python image packet ↗"],
+  articles:["Estudios en PDF ↗","Research papers ↗"],
+  thanks:["Quién participó ↗","Contributors ↗"],
   generation:["Generación","Generation"],
   measure:["Medir","Measure"],ticket:["Ficha","Ticket"],
   guide:["Guía","Guide"], title:["Laboratorio de restauración","Restoration lab"],
@@ -101,6 +114,14 @@ function render(){
   $("localCompare").textContent=language?"Compare":"Comparar";
   const pair = scene === "pair";
   document.documentElement.lang = language ? "en" : "es";
+  for (const id of ["mask", "joint"]) {
+    const link = $(id);
+    link.href = link.getAttribute("href").split("#")[0] + (language ? "#en" : "");
+  }
+  for (const id of ["play","inspect","proof"]) {
+    const link = $(id)
+    link.href = link.getAttribute("href").split("?")[0] + (language ? "?lang=en" : "")
+  }
   document.title = t("title") + " · V.I.D.A. Forge";
   document.querySelectorAll("[data-i]").forEach(el => el.textContent = t(el.dataset.i));
   $("lang").textContent = language ? "ES" : "EN";
