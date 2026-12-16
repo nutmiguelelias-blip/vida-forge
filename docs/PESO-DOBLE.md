@@ -163,6 +163,8 @@ node review/dual_check.js
 node review/dual_span.js
 ```
 
+Para reunir el código y las dos demostraciones interactivas sin depender de la web, ejecuta `python -m scripts.census_release --out ../vida-forge-peso.zip` desde una copia del repositorio. Extrae el ZIP completo y abre `01-peso.html` o `02-lecturas.html`.
+
 Con Lean 4.36.0 se pueden reconstruir las dependencias en una carpeta temporal y comprobar los axiomas de los doce lemas añadidos.
 
 ```bash
@@ -186,4 +188,4 @@ Reducing only the last weight by one makes blocks (190,0,0,1) and (0,1,192,0) in
 
 The region checker evaluates exact rational vertices and layer endpoints. The first reduction leaves 480,161,292 masks. The difference tests leave 13,489,260, then 25, then zero. With the maximum bound in place, a separate search for a weight sum at most 446,979 covers 24,249,415,200 combinations, then 230,177,438, then one. NumPy processes groups of masks by offsets. JavaScript solves modular equations with the Euclidean algorithm. Both implement the same mathematical reduction. The published counts refer to logical candidates, including those rejected in groups.
 
-Run `python -m review.dual_audit --full --node` to repeat both searches. Lean establishes the core packing and difference lemmas, the two three-variable bounds and the one-unit counterexample. Exact rational computation and enumeration outside Lean supply the remaining steps. This is a reproducible project result with no external peer review or priority claim. A distinct sorted mask with the same minimal sum and no collisions would refute uniqueness. A valid mask with a smaller largest coefficient or smaller sum would refute the corresponding minimum.
+Run `python -m review.dual_audit --full --node` to repeat both searches. To build the two offline demos and verification kit run `python -m scripts.census_release --out ../vida-forge-peso.zip`. Lean establishes the core packing and difference lemmas, the two three-variable bounds and the one-unit counterexample. Exact rational computation and enumeration outside Lean supply the remaining steps. This is a reproducible project result with no external peer review or priority claim. A distinct sorted mask with the same minimal sum and no collisions would refute uniqueness. A valid mask with a smaller largest coefficient or smaller sum would refute the corresponding minimum.
