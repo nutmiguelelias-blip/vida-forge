@@ -1,0 +1,12 @@
+{
+  "protocol": "G34",
+  "threshold": 9,
+  "older": 104,
+  "new": 80,
+  "within": 3160,
+  "minimum_within": 14,
+  "manifest": "e977ffdd577c514ea2aa966db0a079b63c955b27ed3a31f90c6fbd55b983f3bb",
+  "pairs": 8320,
+  "minimum": 12,
+  "near": []
+}
