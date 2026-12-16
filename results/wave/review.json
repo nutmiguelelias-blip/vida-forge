@@ -1,0 +1,12 @@
+{
+  "protocol": "Independent G34 checks",
+  "images": 80,
+  "frames": 6880,
+  "methods": 44,
+  "contrasts": 90,
+  "turns": 5120,
+  "reverse_indexes": 403200,
+  "bootstrap": 100000,
+  "checked": "ae116a9a34ebb93b55b82094667b854ba65577a029f56c8f03bb943c97ac834d",
+  "ok": true
+}

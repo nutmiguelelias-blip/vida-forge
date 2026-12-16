@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760" role="img">
+<title>Which scenes benefit?</title>
+<rect width="1160" height="760" rx="14" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="38.00" y="43.00" font-size="17" fill="#244abd" font-weight="700" text-anchor="start">V.I.D.A.  /  FORGE      ·      G34  +  G35</text>
+<text x="38.00" y="92.00" font-size="33" fill="#10233e" font-weight="700" text-anchor="start">Which scenes benefit?</text>
+<text x="38.00" y="132.00" font-size="19" fill="#4e6078" font-weight="400" text-anchor="start">Two ways to spend 2,048 extra bytes. Each percentage compares means with that group’s edge baseline.</text>
+<path d="M38.00 157.00 L1122.00 157.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="202.00" font-size="17" fill="#4e6078" font-weight="650" text-anchor="start">Group</text>
+<text x="210.00" y="202.00" font-size="17" fill="#4e6078" font-weight="650" text-anchor="end">n</text>
+<text x="563.00" y="202.00" font-size="17" fill="#4e6078" font-weight="650" text-anchor="middle">MSE reduction in %</text>
+<text x="998.00" y="202.00" font-size="17" fill="#4e6078" font-weight="650" text-anchor="end">Two rounds</text>
+<text x="1122.00" y="202.00" font-size="17" fill="#4e6078" font-weight="650" text-anchor="end">Digital</text>
+<path d="M255.00 224.00 L255.00 607.00" stroke="#8091a8" stroke-width="2" />
+<text x="255.00" y="632.00" font-size="15" fill="#4e6078" font-weight="500" text-anchor="middle">0</text>
+<path d="M354.33 224.00 L354.33 607.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="354.33" y="632.00" font-size="15" fill="#4e6078" font-weight="500" text-anchor="middle">10</text>
+<path d="M453.67 224.00 L453.67 607.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="453.67" y="632.00" font-size="15" fill="#4e6078" font-weight="500" text-anchor="middle">20</text>
+<path d="M553.00 224.00 L553.00 607.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="553.00" y="632.00" font-size="15" fill="#4e6078" font-weight="500" text-anchor="middle">30</text>
+<path d="M652.33 224.00 L652.33 607.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="652.33" y="632.00" font-size="15" fill="#4e6078" font-weight="500" text-anchor="middle">40</text>
+<path d="M751.67 224.00 L751.67 607.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="751.67" y="632.00" font-size="15" fill="#4e6078" font-weight="500" text-anchor="middle">50</text>
+<path d="M851.00 224.00 L851.00 607.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="851.00" y="632.00" font-size="15" fill="#4e6078" font-weight="500" text-anchor="middle">60</text>
+<path d="M453.67 224.00 L453.67 607.00" stroke="#00675f" stroke-width="2.2" stroke-dasharray="5,4"/>
+<text x="38.00" y="254.00" font-size="19" fill="#10233e" font-weight="550" text-anchor="start">Mountains</text>
+<text x="210.00" y="254.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">10</text>
+<path d="M434.99 245.00 L598.42 251.00" stroke="#85919e" stroke-width="2" />
+<circle cx="434.99" cy="245.00" r="7" fill="#244abd" stroke="white" stroke-width="1.25"/>
+<circle cx="598.42" cy="251.00" r="7" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="998.00" y="254.00" font-size="19" fill="#244abd" font-weight="700" text-anchor="end">18.12</text>
+<text x="1122.00" y="254.00" font-size="19" fill="#00675f" font-weight="700" text-anchor="end">34.57</text>
+<text x="38.00" y="302.00" font-size="19" fill="#10233e" font-weight="550" text-anchor="start">Forests</text>
+<text x="210.00" y="302.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">10</text>
+<path d="M408.06 293.00 L577.69 299.00" stroke="#85919e" stroke-width="2" />
+<circle cx="408.06" cy="293.00" r="7" fill="#244abd" stroke="white" stroke-width="1.25"/>
+<circle cx="577.69" cy="299.00" r="7" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="998.00" y="302.00" font-size="19" fill="#244abd" font-weight="700" text-anchor="end">15.41</text>
+<text x="1122.00" y="302.00" font-size="19" fill="#00675f" font-weight="700" text-anchor="end">32.49</text>
+<text x="38.00" y="350.00" font-size="19" fill="#10233e" font-weight="550" text-anchor="start">Waterfalls</text>
+<text x="210.00" y="350.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">10</text>
+<path d="M510.84 341.00 L642.34 347.00" stroke="#85919e" stroke-width="2" />
+<circle cx="510.84" cy="341.00" r="7" fill="#244abd" stroke="white" stroke-width="1.25"/>
+<circle cx="642.34" cy="347.00" r="7" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="998.00" y="350.00" font-size="19" fill="#244abd" font-weight="700" text-anchor="end">25.76</text>
+<text x="1122.00" y="350.00" font-size="19" fill="#00675f" font-weight="700" text-anchor="end">38.99</text>
+<text x="38.00" y="398.00" font-size="19" fill="#10233e" font-weight="550" text-anchor="start">Flowers</text>
+<text x="210.00" y="398.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">10</text>
+<path d="M447.23 389.00 L642.45 395.00" stroke="#85919e" stroke-width="2" />
+<circle cx="447.23" cy="389.00" r="7" fill="#244abd" stroke="white" stroke-width="1.25"/>
+<circle cx="642.45" cy="395.00" r="7" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="998.00" y="398.00" font-size="19" fill="#244abd" font-weight="700" text-anchor="end">19.35</text>
+<text x="1122.00" y="398.00" font-size="19" fill="#00675f" font-weight="700" text-anchor="end">39.01</text>
+<text x="38.00" y="446.00" font-size="19" fill="#10233e" font-weight="550" text-anchor="start">Fruit</text>
+<text x="210.00" y="446.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">10</text>
+<path d="M511.86 437.00 L682.28 443.00" stroke="#85919e" stroke-width="2" />
+<circle cx="511.86" cy="437.00" r="7" fill="#244abd" stroke="white" stroke-width="1.25"/>
+<circle cx="682.28" cy="443.00" r="7" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="998.00" y="446.00" font-size="19" fill="#244abd" font-weight="700" text-anchor="end">25.86</text>
+<text x="1122.00" y="446.00" font-size="19" fill="#00675f" font-weight="700" text-anchor="end">43.01</text>
+<text x="38.00" y="494.00" font-size="19" fill="#10233e" font-weight="550" text-anchor="start">Bridges</text>
+<text x="210.00" y="494.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">10</text>
+<path d="M489.45 485.00 L802.33 491.00" stroke="#85919e" stroke-width="2" />
+<circle cx="489.45" cy="485.00" r="7" fill="#244abd" stroke="white" stroke-width="1.25"/>
+<circle cx="802.33" cy="491.00" r="7" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="998.00" y="494.00" font-size="19" fill="#244abd" font-weight="700" text-anchor="end">23.60</text>
+<text x="1122.00" y="494.00" font-size="19" fill="#00675f" font-weight="700" text-anchor="end">55.10</text>
+<text x="38.00" y="542.00" font-size="19" fill="#10233e" font-weight="550" text-anchor="start">Ships</text>
+<text x="210.00" y="542.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">10</text>
+<path d="M554.89 533.00 L805.01 539.00" stroke="#85919e" stroke-width="2" />
+<circle cx="554.89" cy="533.00" r="7" fill="#244abd" stroke="white" stroke-width="1.25"/>
+<circle cx="805.01" cy="539.00" r="7" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="998.00" y="542.00" font-size="19" fill="#244abd" font-weight="700" text-anchor="end">30.19</text>
+<text x="1122.00" y="542.00" font-size="19" fill="#00675f" font-weight="700" text-anchor="end">55.37</text>
+<text x="38.00" y="590.00" font-size="19" fill="#10233e" font-weight="550" text-anchor="start">Buildings</text>
+<text x="210.00" y="590.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">10</text>
+<path d="M545.33 581.00 L789.35 587.00" stroke="#85919e" stroke-width="2" />
+<circle cx="545.33" cy="581.00" r="7" fill="#244abd" stroke="white" stroke-width="1.25"/>
+<circle cx="789.35" cy="587.00" r="7" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="998.00" y="590.00" font-size="19" fill="#244abd" font-weight="700" text-anchor="end">29.23</text>
+<text x="1122.00" y="590.00" font-size="19" fill="#00675f" font-weight="700" text-anchor="end">53.79</text>
+<circle cx="46.00" cy="656.00" r="6" fill="#244abd" stroke="white" stroke-width="1.25"/>
+<text x="62.00" y="662.00" font-size="17" fill="#244abd" font-weight="650" text-anchor="start">Two-pass simulation</text>
+<circle cx="355.00" cy="656.00" r="6" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="371.00" y="662.00" font-size="17" fill="#00675f" font-weight="650" text-anchor="start">Digital coding</text>
+<text x="1122.00" y="662.00" font-size="16" fill="#00675f" font-weight="600" text-anchor="end">Dashed line · 20%</text>
+<path d="M38.00 685.00 L1122.00 685.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="725.00" font-size="16" fill="#4e6078" font-weight="400" text-anchor="start">Groups refer to Wikimedia Commons searches. Some photographers appear more than once.</text>
+</g></svg>

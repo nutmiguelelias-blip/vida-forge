@@ -1,0 +1,11 @@
+{
+  "n": 80,
+  "reconstructions": 640,
+  "coverage_rows": 4320,
+  "digital_contrasts": 56,
+  "alert_contrasts": 48,
+  "bootstrap": 100000,
+  "ok": true,
+  "digital_summary": "e800b77621d60c691dac3f82bac0f8d4e45c9f7a61729ca913cccdad1d12ac2d",
+  "alert_summary": "f2a310a286f20349c33614bdc356892b2d55c8fe6262c56ba2e422f8544ac22e"
+}

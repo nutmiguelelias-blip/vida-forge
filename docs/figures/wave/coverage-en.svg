@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760" role="img">
+<title>When is abstention useful?</title>
+<rect width="1160" height="760" rx="14" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="38.00" y="43.00" font-size="17" fill="#244abd" font-weight="700" text-anchor="start">V.I.D.A.  /  FORGE      ·      G33A</text>
+<text x="38.00" y="92.00" font-size="33" fill="#10233e" font-weight="700" text-anchor="start">When is abstention useful?</text>
+<text x="38.00" y="132.00" font-size="19" fill="#4e6078" font-weight="400" text-anchor="start">Mean error among retained blocks. Only their review order changes. The pixels stay fixed.</text>
+<path d="M38.00 157.00 L1122.00 157.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="218.00" font-size="18" fill="#4e6078" font-weight="650" text-anchor="start">Coverage</text>
+<text x="308.00" y="218.00" font-size="18" fill="#4e6078" font-weight="650" text-anchor="end">Spread</text>
+<text x="548.00" y="218.00" font-size="18" fill="#4e6078" font-weight="650" text-anchor="end">Second moment</text>
+<text x="773.00" y="218.00" font-size="18" fill="#4e6078" font-weight="650" text-anchor="end">Shift</text>
+<text x="954.00" y="218.00" font-size="18" fill="#4e6078" font-weight="650" text-anchor="end">Context</text>
+<text x="1120.00" y="218.00" font-size="18" fill="#4e6078" font-weight="650" text-anchor="end">Random</text>
+<path d="M38.00 240.00 L1122.00 240.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="275.00" font-size="21" fill="#10233e" font-weight="600" text-anchor="start">10 %</text>
+<text x="308.00" y="275.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">325.64</text>
+<text x="548.00" y="275.00" font-size="21" fill="#244abd" font-weight="650" text-anchor="end">10.66</text>
+<text x="773.00" y="275.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">40.78</text>
+<text x="954.00" y="275.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">9.49</text>
+<text x="1120.00" y="275.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">128.51</text>
+<path d="M38.00 298.00 L1122.00 298.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="333.00" font-size="21" fill="#10233e" font-weight="600" text-anchor="start">25 %</text>
+<text x="308.00" y="333.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">150.94</text>
+<text x="548.00" y="333.00" font-size="21" fill="#244abd" font-weight="650" text-anchor="end">19.69</text>
+<text x="773.00" y="333.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">46.45</text>
+<text x="954.00" y="333.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">19.09</text>
+<text x="1120.00" y="333.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">130.65</text>
+<path d="M38.00 356.00 L1122.00 356.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="391.00" font-size="21" fill="#10233e" font-weight="600" text-anchor="start">50 %</text>
+<text x="308.00" y="391.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">106.23</text>
+<text x="548.00" y="391.00" font-size="21" fill="#244abd" font-weight="650" text-anchor="end">43.13</text>
+<text x="773.00" y="391.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">55.21</text>
+<text x="954.00" y="391.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">42.39</text>
+<text x="1120.00" y="391.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">130.22</text>
+<path d="M38.00 414.00 L1122.00 414.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="449.00" font-size="21" fill="#10233e" font-weight="600" text-anchor="start">75 %</text>
+<text x="308.00" y="449.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">114.27</text>
+<text x="548.00" y="449.00" font-size="21" fill="#244abd" font-weight="650" text-anchor="end">77.30</text>
+<text x="773.00" y="449.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">78.09</text>
+<text x="954.00" y="449.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">78.41</text>
+<text x="1120.00" y="449.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">130.27</text>
+<path d="M38.00 472.00 L1122.00 472.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="507.00" font-size="21" fill="#10233e" font-weight="600" text-anchor="start">90 %</text>
+<text x="308.00" y="507.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">124.08</text>
+<text x="548.00" y="507.00" font-size="21" fill="#244abd" font-weight="650" text-anchor="end">101.09</text>
+<text x="773.00" y="507.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">101.04</text>
+<text x="954.00" y="507.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">105.73</text>
+<text x="1120.00" y="507.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">130.18</text>
+<path d="M38.00 530.00 L1122.00 530.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="565.00" font-size="21" fill="#10233e" font-weight="600" text-anchor="start">100 %</text>
+<text x="308.00" y="565.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">130.28</text>
+<text x="548.00" y="565.00" font-size="21" fill="#244abd" font-weight="650" text-anchor="end">130.28</text>
+<text x="773.00" y="565.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">130.28</text>
+<text x="954.00" y="565.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">130.28</text>
+<text x="1120.00" y="565.00" font-size="21" fill="#10233e" font-weight="480" text-anchor="end">130.28</text>
+<text x="38.00" y="628.00" font-size="19" fill="#10233e" font-weight="640" text-anchor="start">Lower coverage leaves more blocks unassessed.</text>
+<text x="38.00" y="656.00" font-size="18" fill="#4e6078" font-weight="400" text-anchor="start">The second moment combines spread and squared displacement from the initial prediction.</text>
+<path d="M38.00 685.00 L1122.00 685.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="725.00" font-size="16" fill="#4e6078" font-weight="400" text-anchor="start">These results use the adaptive control. The true colours are not used to rank the blocks.</text>
+</g></svg>

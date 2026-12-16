@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760" role="img">
+<title>La misma pregunta con menos señal</title>
+<rect width="1160" height="760" rx="14" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="38.00" y="43.00" font-size="17" fill="#244abd" font-weight="700" text-anchor="start">V.I.D.A.  /  FORGE      ·      G34</text>
+<text x="38.00" y="92.00" font-size="33" fill="#10233e" font-weight="700" text-anchor="start">La misma pregunta con menos señal</text>
+<text x="38.00" y="132.00" font-size="19" fill="#4e6078" font-weight="400" text-anchor="start">Cambio frente al control de bordes. Un valor negativo indica más error.</text>
+<path d="M38.00 157.00 L1122.00 157.00" stroke="#d5ddeb" stroke-width="1" />
+<path d="M580.00 183.00 L580.00 650.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="205.00" font-size="22" fill="#10233e" font-weight="690" text-anchor="start">Visibilidad · 4 096 detecciones</text>
+<text x="38.00" y="247.00" font-size="17" fill="#4e6078" font-weight="650" text-anchor="start">V</text>
+<text x="278.00" y="247.00" font-size="17" fill="#4e6078" font-weight="650" text-anchor="end">Reducción %</text>
+<text x="553.00" y="247.00" font-size="17" fill="#4e6078" font-weight="650" text-anchor="end">Intervalo 95 %</text>
+<path d="M38.00 263.00 L552.00 263.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="291.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">0,000</text>
+<text x="278.00" y="291.00" font-size="21" fill="#aa3e1e" font-weight="660" text-anchor="end">−14,12</text>
+<text x="553.00" y="291.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">−20,81 … −8,18</text>
+<path d="M38.00 311.00 L552.00 311.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="339.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">0,500</text>
+<text x="278.00" y="339.00" font-size="21" fill="#aa3e1e" font-weight="660" text-anchor="end">−1,42</text>
+<text x="553.00" y="339.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">−6,82 … 3,60</text>
+<path d="M38.00 359.00 L552.00 359.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="387.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">0,950</text>
+<text x="278.00" y="387.00" font-size="21" fill="#10233e" font-weight="660" text-anchor="end">11,51</text>
+<text x="553.00" y="387.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">8,07 … 14,88</text>
+<path d="M38.00 407.00 L552.00 407.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="435.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">0,980</text>
+<text x="278.00" y="435.00" font-size="21" fill="#10233e" font-weight="660" text-anchor="end">14,78</text>
+<text x="553.00" y="435.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">11,70 … 17,84</text>
+<path d="M38.00 455.00 L552.00 455.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="483.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">0,990</text>
+<text x="278.00" y="483.00" font-size="21" fill="#10233e" font-weight="660" text-anchor="end">16,95</text>
+<text x="553.00" y="483.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">14,07 … 19,84</text>
+<path d="M38.00 503.00 L552.00 503.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="531.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">0,995</text>
+<text x="278.00" y="531.00" font-size="21" fill="#10233e" font-weight="660" text-anchor="end">18,85</text>
+<text x="553.00" y="531.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">16,07 … 21,63</text>
+<path d="M38.00 551.00 L552.00 551.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="579.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">0,999</text>
+<text x="278.00" y="579.00" font-size="21" fill="#00675f" font-weight="660" text-anchor="end">21,64</text>
+<text x="553.00" y="579.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">18,98 … 24,34</text>
+<path d="M38.00 599.00 L552.00 599.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="627.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">1,000</text>
+<text x="278.00" y="627.00" font-size="21" fill="#00675f" font-weight="660" text-anchor="end">23,08</text>
+<text x="553.00" y="627.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">20,45 … 25,75</text>
+<text x="606.00" y="205.00" font-size="22" fill="#10233e" font-weight="690" text-anchor="start">Detecciones · visibilidad 1</text>
+<text x="606.00" y="247.00" font-size="17" fill="#4e6078" font-weight="650" text-anchor="start">Media</text>
+<text x="846.00" y="247.00" font-size="17" fill="#4e6078" font-weight="650" text-anchor="end">Reducción %</text>
+<text x="1121.00" y="247.00" font-size="17" fill="#4e6078" font-weight="650" text-anchor="end">Intervalo 95 %</text>
+<path d="M606.00 263.00 L1120.00 263.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="606.00" y="291.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">64</text>
+<text x="846.00" y="291.00" font-size="21" fill="#10233e" font-weight="660" text-anchor="end">2,14</text>
+<text x="1121.00" y="291.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">−3,74 … 7,97</text>
+<path d="M606.00 311.00 L1120.00 311.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="606.00" y="339.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">128</text>
+<text x="846.00" y="339.00" font-size="21" fill="#10233e" font-weight="660" text-anchor="end">10,31</text>
+<text x="1121.00" y="339.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">5,93 … 14,70</text>
+<path d="M606.00 359.00 L1120.00 359.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="606.00" y="387.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">512</text>
+<text x="846.00" y="387.00" font-size="21" fill="#10233e" font-weight="660" text-anchor="end">18,50</text>
+<text x="1121.00" y="387.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">15,72 … 21,41</text>
+<path d="M606.00 407.00 L1120.00 407.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="606.00" y="435.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">1024</text>
+<text x="846.00" y="435.00" font-size="21" fill="#00675f" font-weight="660" text-anchor="end">20,70</text>
+<text x="1121.00" y="435.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">18,04 … 23,45</text>
+<path d="M606.00 455.00 L1120.00 455.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="606.00" y="483.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">2048</text>
+<text x="846.00" y="483.00" font-size="21" fill="#00675f" font-weight="660" text-anchor="end">22,24</text>
+<text x="1121.00" y="483.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">19,60 … 24,95</text>
+<path d="M606.00 503.00 L1120.00 503.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="606.00" y="531.00" font-size="19" fill="#10233e" font-weight="400" text-anchor="start">4096</text>
+<text x="846.00" y="531.00" font-size="21" fill="#00675f" font-weight="660" text-anchor="end">23,08</text>
+<text x="1121.00" y="531.00" font-size="18" fill="#4e6078" font-weight="500" text-anchor="end">20,45 … 25,75</text>
+<text x="606.00" y="588.00" font-size="17" fill="#10233e" font-weight="600" text-anchor="start">Las detecciones son medias por consulta.</text>
+<text x="606.00" y="617.00" font-size="17" fill="#4e6078" font-weight="400" text-anchor="start">Cada realización pide 14 336 respuestas.</text>
+<path d="M38.00 685.00 L1122.00 685.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="725.00" font-size="16" fill="#4e6078" font-weight="400" text-anchor="start">Simulación de variables aleatorias. La visibilidad modifica la etapa de magnitud. Los signos usan el contador directo.</text>
+</g></svg>
