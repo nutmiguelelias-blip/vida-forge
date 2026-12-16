@@ -1,0 +1,35 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+SafeRound.lean 248697b07ab62cd6c00620c9a781e8d18dc2e789a26ef6a88c603033ece029f6
+SafeBand.lean 1b561e3a38dd1cc2359e9e8a5987d4b00eff128088e6c6f0fb2b18f174819de3
+RoundPlan.lean 1090923451d75b883348ab5fc7e2c7928a2e8da73a502dd8303870dcb0e6d9ac
+SafeCascade.lean 634788010ec84194e55ad35d7d0a165db823a10954cc3349b4d8776afbf5a044
+'Vida.SafeRound.stays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SafeRound.protectsTrans' depends on axioms: [propext, Quot.sound]
+'Vida.SafeRound.terminalHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SafeRound.spareAny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SafeRound.terminalGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SafeRound.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SafeRound.turnSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SafeRound.turnPrudent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SafeRound.upwardStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SafeRound.alwaysStops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SafeRound.fixedHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SafeRound.composition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SafeRound.sameCoverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.SafeRound.idempotent' depends on axioms: [propext]
+'Vida.SafeRound.protectsBoth' depends on axioms: [propext, Quot.sound]
+'Vida.SafeRound.decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+40 prior + 16 additional public theorems checked
+Export 56 586a2858687a8d47a35cde00ac2cac16b29d50806f904f90e9cc317868a86c03
+leanchecker OK
+leanchecker-paranoid OK
+lean4lean OK
+nanoda_bin OK
+con-leche OK
+con-ron OK
+leanchecker 1 rejection on negative control
+leanchecker-paranoid 1 rejection on negative control
+lean4lean 1 internal error on negative control
+nanoda_bin 101 internal error on negative control
+con-leche 1 rejection on negative control
+con-ron 1 rejection on negative control

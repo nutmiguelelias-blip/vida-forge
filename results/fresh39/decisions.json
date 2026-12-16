@@ -1,0 +1,25 @@
+{
+  "additional_forecast": "b176be60f17f61b153ea5e98e7547e74fe06e7c3954cbda341014af83798e0ed",
+  "backend": {
+    "cotas.py": "3578eda9fad1d7aa05f1df99dd207fdf8a57d0606c306500b73428ad791d6102",
+    "emisor.py": "781fcad118668ae32be2158cf375545143caaf60a57c01925969d45d85f2469d",
+    "exacto.py": "fc054a099c2267c8f794428c5e367ea1bf87ff5ca03a4625c17ccdcfa52c34df",
+    "inputs_a.py": "a654f8f7f10b68d23f8f403f99a69345d1aa27791d02aca21f757ecbfb05f0ee",
+    "inputs_b.py": "2847cdb36fd00aeb8724a7efc27fcf41c195435553cddcb4a9d5a62d9bc2d52b",
+    "juez.py": "cb2d65fc551a937cad6589d0be01de3e2eb2f577657c5c190ed4729dba4cfa68",
+    "precinto.py": "4724cbfa8a88022764fc84cbc465daa975f8dfcd3d603d360ee0963e1b9b7c05",
+    "sucesion.py": "fd68deff8e87a079a67a05dd050156b291302a1317707b00112166f1e1918a75"
+  },
+  "data_sha256": "af9aae6c88fea358bad0d62c3a630234df8b543507af16bd068cfffc0ece9984",
+  "fixed_seeds": [
+    708093,
+    527681
+  ],
+  "main_forecast": "c7fa6332411525137e3371be6324762dfdca89c145514cff280771a354e45eb9",
+  "nominal_runs": 288,
+  "opaque_reader": "254398aaacf8380f09f591df835598ae4b0ef7d5679525d9616f909c43f9ee7f",
+  "phase": "no reference scoring at this stage",
+  "preparation": "0fce0c39e4b82e805f2e574074a6239a94680bae9f5e615aa147c1f89032ad82",
+  "study": "R39",
+  "supplement": "R40"
+}

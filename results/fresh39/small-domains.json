@@ -1,0 +1,67 @@
+{
+  "terminal": [
+    {
+      "maximum": 1,
+      "cases": 112,
+      "triples": 12288,
+      "unchanged": 58,
+      "abstained": 10,
+      "changed_second_pass": 0,
+      "other_noninferior": 0
+    },
+    {
+      "maximum": 2,
+      "cases": 891,
+      "triples": 1594323,
+      "unchanged": 339,
+      "abstained": 96,
+      "changed_second_pass": 0,
+      "other_noninferior": 0
+    },
+    {
+      "maximum": 3,
+      "cases": 3840,
+      "triples": 50331648,
+      "unchanged": 1146,
+      "abstained": 378,
+      "changed_second_pass": 0,
+      "other_noninferior": 0
+    },
+    {
+      "maximum": 4,
+      "cases": 11875,
+      "triples": 732421875,
+      "unchanged": 2899,
+      "abstained": 1024,
+      "changed_second_pass": 0,
+      "other_noninferior": 0
+    }
+  ],
+  "paired": [
+    {
+      "inputs": 2016,
+      "tests": 13824
+    },
+    {
+      "inputs": 3168,
+      "tests": 69984
+    },
+    {
+      "inputs": 4320,
+      "tests": 221184
+    },
+    {
+      "inputs": 5472,
+      "tests": 540000
+    },
+    {
+      "inputs": 6624,
+      "tests": 1119744
+    }
+  ],
+  "ratios": {
+    "tests": 150,
+    "possibilities": 157223
+  },
+  "byte_scale": 5115
+}
