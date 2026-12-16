@@ -1,0 +1,234 @@
+{
+  "n": 6880,
+  "output_lock": "d13889027fe3dc6bdbabf85adb46b35706f2838b691488c0205c18de705284ed",
+  "request_lock": "618033bd41ed454253aa67ff7290a8672e5274d014049426f23cb2ef1a658d9a",
+  "rows": "9ec769e822dd86ed1eb64b502d6e5dde56d113aeb2f9daa6c0228b40bfc664d0",
+  "costs": "fe99f822ca3ff195b3e3ec296ae7a66fe585ce7246d3fb3f7d5a6951054f214a",
+  "lpips": true,
+  "grading": [
+    {
+      "id": "0fe535c5dfc40f217658ad01",
+      "seconds": 62.901072299981024,
+      "rss_bytes": 835432448
+    },
+    {
+      "id": "1838aeadca27b934dff379c5",
+      "seconds": 47.40967739999178,
+      "rss_bytes": 848707584
+    },
+    {
+      "id": "30938d8a867127004b9cb338",
+      "seconds": 45.54122660000576,
+      "rss_bytes": 815050752
+    },
+    {
+      "id": "3b7680a471c7ab200f1fe101",
+      "seconds": 41.1676068000088,
+      "rss_bytes": 854466560
+    },
+    {
+      "id": "3f828d7dd475bbaea4886d0f",
+      "seconds": 41.92988979999791,
+      "rss_bytes": 854888448
+    },
+    {
+      "id": "4893f21637c60e9cd87843dc",
+      "seconds": 42.08924930001376,
+      "rss_bytes": 844636160
+    },
+    {
+      "id": "575a9970ff62b0d00434d22e",
+      "seconds": 43.640750999999,
+      "rss_bytes": 830300160
+    },
+    {
+      "id": "7cf9753bbaff3e43f26f6bee",
+      "seconds": 38.15674510001554,
+      "rss_bytes": 858554368
+    },
+    {
+      "id": "85eb2df0e4b22d41f18fdf2e",
+      "seconds": 35.454322300007334,
+      "rss_bytes": 860442624
+    },
+    {
+      "id": "9952f150bb7b977a8637b305",
+      "seconds": 35.58071429998381,
+      "rss_bytes": 859971584
+    },
+    {
+      "id": "9ecea6b07cca7394c77708ad",
+      "seconds": 39.466737299982924,
+      "rss_bytes": 860905472
+    },
+    {
+      "id": "a15d98406a2ab604c6c4ec73",
+      "seconds": 36.51779589999933,
+      "rss_bytes": 861736960
+    },
+    {
+      "id": "afd78e727861378d102c7ecf",
+      "seconds": 39.43311710000853,
+      "rss_bytes": 870625280
+    },
+    {
+      "id": "b5012667234c8e79c6ce632d",
+      "seconds": 43.33603169998969,
+      "rss_bytes": 870686720
+    },
+    {
+      "id": "bbd18ef0fa3f3a4c94a62854",
+      "seconds": 40.953749300009804,
+      "rss_bytes": 859324416
+    },
+    {
+      "id": "c5616af140ce9a3e75da1f2e",
+      "seconds": 36.81653619999997,
+      "rss_bytes": 859901952
+    },
+    {
+      "id": "def9f407e0402e547b6e11a0",
+      "seconds": 40.649926100013545,
+      "rss_bytes": 859684864
+    },
+    {
+      "id": "e682817d44947222c9e1c167",
+      "seconds": 35.462099700002,
+      "rss_bytes": 864952320
+    },
+    {
+      "id": "ecd14d72bc64246f160bbea7",
+      "seconds": 36.15247430000454,
+      "rss_bytes": 863961088
+    },
+    {
+      "id": "f6c7c08edf6055a12ed79a4f",
+      "seconds": 38.840311800013296,
+      "rss_bytes": 867102720
+    }
+  ],
+  "rounding": true,
+  "key": "e92184f570572097d01d4769c8dd38f08ee118840adcbafea7a1f5cc81c1c3e8",
+  "scene_map": {
+    "0fe535c5dfc40f217658ad01": {
+      "name": "pattern-3",
+      "group": "synthetic",
+      "reference": "617a9c55adb49e169bc09e3947e18db26142fb9d77bfd194edffc0a91a933073",
+      "answer": "a007e5774e56b6be3498f9984e28b1264a7ebbd22c226ca6b4e6aa287ff44fb1"
+    },
+    "1838aeadca27b934dff379c5": {
+      "name": "si-bowl-08",
+      "group": "bowl",
+      "reference": "7fe879a4731d0c66f94d950e53c493c7c32621292f1612d32a3aa1dd5b87cec5",
+      "answer": "d0a0e35f187765a536dff55a4f454232d390323fda5dd7db19af23338b62553b"
+    },
+    "30938d8a867127004b9cb338": {
+      "name": "si-bowl-14",
+      "group": "bowl",
+      "reference": "59bf137a985fdc84894e8a1618dcb0855a1292c1b3ea6b008a9906e31f204056",
+      "answer": "59c6ef74f394785538999dc65d35a08b2ed5caadec4154147903c45197368ef5"
+    },
+    "3b7680a471c7ab200f1fe101": {
+      "name": "gb-guitar",
+      "group": "gb82",
+      "reference": "b44236ef7bcdeaac6864f3ea7b188b894b6c26eb47017f4e7a015b72c2eb9530",
+      "answer": "194b15c0334fb58cd9f4daef5b6814a92140310441f85b7614820154c7408670"
+    },
+    "3f828d7dd475bbaea4886d0f": {
+      "name": "si-seashell-00",
+      "group": "seashell",
+      "reference": "14ce10d8e914d6df5ca8aef816135be022466049112566ffb297db8272cd5e9a",
+      "answer": "8551d45ee2f125d6256daca2aadf7d09229a4e7cf51cfb4bcb260ae04c09b485"
+    },
+    "4893f21637c60e9cd87843dc": {
+      "name": "si-seashell-01",
+      "group": "seashell",
+      "reference": "7ae9191afeea27454c0f073d55a76388524c8971a9bde2fdf74b0075e888a923",
+      "answer": "6bea096f9cd1d8cc3ff169ee460fe8df9b014ede88d0348bf15ae87e8453ad10"
+    },
+    "575a9970ff62b0d00434d22e": {
+      "name": "pattern-2",
+      "group": "synthetic",
+      "reference": "5bdc63c23a708a13424f6a3741698f9e54e7b16f00a399935791455e564fb352",
+      "answer": "22de4b11f7f0fabcdb5ea95c73d3fa45d81a897605b1c1adf7a9faf4b89956c1"
+    },
+    "7cf9753bbaff3e43f26f6bee": {
+      "name": "si-bowl-19",
+      "group": "bowl",
+      "reference": "bb0dc0d32d51a8426c78af9d5ff7a52b9a9c708653cd9321a3ac0e4029b8fe16",
+      "answer": "da2622b3b0f0fbfe12af62ac4df242d1dda221714afa6c163a0be8595e6d5931"
+    },
+    "85eb2df0e4b22d41f18fdf2e": {
+      "name": "gb-haze",
+      "group": "gb82",
+      "reference": "1f27590014ab2d1d3c8947495b7980dadc8e879c22d11fa7f91949509eebe763",
+      "answer": "69de2285604629c808a4182533f398d0681f97bdfc301a2cce9fcc3cfaebc6e0"
+    },
+    "9952f150bb7b977a8637b305": {
+      "name": "si-bowl-00",
+      "group": "bowl",
+      "reference": "3da6f5f2bdb41eaa43d82a0e965d18bddb312064401f00ad9ea75269ffe9de87",
+      "answer": "b6ec769f7739a68bc461e2072d5749d3d9c7883c4f209365c447cf329e17c0d5"
+    },
+    "9ecea6b07cca7394c77708ad": {
+      "name": "gb-prudential",
+      "group": "gb82",
+      "reference": "ad12c0d7215f6b5df7c7a9a5a624b93bcddd2a8ae7a612e5858fb672192bae6d",
+      "answer": "fe3122091b7fb23fb138368241df64cf2d68b69dea2f0de2068042bca6e7a143"
+    },
+    "a15d98406a2ab604c6c4ec73": {
+      "name": "gb-night",
+      "group": "gb82",
+      "reference": "772593161aa7ab2fac699a1e3b61c2cabb7ad792140180166f4cb412e07a56bc",
+      "answer": "ea19073a750d4fe962caa18be97a3cc6be56295601d8753a5d9ea98da7adb341"
+    },
+    "afd78e727861378d102c7ecf": {
+      "name": "pattern-0",
+      "group": "synthetic",
+      "reference": "49150ed0359c141477f4d892093f1d3a709fa7e66890f2482ed503c716bf976f",
+      "answer": "a593fef65f6efa2d00d1dc87bbde43844ed0664c3fcd66eb59e937545fcc9bcd"
+    },
+    "b5012667234c8e79c6ce632d": {
+      "name": "pattern-1",
+      "group": "synthetic",
+      "reference": "b8aed7ffe172ae09467b579bac22b49bad781bb29e67515a843fef26e1f29638",
+      "answer": "c88539f5591eccf6c13623a2555464e15bb46687e6ec989f1e31ce8afacf0b4a"
+    },
+    "bbd18ef0fa3f3a4c94a62854": {
+      "name": "gb-nyc",
+      "group": "gb82",
+      "reference": "4376e935541ddbba068844b7612e2f6fbb0260211fa459ba26cb4bfbdd5522df",
+      "answer": "f5019d98d571e686c41bfe5f5a7bc974a25611d1dd775e0428f44cacda311fea"
+    },
+    "c5616af140ce9a3e75da1f2e": {
+      "name": "si-seashell-04",
+      "group": "seashell",
+      "reference": "f0755690edfdd2eb0a91b4b7a1ee6fbbf5cffeb21589e83f6eaaf4ea110cb72a",
+      "answer": "e1bbc51bd948dae15a2aceff81d839a1e4cc53b7fcbf97b396cd0b18afeddc56"
+    },
+    "def9f407e0402e547b6e11a0": {
+      "name": "gb-reflect",
+      "group": "gb82",
+      "reference": "f0e5c0d7e5ca7a9297cf7be636706b7f51158c17635198363a3d5ea163ee6474",
+      "answer": "b8d8e8dd22d9acc68aed53805a71b297a6c3282f27319285fdd64bd8a51c65c9"
+    },
+    "e682817d44947222c9e1c167": {
+      "name": "gb-rain",
+      "group": "gb82",
+      "reference": "361db21350c67d06f5c6c30c7956841957878729f7486b5cd7f0cfd0b56e6d16",
+      "answer": "45fa03f1673bcec41443e4936ed388c742ed7505e78de0bbfb530c1ed77ff4eb"
+    },
+    "ecd14d72bc64246f160bbea7": {
+      "name": "si-seashell-08",
+      "group": "seashell",
+      "reference": "e6145f7afda796d5bf13cf86dd1d6eba05ebe08708a315edaffa6dfa9d59da30",
+      "answer": "a3efc01c6169b038f3fddb6b2433e55d5ac8ac7811fdebd797edc1fee9544475"
+    },
+    "f6c7c08edf6055a12ed79a4f": {
+      "name": "gb-city",
+      "group": "gb82",
+      "reference": "247d479a48adba199d9be33b8fced15378a90ef64800c53adcab49ae9e292b26",
+      "answer": "5e5fd4e225db9c47346d0bd498172cb075b82abc46485e58fb999e2bbc7df08b"
+    }
+  }
+}

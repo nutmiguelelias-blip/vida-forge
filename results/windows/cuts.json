@@ -1,0 +1,103 @@
+{
+  "lock": "d13889027fe3dc6bdbabf85adb46b35706f2838b691488c0205c18de705284ed",
+  "methods": {
+    "frozen": {
+      "tested": 1966080,
+      "changes_proposed": 1695870,
+      "accepted_changes": 859357,
+      "strictly_better": 855328,
+      "declined_changes": 836513
+    },
+    "plain": {
+      "tested": 1966080,
+      "changes_proposed": 1698357,
+      "accepted_changes": 842101,
+      "strictly_better": 838148,
+      "declined_changes": 856256
+    },
+    "protected": {
+      "tested": 1966080,
+      "changes_proposed": 1692546,
+      "accepted_changes": 848914,
+      "strictly_better": 845039,
+      "declined_changes": 843632
+    },
+    "uniform": {
+      "tested": 1966080,
+      "changes_proposed": 1648150,
+      "accepted_changes": 684633,
+      "strictly_better": 681020,
+      "declined_changes": 963517
+    },
+    "volume": {
+      "tested": 1966080,
+      "changes_proposed": 1648808,
+      "accepted_changes": 697380,
+      "strictly_better": 693863,
+      "declined_changes": 951428
+    },
+    "shuffle": {
+      "tested": 1966080,
+      "changes_proposed": 1648684,
+      "accepted_changes": 687436,
+      "strictly_better": 683922,
+      "declined_changes": 961248
+    },
+    "fast": {
+      "tested": 1966080,
+      "changes_proposed": 1893876,
+      "accepted_changes": 1676604,
+      "strictly_better": 1673825,
+      "declined_changes": 217272
+    },
+    "tiny": {
+      "tested": 1966080,
+      "changes_proposed": 1866828,
+      "accepted_changes": 1152427,
+      "strictly_better": 1151160,
+      "declined_changes": 714401
+    },
+    "nearest": {
+      "tested": 1966080,
+      "changes_proposed": 405178,
+      "accepted_changes": 0,
+      "strictly_better": 0,
+      "declined_changes": 405178
+    },
+    "classic": {
+      "tested": 1966080,
+      "changes_proposed": 984028,
+      "accepted_changes": 348082,
+      "strictly_better": 347832,
+      "declined_changes": 635946
+    },
+    "net": {
+      "tested": 1966080,
+      "changes_proposed": 1531200,
+      "accepted_changes": 452274,
+      "strictly_better": 451708,
+      "declined_changes": 1078926
+    },
+    "guard": {
+      "tested": 1966080,
+      "changes_proposed": 1578730,
+      "accepted_changes": 507962,
+      "strictly_better": 507032,
+      "declined_changes": 1070768
+    },
+    "draw": {
+      "tested": 1966080,
+      "changes_proposed": 0,
+      "accepted_changes": 0,
+      "strictly_better": 0,
+      "declined_changes": 0
+    }
+  },
+  "totals": {
+    "tested": 25559040,
+    "changes_proposed": 18292255,
+    "accepted_changes": 8757170,
+    "strictly_better": 8728877,
+    "declined_changes": 9535085
+  }
+}

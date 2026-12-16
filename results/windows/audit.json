@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "counts": {
+    "scenes": 20,
+    "rows": 6880,
+    "masks": 2080,
+    "queried_blocks": 6814080,
+    "certified_groups": 25559040
+  },
+  "discrepancies": {
+    "mse": 0,
+    "mae": 0,
+    "violation": 0,
+    "inside_channels": 0,
+    "outside_channels": 0,
+    "sse_increases": 0
+  },
+  "max_absolute_difference": {
+    "mse": 0.0,
+    "mae": 7.105427357601002e-15,
+    "violation": 0.0
+  },
+  "absolute_tolerance": 1e-08,
+  "output_sha256": "d13889027fe3dc6bdbabf85adb46b35706f2838b691488c0205c18de705284ed",
+  "rows_sha256": "9ec769e822dd86ed1eb64b502d6e5dde56d113aeb2f9daa6c0228b40bfc664d0",
+  "rounding": true
+}
