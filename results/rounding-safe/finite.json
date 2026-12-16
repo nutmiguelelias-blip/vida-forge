@@ -1,0 +1,47 @@
+{
+  "rows": [
+    {
+      "maximum": 1,
+      "input_pairs": 112,
+      "tested_triples": 12288,
+      "unique": 98,
+      "tied": 14,
+      "common_miss": 10,
+      "impossible_safe_match": 10,
+      "hybrid_miss": 10,
+      "hybrid_avoidable_miss": 0
+    },
+    {
+      "maximum": 2,
+      "input_pairs": 891,
+      "tested_triples": 1594323,
+      "unique": 761,
+      "tied": 130,
+      "common_miss": 114,
+      "impossible_safe_match": 96,
+      "hybrid_miss": 96,
+      "hybrid_avoidable_miss": 0
+    },
+    {
+      "maximum": 3,
+      "input_pairs": 3840,
+      "tested_triples": 50331648,
+      "unique": 3236,
+      "tied": 604,
+      "common_miss": 564,
+      "impossible_safe_match": 378,
+      "hybrid_miss": 378,
+      "hybrid_avoidable_miss": 0
+    }
+  ],
+  "total": {
+    "input_pairs": 4843,
+    "tested_triples": 51938259,
+    "unique": 4095,
+    "tied": 748,
+    "common_miss": 688,
+    "impossible_safe_match": 484,
+    "hybrid_miss": 484,
+    "hybrid_avoidable_miss": 0
+  }
+}

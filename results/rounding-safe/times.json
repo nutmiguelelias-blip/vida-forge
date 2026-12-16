@@ -1,0 +1,3642 @@
+[
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.029597099986858666,
+    "all_four_s": 0.08978919999208301
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.027993900002911687,
+    "all_four_s": 0.07863699999870732
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.026946400001179427,
+    "all_four_s": 0.07851740001933649
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.026989799982402474,
+    "all_four_s": 0.07821369997691363
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.026894799986621365,
+    "all_four_s": 0.08241709999856539
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.02989119998528622,
+    "all_four_s": 0.08172980000381358
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.02721400000154972,
+    "all_four_s": 0.07889070000965148
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.02681690000463277,
+    "all_four_s": 0.09203770000021905
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.028884700004709885,
+    "all_four_s": 0.08190320001449436
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.027230000006966293,
+    "all_four_s": 0.07943080001859926
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.0270332999934908,
+    "all_four_s": 0.07799119999981485
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.027414900017902255,
+    "all_four_s": 0.08037090001744218
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.026841399987461045,
+    "all_four_s": 0.07966899999883026
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.027218200004426762,
+    "all_four_s": 0.07907190002151765
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.027690699993399903,
+    "all_four_s": 0.08090599998831749
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.026840500009711832,
+    "all_four_s": 0.07859630000893958
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.027703400002792478,
+    "all_four_s": 0.0782162000250537
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.02709540000068955,
+    "all_four_s": 0.07906560000265017
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.027361600019503385,
+    "all_four_s": 0.07916340001975186
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.028151099977549165,
+    "all_four_s": 0.07969660000526346
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.027451500005554408,
+    "all_four_s": 0.07963389999349602
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.027103500004159287,
+    "all_four_s": 0.08445779999601655
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.026292199996532872,
+    "all_four_s": 0.07934859997476451
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.026645500009180978,
+    "all_four_s": 0.0766536999726668
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.027484399994136766,
+    "all_four_s": 0.07720519998110831
+  },
+  {
+    "id": "0fe535c5dfc40f217658ad01",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.026270899979863316,
+    "all_four_s": 0.07827920001000166
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.026441800000611693,
+    "all_four_s": 0.07753280000179075
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.02717260000645183,
+    "all_four_s": 0.07788649998838082
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.025975199998356402,
+    "all_four_s": 0.08027599999331869
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.027549199992790818,
+    "all_four_s": 0.07625660000485368
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.027693100011674687,
+    "all_four_s": 0.07776780001586303
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.025907700008247048,
+    "all_four_s": 0.07619580000755377
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.025837199995294213,
+    "all_four_s": 0.07607000001007691
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.02588050000485964,
+    "all_four_s": 0.07661530000041239
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.025805399985983968,
+    "all_four_s": 0.07484630000544712
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.02744839998194948,
+    "all_four_s": 0.07821629999671131
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.027124400017783046,
+    "all_four_s": 0.07824210001854226
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.02639499999349937,
+    "all_four_s": 0.07684850000077859
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.026317200012272224,
+    "all_four_s": 0.0780899999954272
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.025982299994211644,
+    "all_four_s": 0.07491339999251068
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.029993099975399673,
+    "all_four_s": 0.0765704000077676
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.025328799994895235,
+    "all_four_s": 0.08078739998745732
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.026103699987288564,
+    "all_four_s": 0.07743059998028912
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.029048600001260638,
+    "all_four_s": 0.07693099998869002
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.02603770000860095,
+    "all_four_s": 0.07686680002370849
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.02571019998867996,
+    "all_four_s": 0.07716549999895506
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.026355700014391914,
+    "all_four_s": 0.07650689998990856
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.026200099993729964,
+    "all_four_s": 0.07582100000581704
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.02523189998464659,
+    "all_four_s": 0.07817039999645203
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.025438500015297905,
+    "all_four_s": 0.07465609998325817
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.02715939999325201,
+    "all_four_s": 0.07795249999617226
+  },
+  {
+    "id": "1838aeadca27b934dff379c5",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.025448200001847,
+    "all_four_s": 0.07690499999444
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.02578900000662543,
+    "all_four_s": 0.07595110000693239
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.025892900011967868,
+    "all_four_s": 0.07546760002151132
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.025900499982526526,
+    "all_four_s": 0.07696929998928681
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.02621830001589842,
+    "all_four_s": 0.07547709997743368
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.026530599978286773,
+    "all_four_s": 0.07641430001240224
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.02988529999856837,
+    "all_four_s": 0.07741100000566803
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.025254700012737885,
+    "all_four_s": 0.0749970999895595
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.02574720000848174,
+    "all_four_s": 0.07499039999675006
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.024928900005761534,
+    "all_four_s": 0.07566220001899637
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.025503499986371025,
+    "all_four_s": 0.07478970001102425
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.02547190000768751,
+    "all_four_s": 0.07566070000757463
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.025457300012931228,
+    "all_four_s": 0.07496610001544468
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.02565100000356324,
+    "all_four_s": 0.08079030000953935
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.025315799983218312,
+    "all_four_s": 0.07534879999002442
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.026188400021055713,
+    "all_four_s": 0.07559010002296418
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.026090400002431124,
+    "all_four_s": 0.08666790000279434
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.027935999998589978,
+    "all_four_s": 0.0852524999936577
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.03252969999448396,
+    "all_four_s": 0.07914359998540021
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.027098999998997897,
+    "all_four_s": 0.08008320000953972
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.02676509998855181,
+    "all_four_s": 0.09498359999270178
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.02803499999572523,
+    "all_four_s": 0.10451629999442957
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.024610199994640425,
+    "all_four_s": 0.07413629998336546
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.02506460002041422,
+    "all_four_s": 0.075211900024442
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.02452960002119653,
+    "all_four_s": 0.07484529999783263
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.02539600001182407,
+    "all_four_s": 0.07522910000989214
+  },
+  {
+    "id": "30938d8a867127004b9cb338",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.025147799984551966,
+    "all_four_s": 0.07585960000869818
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.03203870001016185,
+    "all_four_s": 0.08209300000453368
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.02797140000620857,
+    "all_four_s": 0.08229329998721369
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.031293599982745945,
+    "all_four_s": 0.08492540000588633
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.02756829999270849,
+    "all_four_s": 0.08087320000049658
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.026676999987103045,
+    "all_four_s": 0.0792508999875281
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.031099799991352484,
+    "all_four_s": 0.10333260000334121
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.025475100002950057,
+    "all_four_s": 0.08018760001868941
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.026569100009510294,
+    "all_four_s": 0.07707859997753985
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.02555780002148822,
+    "all_four_s": 0.0737405999971088
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.025880100001813844,
+    "all_four_s": 0.07561749999877065
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.025359499995829538,
+    "all_four_s": 0.07736819999990985
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.02600350001011975,
+    "all_four_s": 0.07713229997898452
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.02593559998786077,
+    "all_four_s": 0.07683299999916926
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.025559600006090477,
+    "all_four_s": 0.08268500000122003
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.028916799987200648,
+    "all_four_s": 0.07752329998766072
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.025694900017697364,
+    "all_four_s": 0.07588720001513138
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.025872099999105558,
+    "all_four_s": 0.07711700000800192
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.025744699989445508,
+    "all_four_s": 0.0773087999841664
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.02855319998343475,
+    "all_four_s": 0.0791791999945417
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.02762740000616759,
+    "all_four_s": 0.07844879999174736
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.026105199998710304,
+    "all_four_s": 0.07816489998367615
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.027743299986468628,
+    "all_four_s": 0.08295889999135397
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.034125199978007004,
+    "all_four_s": 0.08145530000911094
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.025203799974406138,
+    "all_four_s": 0.07805400001234375
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.026066200021887198,
+    "all_four_s": 0.07640190000529401
+  },
+  {
+    "id": "3b7680a471c7ab200f1fe101",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.025446099985856563,
+    "all_four_s": 0.07648380001774058
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.025078800012124702,
+    "all_four_s": 0.07619969997904263
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.02675789999193512,
+    "all_four_s": 0.07822979998309165
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.025776199996471405,
+    "all_four_s": 0.07654249999905005
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.02626290000625886,
+    "all_four_s": 0.07646859998931177
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.025573500024620444,
+    "all_four_s": 0.07550120001542382
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.02569239999866113,
+    "all_four_s": 0.07607710000593215
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.025469899992458522,
+    "all_four_s": 0.07480499998200685
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.026152300008106977,
+    "all_four_s": 0.0764146999863442
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.025858100008917972,
+    "all_four_s": 0.07738360000075772
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.032135299989022315,
+    "all_four_s": 0.08613309997599572
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.025883099995553493,
+    "all_four_s": 0.07613329999730922
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.026155200001085177,
+    "all_four_s": 0.07830049999756739
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.02433559999917634,
+    "all_four_s": 0.0754540000052657
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.02546439997968264,
+    "all_four_s": 0.08382319999509491
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.02605869999388233,
+    "all_four_s": 0.07646680000470951
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.025355199992191046,
+    "all_four_s": 0.07772699999623
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.029423700005281717,
+    "all_four_s": 0.076139000011608
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.025469899992458522,
+    "all_four_s": 0.07694630001788028
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.02593989999149926,
+    "all_four_s": 0.07656670000869781
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.025165500002913177,
+    "all_four_s": 0.07492269997601397
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.026112399995326996,
+    "all_four_s": 0.07973470000433736
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.0255870999826584,
+    "all_four_s": 0.0740386999968905
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.026382000010926276,
+    "all_four_s": 0.0767760000017006
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.026853000017581508,
+    "all_four_s": 0.08026830002199858
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.025362599990330637,
+    "all_four_s": 0.07533409999450669
+  },
+  {
+    "id": "3f828d7dd475bbaea4886d0f",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.024169800017261878,
+    "all_four_s": 0.07553199998801574
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.025360300001921132,
+    "all_four_s": 0.0770607000158634
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.02468959998805076,
+    "all_four_s": 0.07573839998804033
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.025272300001233816,
+    "all_four_s": 0.08630819999962114
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.027610399993136525,
+    "all_four_s": 0.08259780000662431
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.027427799999713898,
+    "all_four_s": 0.09219639998627827
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.027835599990794435,
+    "all_four_s": 0.08143679998465814
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.026860800018766895,
+    "all_four_s": 0.0805945000029169
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.02802470000460744,
+    "all_four_s": 0.08127009999589063
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.027384999993955716,
+    "all_four_s": 0.08035649999510497
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.028369999985443428,
+    "all_four_s": 0.09654669999144971
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.02547739999135956,
+    "all_four_s": 0.07480780000332743
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.02613250000285916,
+    "all_four_s": 0.07929940000758506
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.025130699999863282,
+    "all_four_s": 0.07583630000590347
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.025509300001431257,
+    "all_four_s": 0.07370530001935549
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.024821700004395097,
+    "all_four_s": 0.07479360001161695
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.025513800006592646,
+    "all_four_s": 0.075488000002224
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.02516220000688918,
+    "all_four_s": 0.07476700001279823
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.025062400003662333,
+    "all_four_s": 0.07714720000512898
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.02596649999031797,
+    "all_four_s": 0.07866309999371879
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.025564300012774765,
+    "all_four_s": 0.07565959999919869
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.02590149999014102,
+    "all_four_s": 0.0821795999945607
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.027324599999701604,
+    "all_four_s": 0.08595030001015402
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.0259753999998793,
+    "all_four_s": 0.07631279999623075
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.02892079998855479,
+    "all_four_s": 0.10579850000794977
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.031244599987985566,
+    "all_four_s": 0.08604230001219548
+  },
+  {
+    "id": "4893f21637c60e9cd87843dc",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.026062199991429225,
+    "all_four_s": 0.07988649999606423
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.026122799987206236,
+    "all_four_s": 0.07493639999302104
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.02486269999644719,
+    "all_four_s": 0.07482239999808371
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.026543199986917898,
+    "all_four_s": 0.07554119999986142
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.024561600002925843,
+    "all_four_s": 0.07729280000785366
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.030725899996468797,
+    "all_four_s": 0.07526379998307675
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.02606760000344366,
+    "all_four_s": 0.08000690001063049
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.03194879999500699,
+    "all_four_s": 0.08486319999792613
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.03212069999426603,
+    "all_four_s": 0.07905410000239499
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.027949899988016114,
+    "all_four_s": 0.07802990000345744
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.02935200001229532,
+    "all_four_s": 0.08250730001600459
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.026824000000488013,
+    "all_four_s": 0.07825819999561645
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.026947000005748123,
+    "all_four_s": 0.07839909999165684
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.026243200001772493,
+    "all_four_s": 0.08655609999550506
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.041626299993367866,
+    "all_four_s": 0.11822619999293238
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.04508319997694343,
+    "all_four_s": 0.1226021999900695
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.04803459998220205,
+    "all_four_s": 0.13457709999056533
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.041515299992170185,
+    "all_four_s": 0.12006529999780469
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.04567320001660846,
+    "all_four_s": 0.12686310001299717
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.043291599984513596,
+    "all_four_s": 0.13942999998107553
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.05067550000967458,
+    "all_four_s": 0.14193949999753386
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.04685539999627508,
+    "all_four_s": 0.10550259999581613
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.030597699980717152,
+    "all_four_s": 0.10647869997774251
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.03007949999300763,
+    "all_four_s": 0.09326839999994263
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.034655600000405684,
+    "all_four_s": 0.1080515000212472
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.03404689999297261,
+    "all_four_s": 0.10000109998509288
+  },
+  {
+    "id": "575a9970ff62b0d00434d22e",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.03346050000982359,
+    "all_four_s": 0.10638230000040494
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.03500160001567565,
+    "all_four_s": 0.13687250000657514
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.04968090000329539,
+    "all_four_s": 0.1322580999985803
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.043711200007237494,
+    "all_four_s": 0.12285210000118241
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.029676199977984652,
+    "all_four_s": 0.08674780000001192
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.02735210000537336,
+    "all_four_s": 0.0852230999735184
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.02642020001076162,
+    "all_four_s": 0.07880600000498816
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.02632079998147674,
+    "all_four_s": 0.08242779999272898
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.03716440001153387,
+    "all_four_s": 0.13046379998559132
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.026765899994643405,
+    "all_four_s": 0.07439899997552857
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.025192700006300583,
+    "all_four_s": 0.074033100012457
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.024942300020484254,
+    "all_four_s": 0.07393870002124459
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.02543450001394376,
+    "all_four_s": 0.07486930000595748
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.025305099989054725,
+    "all_four_s": 0.07527219998883083
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.027038800006266683,
+    "all_four_s": 0.07593799999449402
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.02488219999941066,
+    "all_four_s": 0.07386039997800253
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.025574800005415455,
+    "all_four_s": 0.07314490000135265
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.024602299992693588,
+    "all_four_s": 0.07364180000149645
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.024623399978736416,
+    "all_four_s": 0.07919799999217503
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.026386499986983836,
+    "all_four_s": 0.0806258000084199
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.026819099992280826,
+    "all_four_s": 0.0740380999923218
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.025642399996286258,
+    "all_four_s": 0.07932419999269769
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.024804500018944964,
+    "all_four_s": 0.07411080002202652
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.025933600001735613,
+    "all_four_s": 0.07619789999444038
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.025556799984769896,
+    "all_four_s": 0.07474209999782033
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.025636900012614205,
+    "all_four_s": 0.07509319999371655
+  },
+  {
+    "id": "7cf9753bbaff3e43f26f6bee",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.02444919999106787,
+    "all_four_s": 0.07653799999388866
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.026006900006905198,
+    "all_four_s": 0.07696589999250136
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.026815899997018278,
+    "all_four_s": 0.07809879997512326
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.026335800008382648,
+    "all_four_s": 0.0769729999883566
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.025838100002147257,
+    "all_four_s": 0.07590460000210442
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.02560340001946315,
+    "all_four_s": 0.07519089998095296
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.028666800004430115,
+    "all_four_s": 0.07613100000889972
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.024549800000386313,
+    "all_four_s": 0.07489729998633265
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.025679799990030006,
+    "all_four_s": 0.07512120000319555
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.024770400021225214,
+    "all_four_s": 0.07283440002356656
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.024636399990413338,
+    "all_four_s": 0.08331359998555854
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.025854299979982898,
+    "all_four_s": 0.0756843000126537
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.02552530000684783,
+    "all_four_s": 0.07477489998564124
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.025359799998113886,
+    "all_four_s": 0.0761513999896124
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.024640200019348413,
+    "all_four_s": 0.07608020000043325
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.025590900011593476,
+    "all_four_s": 0.07572620001155883
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.026226699992548674,
+    "all_four_s": 0.10796500000287779
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.04211599999689497,
+    "all_four_s": 0.1076871000113897
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.03172570001333952,
+    "all_four_s": 0.08984549998422153
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.028539499995531514,
+    "all_four_s": 0.0845784000121057
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.024953800020739436,
+    "all_four_s": 0.08263709998573177
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.028861099999630824,
+    "all_four_s": 0.09557070001028478
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.02902320001157932,
+    "all_four_s": 0.0824385000159964
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.03166529998998158,
+    "all_four_s": 0.08290010000928305
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.031735099997604266,
+    "all_four_s": 0.08414319998701103
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.026878500008024275,
+    "all_four_s": 0.07979089999571443
+  },
+  {
+    "id": "85eb2df0e4b22d41f18fdf2e",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.025227499980246648,
+    "all_four_s": 0.07608140000957064
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.025579299981473014,
+    "all_four_s": 0.07562300001154654
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.024592100002337247,
+    "all_four_s": 0.07747469999594614
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.025520899973344058,
+    "all_four_s": 0.07368269999278709
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.025398500001756474,
+    "all_four_s": 0.07443860001512803
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.024598800024250522,
+    "all_four_s": 0.08148020002408884
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.02526900000520982,
+    "all_four_s": 0.07480480000958778
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.025670600007288158,
+    "all_four_s": 0.07740929999272339
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.025844600022537634,
+    "all_four_s": 0.08613169999443926
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.02588370000012219,
+    "all_four_s": 0.08788199999253266
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.025727699976414442,
+    "all_four_s": 0.0800681000109762
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.02631489999475889,
+    "all_four_s": 0.08015080000041053
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.03227110000443645,
+    "all_four_s": 0.0762850999890361
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.026376199995866045,
+    "all_four_s": 0.08114100000238977
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.02705269999569282,
+    "all_four_s": 0.07893740001600236
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.02597710001282394,
+    "all_four_s": 0.07930870002019219
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.0267015999997966,
+    "all_four_s": 0.07752479999908246
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.026244700013194233,
+    "all_four_s": 0.07609149999916553
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.02605679997941479,
+    "all_four_s": 0.07736200001090765
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.02521859999978915,
+    "all_four_s": 0.09270710000419058
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.02822750000632368,
+    "all_four_s": 0.08325960001093335
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.027921800006879494,
+    "all_four_s": 0.080334700003732
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.03504690001136623,
+    "all_four_s": 0.0820106000173837
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.027218199975322932,
+    "all_four_s": 0.0794721000129357
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.027101199986645952,
+    "all_four_s": 0.07946209999499843
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.03365450000273995,
+    "all_four_s": 0.08633330001612194
+  },
+  {
+    "id": "9952f150bb7b977a8637b305",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.027038600004743785,
+    "all_four_s": 0.10247319997870363
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.02646719999029301,
+    "all_four_s": 0.07907549999072216
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.02654439999605529,
+    "all_four_s": 0.0791181999957189
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.025308400014182553,
+    "all_four_s": 0.07879999998840503
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.025494700006674975,
+    "all_four_s": 0.08399389998521656
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.02582880001864396,
+    "all_four_s": 0.07602439998299815
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.026073699991684407,
+    "all_four_s": 0.07651059998897836
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.02519630000460893,
+    "all_four_s": 0.08034849999239668
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.025610499986214563,
+    "all_four_s": 0.0774606000049971
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.025752299989107996,
+    "all_four_s": 0.07757490000221878
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.024898800009395927,
+    "all_four_s": 0.07617740001296625
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.026259499980369583,
+    "all_four_s": 0.07645550000597723
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.025945500005036592,
+    "all_four_s": 0.07486000002245419
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.02563160000136122,
+    "all_four_s": 0.07686969998758286
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.02497540001058951,
+    "all_four_s": 0.08133969997288659
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.028723099996568635,
+    "all_four_s": 0.07684990001143888
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.025203299999702722,
+    "all_four_s": 0.07527279999339953
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.025239600014174357,
+    "all_four_s": 0.07721540000056848
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.026194400008535013,
+    "all_four_s": 0.07779059998574667
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.02608969999710098,
+    "all_four_s": 0.07575600000564009
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.02577710000332445,
+    "all_four_s": 0.07660249999025837
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.025266100012231618,
+    "all_four_s": 0.0773402999911923
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.026986600016243756,
+    "all_four_s": 0.07767309999326244
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.025285399984568357,
+    "all_four_s": 0.07625539999571629
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.025533100008033216,
+    "all_four_s": 0.07657279999693856
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.026062399992952123,
+    "all_four_s": 0.07792300000437535
+  },
+  {
+    "id": "9ecea6b07cca7394c77708ad",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.025783800025237724,
+    "all_four_s": 0.07685270000365563
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.027193900023121387,
+    "all_four_s": 0.07738770000287332
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.025282599992351606,
+    "all_four_s": 0.07631400000536814
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.026251900009810925,
+    "all_four_s": 0.07905919998302124
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.025065199995879084,
+    "all_four_s": 0.07537460001185536
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.025326999981189147,
+    "all_four_s": 0.0761892999871634
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.02620230001048185,
+    "all_four_s": 0.07933449998381548
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.027158199984114617,
+    "all_four_s": 0.0800087999959942
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.031830200023250654,
+    "all_four_s": 0.08148190000792965
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.027096200006781146,
+    "all_four_s": 0.0776590000023134
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.0262790999840945,
+    "all_four_s": 0.07644139998592436
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.027220499992836267,
+    "all_four_s": 0.07601489999797195
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.025379600003361702,
+    "all_four_s": 0.07660089997807518
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.02580669999588281,
+    "all_four_s": 0.0781317999935709
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.025980599981267005,
+    "all_four_s": 0.07683810000889935
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.027724600018700585,
+    "all_four_s": 0.07822609998402186
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.025495200010482222,
+    "all_four_s": 0.07627019999199547
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.025998600001912564,
+    "all_four_s": 0.07557329998235218
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.025246999983210117,
+    "all_four_s": 0.07999800000106916
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.0251845000020694,
+    "all_four_s": 0.07586920002358966
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.025703799998154864,
+    "all_four_s": 0.07506420000572689
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.025478499999735504,
+    "all_four_s": 0.07502150000073016
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.029310199985047802,
+    "all_four_s": 0.07471859999350272
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.02515190001577139,
+    "all_four_s": 0.07492659997660667
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.025491700012935326,
+    "all_four_s": 0.07535899998038076
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.026895199989667162,
+    "all_four_s": 0.07422849998692982
+  },
+  {
+    "id": "a15d98406a2ab604c6c4ec73",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.026107699988642707,
+    "all_four_s": 0.07764249999308959
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.024934699991717935,
+    "all_four_s": 0.07577460000175051
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.025435199990170076,
+    "all_four_s": 0.07462889997987077
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.025899300002492964,
+    "all_four_s": 0.07411960000172257
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.024885899998480454,
+    "all_four_s": 0.07421739998972043
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.025538899993989617,
+    "all_four_s": 0.07631110001238994
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.024703700008103624,
+    "all_four_s": 0.07851729998947121
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.02473699999973178,
+    "all_four_s": 0.07616679999046028
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.02720660000341013,
+    "all_four_s": 0.07535550001193769
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.025487499980954453,
+    "all_four_s": 0.07310040001175366
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.025468100007856265,
+    "all_four_s": 0.07448990002740175
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.024503099994035438,
+    "all_four_s": 0.0735514999832958
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.025958200014429167,
+    "all_four_s": 0.07365910001681186
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.02612970001064241,
+    "all_four_s": 0.07439110000268556
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.024913500004913658,
+    "all_four_s": 0.07472600002074614
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.025421099999221042,
+    "all_four_s": 0.07882470000186004
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.030858299985993654,
+    "all_four_s": 0.07350369999767281
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.0258509999839589,
+    "all_four_s": 0.07457719999365509
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.024831100017763674,
+    "all_four_s": 0.07362449998618104
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.0255814999982249,
+    "all_four_s": 0.07423229998676106
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.025757199997315183,
+    "all_four_s": 0.07799590000649914
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.024562799982959405,
+    "all_four_s": 0.07544909999705851
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.026008700020611286,
+    "all_four_s": 0.08214690000750124
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.027206200000364333,
+    "all_four_s": 0.07877490000100806
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.02681840001605451,
+    "all_four_s": 0.07744739999179728
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.0315104000037536,
+    "all_four_s": 0.07923199998913333
+  },
+  {
+    "id": "afd78e727861378d102c7ecf",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.026499100000364706,
+    "all_four_s": 0.07789720001164824
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.02749420001055114,
+    "all_four_s": 0.08045819998369552
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.03826969998772256,
+    "all_four_s": 0.07841929999995045
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.028977600013604388,
+    "all_four_s": 0.077225900022313
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.025461800018092617,
+    "all_four_s": 0.07464289999916218
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.02465229999506846,
+    "all_four_s": 0.07413660001475364
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.025575100007699803,
+    "all_four_s": 0.07541289998334832
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.02584360001492314,
+    "all_four_s": 0.08248509999248199
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.03265000000828877,
+    "all_four_s": 0.08005180000327528
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.026448699994944036,
+    "all_four_s": 0.07925680000334978
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.026656000001821667,
+    "all_four_s": 0.07848399999784306
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.027204700018046424,
+    "all_four_s": 0.08782260000589304
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.026169099990511313,
+    "all_four_s": 0.08056900001247413
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.026955699984682724,
+    "all_four_s": 0.0951737999857869
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.027835499990032986,
+    "all_four_s": 0.07452529997681268
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.024695700005395338,
+    "all_four_s": 0.07479500002227724
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.025408399989828467,
+    "all_four_s": 0.07439540000632405
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.025605899980291724,
+    "all_four_s": 0.07348819999606349
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.025643899978604168,
+    "all_four_s": 0.07974499999545515
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.025328500021714717,
+    "all_four_s": 0.07779820001451299
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.026155100000323728,
+    "all_four_s": 0.07411680000950582
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.02540650000446476,
+    "all_four_s": 0.07505839999066666
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.025525699980789796,
+    "all_four_s": 0.0756767000129912
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.02596379999886267,
+    "all_four_s": 0.07450970000354573
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.02622020000126213,
+    "all_four_s": 0.07437020001816563
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.025316499988548458,
+    "all_four_s": 0.07551579998107627
+  },
+  {
+    "id": "b5012667234c8e79c6ce632d",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.02744949999032542,
+    "all_four_s": 0.07665740000084043
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.02566590000060387,
+    "all_four_s": 0.07511720000184141
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.02579299997887574,
+    "all_four_s": 0.07687620000797324
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.024813500000163913,
+    "all_four_s": 0.07571879998431541
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.026238799997372553,
+    "all_four_s": 0.07549639997887425
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.024595700000645593,
+    "all_four_s": 0.07369360001757741
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.02464180000242777,
+    "all_four_s": 0.07850400000461377
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.025648999988334253,
+    "all_four_s": 0.08704369998304173
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.026400300004752353,
+    "all_four_s": 0.07967390000703745
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.024912900000344962,
+    "all_four_s": 0.07443970002350397
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.025644200009992346,
+    "all_four_s": 0.0757465000206139
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.02579179999884218,
+    "all_four_s": 0.07421449999674223
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.02586579998023808,
+    "all_four_s": 0.07610390000627376
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.024474099976941943,
+    "all_four_s": 0.07632789999479428
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.025528900005156174,
+    "all_four_s": 0.07716389998677187
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.027583699993556365,
+    "all_four_s": 0.07546939997700974
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.02484349999576807,
+    "all_four_s": 0.07518769998569041
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.026629299973137677,
+    "all_four_s": 0.08124319999478757
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.025574899977073073,
+    "all_four_s": 0.07761269999900833
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.024888499989174306,
+    "all_four_s": 0.07483279998996295
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.02461089999997057,
+    "all_four_s": 0.07553800000459887
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.025382499996339902,
+    "all_four_s": 0.07427280000410974
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.02577690000180155,
+    "all_four_s": 0.0782871000119485
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.02490410002064891,
+    "all_four_s": 0.07457720002275892
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.02574559999629855,
+    "all_four_s": 0.07444640001631342
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.026347899984102696,
+    "all_four_s": 0.07489829999394715
+  },
+  {
+    "id": "bbd18ef0fa3f3a4c94a62854",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.024495699995895848,
+    "all_four_s": 0.07635570000275038
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.02569270000094548,
+    "all_four_s": 0.07583369998610578
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.02541229999042116,
+    "all_four_s": 0.07350420000148006
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.02603500001714565,
+    "all_four_s": 0.07391959999222308
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.027449100016383454,
+    "all_four_s": 0.07802660000743344
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.025685499975224957,
+    "all_four_s": 0.07422989999759011
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.025417700002435595,
+    "all_four_s": 0.07530070000211708
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.02444070001365617,
+    "all_four_s": 0.07541399999172427
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.025484199984930456,
+    "all_four_s": 0.07402510000974871
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.025065499998163432,
+    "all_four_s": 0.0731853999895975
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.025216199981514364,
+    "all_four_s": 0.0748619000078179
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.02575920001254417,
+    "all_four_s": 0.07971579997683875
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.025589600001694635,
+    "all_four_s": 0.0745685999863781
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.024465299997245893,
+    "all_four_s": 0.07507930000429042
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.02489380000042729,
+    "all_four_s": 0.07493500001146458
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.02560490000178106,
+    "all_four_s": 0.07499369999277405
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.02567030000500381,
+    "all_four_s": 0.0749297000002116
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.02472080002189614,
+    "all_four_s": 0.07737000001361594
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.02602270001079887,
+    "all_four_s": 0.07451700000092387
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.02496229999815114,
+    "all_four_s": 0.07973959998344071
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.024660900002345443,
+    "all_four_s": 0.0770827999804169
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.02582710000569932,
+    "all_four_s": 0.07491620001383126
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.02589250000892207,
+    "all_four_s": 0.08615909999934956
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.037363800016464666,
+    "all_four_s": 0.07522829997469671
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.025855799991404638,
+    "all_four_s": 0.07501119998050854
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.02578130000620149,
+    "all_four_s": 0.07459850001032464
+  },
+  {
+    "id": "c5616af140ce9a3e75da1f2e",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.025865400006296113,
+    "all_four_s": 0.08123670000350103
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.024516999983461574,
+    "all_four_s": 0.0757199999934528
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.025881000008666888,
+    "all_four_s": 0.07683029997861013
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.028702599985990673,
+    "all_four_s": 0.08165710000321269
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.02488479999010451,
+    "all_four_s": 0.07671880000270903
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.02561849998892285,
+    "all_four_s": 0.07568010000977665
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.026513999997405335,
+    "all_four_s": 0.07584859998314641
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.024592600006144494,
+    "all_four_s": 0.07709189999150112
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.027068600000347942,
+    "all_four_s": 0.07577360002323985
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.0257739000080619,
+    "all_four_s": 0.074774399981834
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.025260199996409938,
+    "all_four_s": 0.07486940000671893
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.026781900000059977,
+    "all_four_s": 0.0773312000092119
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.025681700004497543,
+    "all_four_s": 0.07764910001424141
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.025277300010202453,
+    "all_four_s": 0.07619829999748617
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.024776300007943064,
+    "all_four_s": 0.07452640001429245
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.025396700017154217,
+    "all_four_s": 0.07820629997877404
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.028329299995675683,
+    "all_four_s": 0.07505549999768846
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.02500350002082996,
+    "all_four_s": 0.07484060002025217
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.025686200009658933,
+    "all_four_s": 0.07414240000071004
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.025171899993438274,
+    "all_four_s": 0.07476879999740049
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.024812999996356666,
+    "all_four_s": 0.07640920000267215
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.025598299980629236,
+    "all_four_s": 0.07449450000422075
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.025871400022879243,
+    "all_four_s": 0.07321699999738485
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.027708400011761114,
+    "all_four_s": 0.07996170001570135
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.025533199979690835,
+    "all_four_s": 0.07570980000309646
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.026410799997393042,
+    "all_four_s": 0.07472850001067854
+  },
+  {
+    "id": "def9f407e0402e547b6e11a0",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.025234100001398474,
+    "all_four_s": 0.07637500000419095
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.02471900000819005,
+    "all_four_s": 0.07605840000906028
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.02533420000690967,
+    "all_four_s": 0.07428300002356991
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.02559020000626333,
+    "all_four_s": 0.07629579998319969
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.025164000020595267,
+    "all_four_s": 0.07537710000178777
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.027698000019881874,
+    "all_four_s": 0.07801340002333745
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.02569109998876229,
+    "all_four_s": 0.0777581000002101
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.025374199991347268,
+    "all_four_s": 0.07557670000824146
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.025711999973282218,
+    "all_four_s": 0.07800360000692308
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.02665680000791326,
+    "all_four_s": 0.07450109999626875
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.026317100011510774,
+    "all_four_s": 0.07502479999675415
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.025878799991915002,
+    "all_four_s": 0.07538939997903071
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.025820199982263148,
+    "all_four_s": 0.08192009999766015
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.025183299992932007,
+    "all_four_s": 0.07685360001050867
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.025007099990034476,
+    "all_four_s": 0.07510180000099353
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.02580959998886101,
+    "all_four_s": 0.07608810000238009
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.026484800007892773,
+    "all_four_s": 0.07699629999115132
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.02524049999192357,
+    "all_four_s": 0.07691629999317229
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.026552499999525025,
+    "all_four_s": 0.0747900000133086
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.025780899974051863,
+    "all_four_s": 0.07922610000241548
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.025957299978472292,
+    "all_four_s": 0.07602680000127293
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.026468500000191852,
+    "all_four_s": 0.08051300002261996
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.025437000003876165,
+    "all_four_s": 0.07397530000889674
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.025097699981415644,
+    "all_four_s": 0.07557469999301247
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.025718899996718392,
+    "all_four_s": 0.07559140000375919
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.025746700004674494,
+    "all_four_s": 0.07418209998286329
+  },
+  {
+    "id": "e682817d44947222c9e1c167",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.024427000025752932,
+    "all_four_s": 0.07630640000570565
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.030052500020246953,
+    "all_four_s": 0.07804300001589581
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.02607019999413751,
+    "all_four_s": 0.07493100001011044
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.026683300005970523,
+    "all_four_s": 0.10588289998122491
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.025592899997718632,
+    "all_four_s": 0.0787613999855239
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.02776399999856949,
+    "all_four_s": 0.07722889998694882
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.02539480000268668,
+    "all_four_s": 0.0758886999974493
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.02454429998761043,
+    "all_four_s": 0.07583029998932034
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.0256748000101652,
+    "all_four_s": 0.07894110001507215
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.024988399993162602,
+    "all_four_s": 0.07441669999388978
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.025009999983012676,
+    "all_four_s": 0.07538080000085756
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.025666100002126768,
+    "all_four_s": 0.07576139998855069
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.02554000000236556,
+    "all_four_s": 0.07495919999200851
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.02523050000309013,
+    "all_four_s": 0.07630270000663586
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.02581430002464913,
+    "all_four_s": 0.07620199999655597
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.02524479999556206,
+    "all_four_s": 0.0750592999975197
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.027546900004381314,
+    "all_four_s": 0.07646690000547096
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.02443459999631159,
+    "all_four_s": 0.07499880000250414
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.02545570000074804,
+    "all_four_s": 0.07509630001732148
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.025543600000673905,
+    "all_four_s": 0.07689709999249317
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.024587699997937307,
+    "all_four_s": 0.07726769999135286
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.025647199974628165,
+    "all_four_s": 0.07470170001033694
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.025143800012301654,
+    "all_four_s": 0.07333250000374392
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.024820899998303503,
+    "all_four_s": 0.08288699999684468
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.02760969998780638,
+    "all_four_s": 0.0762512999936007
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.02573259998462163,
+    "all_four_s": 0.07546449999790639
+  },
+  {
+    "id": "ecd14d72bc64246f160bbea7",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.024737699975958094,
+    "all_four_s": 0.07701999999699183
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 708093,
+    "method": "frozen",
+    "only_common_s": 0.025405499996850267,
+    "all_four_s": 0.07601069999509491
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 708093,
+    "method": "plain",
+    "only_common_s": 0.02558599997428246,
+    "all_four_s": 0.07487240000045858
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 708093,
+    "method": "protected",
+    "only_common_s": 0.025529999984428287,
+    "all_four_s": 0.07511659999727271
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 708093,
+    "method": "uniform",
+    "only_common_s": 0.024552200018661097,
+    "all_four_s": 0.07513800001470372
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 708093,
+    "method": "volume",
+    "only_common_s": 0.026397200010251254,
+    "all_four_s": 0.07882920000702143
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 708093,
+    "method": "shuffle",
+    "only_common_s": 0.025445799983572215,
+    "all_four_s": 0.08162939999601804
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 708093,
+    "method": "fast",
+    "only_common_s": 0.024861899990355596,
+    "all_four_s": 0.07639719999860972
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 708093,
+    "method": "tiny",
+    "only_common_s": 0.025694399984786287,
+    "all_four_s": 0.07608289999188855
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 708093,
+    "method": "nearest",
+    "only_common_s": 0.026721600006567314,
+    "all_four_s": 0.07355020000250079
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 708093,
+    "method": "classic",
+    "only_common_s": 0.024761400010902435,
+    "all_four_s": 0.07562610000604764
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 708093,
+    "method": "net",
+    "only_common_s": 0.026070899999467656,
+    "all_four_s": 0.0752572999917902
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 708093,
+    "method": "guard",
+    "only_common_s": 0.02576360001694411,
+    "all_four_s": 0.0756188000086695
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 708093,
+    "method": "draw",
+    "only_common_s": 0.02704639997682534,
+    "all_four_s": 0.07593049999559298
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 527681,
+    "method": "frozen",
+    "only_common_s": 0.02540509999380447,
+    "all_four_s": 0.07595539998146705
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 527681,
+    "method": "plain",
+    "only_common_s": 0.025715600000694394,
+    "all_four_s": 0.0748320999846328
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 527681,
+    "method": "protected",
+    "only_common_s": 0.0256037000217475,
+    "all_four_s": 0.07624189998023212
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 527681,
+    "method": "uniform",
+    "only_common_s": 0.025249900005292147,
+    "all_four_s": 0.07620019998284988
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 527681,
+    "method": "volume",
+    "only_common_s": 0.02611609999439679,
+    "all_four_s": 0.07497489999514073
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 527681,
+    "method": "shuffle",
+    "only_common_s": 0.026535199984209612,
+    "all_four_s": 0.07589549999102019
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 527681,
+    "method": "fast",
+    "only_common_s": 0.029317000007722527,
+    "all_four_s": 0.07888929999899119
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 527681,
+    "method": "tiny",
+    "only_common_s": 0.025635600002715364,
+    "all_four_s": 0.07454100000904873
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 527681,
+    "method": "nearest",
+    "only_common_s": 0.025681800005258992,
+    "all_four_s": 0.07445680000819266
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 527681,
+    "method": "classic",
+    "only_common_s": 0.024641199997859076,
+    "all_four_s": 0.07474179999553598
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 527681,
+    "method": "net",
+    "only_common_s": 0.02558580000186339,
+    "all_four_s": 0.07436070000403561
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 527681,
+    "method": "guard",
+    "only_common_s": 0.025361399981193244,
+    "all_four_s": 0.07482189999427646
+  },
+  {
+    "id": "f6c7c08edf6055a12ed79a4f",
+    "seed": 527681,
+    "method": "draw",
+    "only_common_s": 0.024780799984000623,
+    "all_four_s": 0.07621209998615086
+  }
+]
