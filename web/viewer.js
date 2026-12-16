@@ -8,6 +8,8 @@ const words = {
   inspectSub:["Compara cada dibujo y la corrección hecha por código.","Compare each drawing with its scripted correction."],
   proofTitle:["Consulta los resultados","Check the results"],
   proofSub:["Cambia el presupuesto y revisa qué fotos perdieron.","Vary the budget and find the images that lost detail."],
+  safeTitle:["¿Es seguro corregir?","Is it safe to correct?"],
+  safeSub:["Prueba los 240 originales que admiten la misma lectura.","Test the 240 originals consistent with a single reading."],
   maskTitle:["Una unidad rompe el empate","One unit breaks the tie"],
   maskSub:["Mira el punto exacto donde se confunden dos dibujos y prueba 25 contraejemplos.","Find the exact reading where two drawings become indistinguishable and try 25 counterexamples."],
   jointTitle:["Abre un archivo de 36 bits","Open a 36-bit archive"],
@@ -118,7 +120,7 @@ function render(){
     const link = $(id);
     link.href = link.getAttribute("href").split("#")[0] + (language ? "#en" : "");
   }
-  for (const id of ["play","inspect","proof"]) {
+  for (const id of ["play","inspect","proof","safe"]) {
     const link = $(id)
     link.href = link.getAttribute("href").split("?")[0] + (language ? "?lang=en" : "")
   }

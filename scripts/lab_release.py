@@ -5,16 +5,16 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
-from scripts import decidir, dual_card, evidence
+from scripts import decidir, dual_card, evidence, round_demo
 from scripts.package_site import PORTABLE, ROOT, site_files, standalone
 
-PAPERS = [f"docs/{topic}.{lang}.pdf" for topic in ("ARTICLE","VENTANAS","PISTAS","PESO-DOBLE")
+PAPERS = [f"docs/{topic}.{lang}.pdf" for topic in ("ARTICLE","VENTANAS","PISTAS","PESO-DOBLE","REPARACION")
           for lang in ("es","en")]
-GUIDE = """V.I.D.A. Forge 0.3 • Laboratorio para abrir sin conexión
+GUIDE = """V.I.D.A. Forge 0.4 • Laboratorio para abrir sin conexión
 
 Extrae el ZIP y abre index.html en un navegador actual con JavaScript activo.
 Para empezar, elige «Dos originales» y mueve el separador. Después abre los ejemplos
-de abajo. Las mediciones y comparaciones locales se hacen en tu navegador.
+de abajo. Prueba la lectura 14 en web/redondeo.html. Las mediciones y comparaciones locales se hacen en tu navegador.
 
 Para ver los resultados por foto abre web/evidencia.html. Pulsa English para cambiar
 el idioma en las páginas que lo permiten. Los documentos están en docs. En español
@@ -23,7 +23,8 @@ externos necesitan Internet. El código experimental en Python y los datos numé
 están en el repositorio. No se incluyen pesos ni fotos aportadas por usuarios.
 
 Extract the ZIP and open index.html in a modern browser with JavaScript enabled.
-Try “Two originals” and drag the divider. Use the lower links for the five experiments.
+Try “Two originals” and drag the divider. Use the lower links for six experiments.
+Try reading 14 in web/redondeo.html.
 Open web/evidencia.html for paired results. English PDF files end in .en.pdf.
 The lab works locally. External references, GitHub and optional support need a network.
 No private user images or model weights are included.
@@ -42,6 +43,8 @@ def checked_site():
             raise ValueError("El visor no reproduce los datos públicos.")
     if dual_card.render()!=(ROOT/"web/peso.html").read_text(encoding="utf8"):
         raise ValueError("Los empates han cambiado.")
+    if round_demo.render()!=(ROOT/"web/redondeo.html").read_text(encoding="utf8"):
+        raise ValueError("La demostración cambió respecto de su código.")
     included = sorted(set(site_files()) | set(PAPERS))
     files = {k:(ROOT/k).read_bytes() for k in included}
     for name in included:
@@ -76,11 +79,13 @@ def build(dest):
         target = dest/("vida-forge-"+name)
         target.write_bytes(standalone(name,files))
         outputs.append(target)
-    for name in ("nativas","evidencia","decidir","lecturas","peso"):
+    for name in ("nativas","evidencia","decidir","lecturas","peso","redondeo"):
         target = dest/("vida-forge-"+name+".html")
         body = (decidir.bundle(name).encode() if name in ("decidir","lecturas")
                 else files["web/"+name+".html"])
-        target.write_bytes(body+b"\n<!--\n"+files["LICENSE"]+b"\n-->\n")
+        if files["LICENSE"].strip() not in body:
+            body += b"\n<!--\n"+files["LICENSE"]+b"\n-->\n"
+        target.write_bytes(body)
         outputs.append(target)
     checksums = []
     for path in outputs:

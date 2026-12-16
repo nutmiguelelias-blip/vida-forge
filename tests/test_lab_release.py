@@ -26,7 +26,7 @@ class Assets(HTMLParser):
 def test_current_release(tmp_path):
     target = tmp_path / "out"
     release.build(target)
-    names = {"comparar", "medir", "ficha", "decidir", "lecturas", "nativas", "peso", "evidencia"}
+    names = {"comparar", "medir", "ficha", "decidir", "lecturas", "nativas", "peso", "evidencia", "redondeo"}
     keep = {f"vida-forge-{name}.html" for name in names} | {"vida-forge-web.zip"}
     check = (target / "SHA256SUMS.txt").read_text(encoding="ascii").splitlines()
     assert sorted(check) == sorted(f"{sha256((target/n).read_bytes()).hexdigest()}  {n}" for n in keep)
@@ -38,7 +38,7 @@ def test_current_release(tmp_path):
     with ZipFile(target / "vida-forge-web.zip") as z:
         files = set(z.namelist())
         assert files == set(site.site_files()) | set(release.PAPERS) | {"SHA256SUMS.txt", "LEEME-README.txt"}
-        assert len(release.PAPERS) == 8
+        assert len(release.PAPERS) == 10
         for name in release.PAPERS:
             assert z.read(name).startswith(b"%PDF-")
         for name in sorted(files):

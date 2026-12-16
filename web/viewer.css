@@ -127,4 +127,5 @@ html[lang^="es"] .vida-coffee [lang="en"], html[lang^="en"] .vida-coffee [lang="
 
 .masks{background:linear-gradient(to right,#254ccf 0 39%,#f4b854 39% 61%,#08746c 61%);border-radius:4px;mask-image:repeating-linear-gradient(to bottom,#000 0 11px,transparent 11px 14px)}
 .bars{background:linear-gradient(90deg,#254ccf 0 35%,#09776e 35% 100%);border-radius:3px;mask-image:repeating-linear-gradient(to right,#000 0 4px,transparent 4px 6px)}
-@media(min-width:901px){.more{grid-template-columns:repeat(6,minmax(0,1fr))}.more>a{grid-column:span 2}.more>a:nth-child(n+4){grid-column:span 3}}
+.steps{background:linear-gradient(90deg,transparent 46%,white 46% 54%,transparent 54%),linear-gradient(transparent 46%,white 46% 54%,transparent 54%),conic-gradient(#85c8bc 0 25%,#067363 0 50%,#85c8bc 0 75%,#254ccf 0);border-radius:7px}
+@media(min-width:901px){.more{grid-template-columns:repeat(3,minmax(0,1fr))}}

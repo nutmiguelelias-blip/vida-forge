@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 378" role="img" aria-label="Base protegida · 16 fotos y dos semillas" font-family="Arial,sans-serif">
+<rect x="0.00" y="0.00" width="840.00" height="378.00" rx="0" fill="#ffffff"/>
+<text x="16.00" y="29.00" text-anchor="start" font-size="24" font-weight="700" fill="#11243b">Base protegida · 16 fotos y dos semillas</text>
+<rect x="16.00" y="45.00" width="808.00" height="1.00" rx="0" fill="#c9d5e1"/>
+<text x="18.00" y="78.00" text-anchor="start" font-size="18" font-weight="700" fill="#40566e">Salida</text>
+<text x="210.00" y="78.00" text-anchor="start" font-size="17" font-weight="700" fill="#40566e">Sumas fuera de banda</text>
+<text x="626.00" y="78.00" text-anchor="middle" font-size="17" font-weight="600" fill="#40566e">MSE</text>
+<text x="758.00" y="78.00" text-anchor="middle" font-size="17" font-weight="600" fill="#40566e">Perjudicados</text>
+<text x="18.00" y="110.00" text-anchor="start" font-size="18" font-weight="600" fill="#40566e">Inicio</text>
+<rect x="210.00" y="96.00" width="240.00" height="14.00" rx="4" fill="#e6ebf2"/>
+<rect x="210.00" y="96.00" width="223.71" height="14.00" rx="4" fill="#40566e"/>
+<text x="547.00" y="110.00" text-anchor="end" font-size="18" font-weight="600" fill="#40566e">93,21 %</text>
+<text x="666.00" y="110.00" text-anchor="end" font-size="18" font-weight="500" fill="#11243b">160,268</text>
+<text x="805.00" y="110.00" text-anchor="end" font-size="18" font-weight="600" fill="#11243b">0</text>
+<text x="18.00" y="150.00" text-anchor="start" font-size="18" font-weight="600" fill="#40566e">Filtro anterior</text>
+<rect x="210.00" y="136.00" width="240.00" height="14.00" rx="4" fill="#e6ebf2"/>
+<rect x="210.00" y="136.00" width="121.97" height="14.00" rx="4" fill="#40566e"/>
+<text x="547.00" y="150.00" text-anchor="end" font-size="18" font-weight="600" fill="#40566e">50,82 %</text>
+<text x="666.00" y="150.00" text-anchor="end" font-size="18" font-weight="500" fill="#11243b">78,381</text>
+<text x="805.00" y="150.00" text-anchor="end" font-size="18" font-weight="600" fill="#11243b">0</text>
+<text x="18.00" y="190.00" text-anchor="start" font-size="18" font-weight="600" fill="#2749c7">Común</text>
+<rect x="210.00" y="176.00" width="240.00" height="14.00" rx="4" fill="#e6ebf2"/>
+<rect x="210.00" y="176.00" width="57.36" height="14.00" rx="4" fill="#2749c7"/>
+<text x="547.00" y="190.00" text-anchor="end" font-size="18" font-weight="600" fill="#2749c7">23,90 %</text>
+<text x="666.00" y="190.00" text-anchor="end" font-size="18" font-weight="500" fill="#11243b">70,935</text>
+<text x="805.00" y="190.00" text-anchor="end" font-size="18" font-weight="600" fill="#11243b">0</text>
+<text x="18.00" y="230.00" text-anchor="start" font-size="18" font-weight="600" fill="#2749c7">Híbrida</text>
+<rect x="210.00" y="216.00" width="240.00" height="14.00" rx="4" fill="#e6ebf2"/>
+<rect x="210.00" y="216.00" width="39.04" height="14.00" rx="4" fill="#2749c7"/>
+<text x="547.00" y="230.00" text-anchor="end" font-size="18" font-weight="600" fill="#2749c7">16,27 %</text>
+<text x="666.00" y="230.00" text-anchor="end" font-size="18" font-weight="500" fill="#11243b">70,906</text>
+<text x="805.00" y="230.00" text-anchor="end" font-size="18" font-weight="600" fill="#11243b">0</text>
+<rect x="12.00" y="248.00" width="816.00" height="35.00" rx="5" fill="#e6f5ef"/>
+<text x="18.00" y="270.00" text-anchor="start" font-size="18" font-weight="600" fill="#006760">Prudente</text>
+<rect x="210.00" y="256.00" width="240.00" height="14.00" rx="4" fill="#e6ebf2"/>
+<rect x="210.00" y="256.00" width="36.23" height="14.00" rx="4" fill="#006760"/>
+<text x="547.00" y="270.00" text-anchor="end" font-size="18" font-weight="600" fill="#006760">15,10 %</text>
+<text x="666.00" y="270.00" text-anchor="end" font-size="18" font-weight="500" fill="#11243b">70,892</text>
+<text x="805.00" y="270.00" text-anchor="end" font-size="18" font-weight="600" fill="#11243b">0</text>
+<text x="18.00" y="310.00" text-anchor="start" font-size="18" font-weight="600" fill="#40566e">Obligatoria</text>
+<rect x="210.00" y="296.00" width="240.00" height="14.00" rx="4" fill="#e6ebf2"/>
+<rect x="210.00" y="296.00" width="0.00" height="14.00" rx="4" fill="#40566e"/>
+<text x="547.00" y="310.00" text-anchor="end" font-size="18" font-weight="600" fill="#40566e">0,00 %</text>
+<text x="666.00" y="310.00" text-anchor="end" font-size="18" font-weight="500" fill="#11243b">70,849</text>
+<text x="805.00" y="310.00" text-anchor="end" font-size="18" font-weight="600" fill="#a63718">28 333</text>
+<text x="18.00" y="350.00" text-anchor="start" font-size="18" font-weight="600" fill="#40566e">Proyección</text>
+<rect x="210.00" y="336.00" width="240.00" height="14.00" rx="4" fill="#e6ebf2"/>
+<rect x="210.00" y="336.00" width="0.00" height="14.00" rx="4" fill="#40566e"/>
+<text x="547.00" y="350.00" text-anchor="end" font-size="18" font-weight="600" fill="#40566e">0,00 %</text>
+<text x="666.00" y="350.00" text-anchor="end" font-size="18" font-weight="500" fill="#11243b">71,048</text>
+<text x="805.00" y="350.00" text-anchor="end" font-size="18" font-weight="600" fill="#a63718">72 725</text>
+<rect x="16.00" y="375.00" width="808.00" height="1.00" rx="0" fill="#c9d5e1"/>
+</svg>

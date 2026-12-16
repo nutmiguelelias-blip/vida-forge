@@ -22,6 +22,8 @@
 
 [Guía del visor · ES / EN](docs/VIEWER.md) · [Protocolo](docs/PROTOCOL.md) · [Datos](docs/DATA.md) · [Antecedentes](docs/ANTECEDENTES.md) · [Related work](docs/RELATED_WORK.md)
 
+**[¿Cuándo conviene abstenerse de corregir?](https://nutmiguelelias-blip.github.io/vida-forge/web/redondeo.html)** Cuatro casillas con valor 2 suman 8. El sensor dice 14 y admite un error de una unidad. Una respuesta de suma 13 perjudica a seis originales. Otra de suma 15 mejora los 240 posibles. [Demostración en Lean](formal/RoundPlan.lean) · [Repetir sin fotos](docs/REPARACION-REPLAY.md).
+
 ## ¿Para qué sirve?
 
 | Aplicación | Qué puedes probar hoy | Qué falta validar |
@@ -42,10 +44,12 @@
 | I. ¿Qué se pierde al proteger un píxel? | [Artículo](docs/ARTICLE.md) · [PDF](docs/ARTICLE.es.pdf) | [Paper](docs/ARTICLE.en.md) · [PDF](docs/ARTICLE.en.pdf) |
 | II. ¿Dónde conviene volver a mirar? | [Artículo](docs/VENTANAS.md) · [PDF](docs/VENTANAS.es.pdf) | [Paper](docs/VENTANAS.en.md) · [PDF](docs/VENTANAS.en.pdf) |
 | III. ¿Cuánto ayuda un bit más? | [Artículo](docs/PISTAS.md) · [PDF](docs/PISTAS.es.pdf) | [Paper](docs/PISTAS.en.md) · [PDF](docs/PISTAS.en.pdf) |
+| IV. ¿Cuándo es seguro corregir? | [Artículo](docs/REPARACION.md) · [PDF](docs/REPARACION.es.pdf) | [Paper](docs/REPARACION.en.md) · [PDF](docs/REPARACION.en.pdf) |
 | Dos lecturas con error de hasta una unidad | [Prueba](docs/PESO-DOBLE.md) · [PDF](docs/PESO-DOBLE.es.pdf) | [Proof](docs/PESO-DOBLE.md#english) · [PDF](docs/PESO-DOBLE.en.pdf) |
 
 - **Generación.** Ninguna de las [30 cartas nativas](https://nutmiguelelias-blip.github.io/vida-forge/web/nativas.html) pasó los cinco controles iniciales. El propio [lector falló](docs/TEXT-RESULTS.md) en algunos casos. En la reconstrucción de 16 fotos, contar posibilidades ayudó a elegir dónde volver a medir. Usar el mismo criterio para guiar a FLUX.2 Klein Base dio un 7,09 % más de error que aplicar una intensidad uniforme.
 - **Información.** El [barrido de nueve a un bit](docs/RATE-RESULTS.md) mostró que la estrategia por grupos necesitó dos bits en promedio para cruzar el 20 % y tres para que lo alcanzara también el límite inferior simultáneo. Después se probaron otros métodos en [80 fotos distintas](docs/WAVE-RESULTS.md). Los lotes y los emisores son diferentes.
+- **Corrección.** En las 16 fotos ya estudiadas de Base protegida, la regla prudente de [R38](docs/REPARACION.md) redujo el MSE un 9,55 % frente al filtro protector anterior y un 0,22 % frente a la proyección habitual. Quedaron fuera de la banda el 15,10 % de los grupos. La garantía protege la suma de errores de cuatro intensidades en un canal. Un píxel aislado aún puede empeorar.
 - **Alcance.** El intervalo de las dos rondas depende de [cómo se agrupen las escenas](docs/SENSITIVITY.md). Con el original en el emisor digital se redujo el error medio, aunque hubo menos bloques exactos. Cuando era posible dedicar **todo** el espacio a almacenar la foto, [JPEG 4:4:4 ganó en las 80](docs/ARCHIVE-CONTROL.md).
 
 [Predicciones refutadas y controles](docs/FORECASTS.md) · [Repetir los contrastes](review/check_tables.py) · [Contribuciones y límites](docs/CONTRIBUTIONS.md)
@@ -90,6 +94,8 @@ python -m pytest -q
 [Ficha de modelos](docs/MODEL_CARD.md) · [Ejecuciones y fallos](docs/RUNS.md) · [Cuaderno de cuatro píxeles](notebooks/04_ventanas.ipynb) · [Probar preferencias a ciegas](scripts/blind_review.py)
 
 ## English
+
+**[When should a correction be withheld?](https://nutmiguelelias-blip.github.io/vida-forge/web/redondeo.html?lang=en)** An integer answer that matches the sensor can make a group worse. [Study IV](docs/REPARACION.en.md) gives an exact criterion for four integers and a sum with bounded unit error. On 16 previously examined photos, the cautious rule reduced MSE by 9.55% against the previous filter and 0.22% against ordinary projection. It left 15.10% of groups unmatched. A single pixel can still get worse. [Run the checks](docs/REPARACION-REPLAY.md#english).
 
 **[Explore the 80-image test](https://nutmiguelelias-blip.github.io/vida-forge/web/evidencia.html?lang=en&study=digital)**. A two-pass measurement simulation lowered mean squared error by **23.08%** against the fixed edge control. A digital sender with access to the original reduced it by **43.45%**. Both used one additional bit per four-pixel block on average after 61,440 bytes of measured sums. [Results and sensitivity](docs/WAVE-RESULTS.md#english) · [Predictions and misses](docs/FORECASTS.md#english).
 

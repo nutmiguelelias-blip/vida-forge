@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 329" role="img" aria-label="Reading 14 · sums 13 to 15" font-family="Arial,sans-serif">
+<rect x="0.00" y="0.00" width="840.00" height="329.00" rx="0" fill="#ffffff"/>
+<text x="16.00" y="29.00" text-anchor="start" font-size="24" font-weight="700" fill="#11243b">Reading 14 · sums 13 to 15</text>
+<rect x="16.00" y="45.00" width="808.00" height="1.00" rx="0" fill="#c9d5e1"/>
+<text x="109.00" y="80.00" text-anchor="middle" font-size="18" font-weight="600" fill="#40566e">Initial</text>
+<rect x="35.00" y="99.00" width="72.00" height="72.00" rx="7" fill="#666666"/>
+<text x="71.00" y="145.00" text-anchor="middle" font-size="32" font-weight="600" fill="#fff">2</text>
+<rect x="111.00" y="99.00" width="72.00" height="72.00" rx="7" fill="#666666"/>
+<text x="147.00" y="145.00" text-anchor="middle" font-size="32" font-weight="600" fill="#fff">2</text>
+<rect x="35.00" y="175.00" width="72.00" height="72.00" rx="7" fill="#666666"/>
+<text x="71.00" y="221.00" text-anchor="middle" font-size="32" font-weight="600" fill="#fff">2</text>
+<rect x="111.00" y="175.00" width="72.00" height="72.00" rx="7" fill="#666666"/>
+<text x="147.00" y="221.00" text-anchor="middle" font-size="32" font-weight="600" fill="#fff">2</text>
+<text x="109.00" y="278.00" text-anchor="middle" font-size="20" font-weight="600" fill="#11243b">Sum 8</text>
+<text x="109.00" y="304.00" text-anchor="middle" font-size="18" font-weight="600" fill="#40566e">Baseline</text>
+<text x="316.00" y="80.00" text-anchor="middle" font-size="18" font-weight="600" fill="#2749c7">Free optimum</text>
+<rect x="242.00" y="99.00" width="72.00" height="72.00" rx="7" fill="#999999"/>
+<text x="278.00" y="145.00" text-anchor="middle" font-size="32" font-weight="600" fill="#11243b">3</text>
+<rect x="318.00" y="99.00" width="72.00" height="72.00" rx="7" fill="#999999"/>
+<text x="354.00" y="145.00" text-anchor="middle" font-size="32" font-weight="600" fill="#11243b">3</text>
+<rect x="242.00" y="175.00" width="72.00" height="72.00" rx="7" fill="#999999"/>
+<text x="278.00" y="221.00" text-anchor="middle" font-size="32" font-weight="600" fill="#11243b">3</text>
+<rect x="318.00" y="175.00" width="72.00" height="72.00" rx="7" fill="#999999"/>
+<text x="354.00" y="221.00" text-anchor="middle" font-size="32" font-weight="600" fill="#11243b">3</text>
+<text x="316.00" y="278.00" text-anchor="middle" font-size="20" font-weight="600" fill="#11243b">Sum 12</text>
+<text x="316.00" y="304.00" text-anchor="middle" font-size="18" font-weight="600" fill="#2749c7">Worst −6</text>
+<text x="523.00" y="80.00" text-anchor="middle" font-size="18" font-weight="600" fill="#a63718">Nearest sum</text>
+<rect x="449.00" y="99.00" width="72.00" height="72.00" rx="7" fill="#cccccc"/>
+<text x="485.00" y="145.00" text-anchor="middle" font-size="32" font-weight="600" fill="#11243b">4</text>
+<rect x="525.00" y="99.00" width="72.00" height="72.00" rx="7" fill="#999999"/>
+<text x="561.00" y="145.00" text-anchor="middle" font-size="32" font-weight="600" fill="#11243b">3</text>
+<rect x="449.00" y="175.00" width="72.00" height="72.00" rx="7" fill="#999999"/>
+<text x="485.00" y="221.00" text-anchor="middle" font-size="32" font-weight="600" fill="#11243b">3</text>
+<rect x="525.00" y="175.00" width="72.00" height="72.00" rx="7" fill="#999999"/>
+<text x="561.00" y="221.00" text-anchor="middle" font-size="32" font-weight="600" fill="#11243b">3</text>
+<text x="523.00" y="278.00" text-anchor="middle" font-size="20" font-weight="600" fill="#11243b">Sum 13</text>
+<text x="523.00" y="304.00" text-anchor="middle" font-size="18" font-weight="600" fill="#a63718">Worst +1</text>
+<text x="730.00" y="80.00" text-anchor="middle" font-size="18" font-weight="600" fill="#006760">Best match</text>
+<rect x="656.00" y="99.00" width="72.00" height="72.00" rx="7" fill="#999999"/>
+<text x="692.00" y="145.00" text-anchor="middle" font-size="32" font-weight="600" fill="#11243b">3</text>
+<rect x="732.00" y="99.00" width="72.00" height="72.00" rx="7" fill="#cccccc"/>
+<text x="768.00" y="145.00" text-anchor="middle" font-size="32" font-weight="600" fill="#11243b">4</text>
+<rect x="656.00" y="175.00" width="72.00" height="72.00" rx="7" fill="#cccccc"/>
+<text x="692.00" y="221.00" text-anchor="middle" font-size="32" font-weight="600" fill="#11243b">4</text>
+<rect x="732.00" y="175.00" width="72.00" height="72.00" rx="7" fill="#cccccc"/>
+<text x="768.00" y="221.00" text-anchor="middle" font-size="32" font-weight="600" fill="#11243b">4</text>
+<text x="730.00" y="278.00" text-anchor="middle" font-size="20" font-weight="600" fill="#11243b">Sum 15</text>
+<text x="730.00" y="304.00" text-anchor="middle" font-size="18" font-weight="600" fill="#006760">Worst −1</text>
+<rect x="16.00" y="326.00" width="808.00" height="1.00" rx="0" fill="#c9d5e1"/>
+</svg>

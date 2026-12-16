@@ -22,7 +22,7 @@ PAGES = ("index.html", "generacion.html", *PORTABLE)
 EXPERIMENTS = (
     "web/decidir.html", "web/decidir.css", "web/decidir-core.js", "web/decidir.js",
     "web/peso.html", "web/lecturas.html", "web/lecturas.css", "web/lecturas-core.js",
-    "web/lecturas.js", "web/nativas.html", "web/evidencia.html",
+    "web/lecturas.js", "web/nativas.html", "web/evidencia.html", "web/redondeo.html",
 )
 
 ASSETS = (

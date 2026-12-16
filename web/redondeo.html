@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-69X+6PTvCF1kPV94rPB7DYtacmjEJ9/NGRGln53S0KY='; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>¿Es seguro corregir? · V.I.D.A. Forge</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' stroke='%23294ada' stroke-width='9' stroke-dasharray='2.16 2.16' fill='white'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23294ada'/%3E%3C/svg%3E">
+<style>*{box-sizing:border-box}
+:root{--ink:#172431;--link:#234ac9;--muted:#505d6d;--teal:#00675f;--wash:#e4f5f0;--warn:#96340c;--line:#d6dfe6;--sky:#edf3ff}
+html{scroll-padding:18px}body{margin:0;font:16px/1.48 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:#f7f9fc;font-variant-numeric:tabular-nums}
+.wrap{width:min(1040px,calc(100% - 64px));margin:auto}
+header{background:white;border-bottom:1px solid var(--line)}.top,.line,.presets,.jumps,.arrows,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top,.line{justify-content:space-between}.top{min-height:66px;padding:9px 0}
+a{color:var(--link);font-weight:650;text-underline-offset:.19em}
+a:hover{color:#123481}.brand{color:var(--ink);display:inline-flex;align-items:center;gap:5px;font-size:19px;font-weight:750;letter-spacing:-.04em;text-decoration:none}
+.brand b{color:var(--link)}.brand i{height:27px;width:27px;margin-right:4px;border-radius:50%;background:repeating-conic-gradient(#274dc7 0 9deg,transparent 9deg 18deg);box-shadow:inset 0 0 0 1px #264bc411;position:relative}
+.brand i:before{content:"";position:absolute;inset:8px;border-radius:50%;background:white}
+button,.try{display:inline-flex;align-items:center;justify-content:center;padding:10px 15px;border:1px solid #c3cfda;background:white;color:var(--ink);border-radius:9px;font:600 15px/1.3 "Segoe UI",system-ui,sans-serif;cursor:pointer}
+button:hover,.try:hover{background:var(--sky);border-color:var(--link)}
+button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #3467dc;outline-offset:4px}
+button:disabled{opacity:.48;cursor:auto}
+nav a{font-size:15px;padding:8px 4px}
+nav button{min-height:37px;padding:8px 13px}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.18;text-wrap:balance;letter-spacing:-.033em}
+main.wrap{padding-top:31px;padding-bottom:16px}
+.tag{color:var(--link);font-size:12px;letter-spacing:.095em;font-weight:750}
+h1{font-size:clamp(31px,4.5vw,51px);margin:10px 0 12px;letter-spacing:-.047em}
+.lead{max-width:805px;color:var(--muted);font-size:18px;line-height:1.56}
+h2{font-size:22px}h3{font-size:17px}.muted{color:var(--muted);font-size:11px}
+.presets{margin:23px 0 17px;gap:8px}.presets button[aria-pressed=true]{background:var(--link);color:white;border-color:var(--link)}
+#reset{margin-left:auto;background:none;color:var(--link);border-color:transparent}
+.stage{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:16px}
+.panel,#decision{background:white;border:1px solid var(--line);border-radius:16px;padding:22px 25px;min-width:0;box-shadow:0 3px 10px #223b6105}
+.source{display:flex;gap:22px;align-items:center;margin:23px 0}
+.tile{--size:108px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:4px;flex:none;width:var(--size);height:var(--size)}
+.tile>*{display:grid;place-items:center;border:1px solid #21384e2a;border-radius:7px;font:650 22px/1 "Segoe UI",system-ui,sans-serif;min-width:0;padding:0}
+.tile.edit{--size:122px}.tile.edit button:hover{outline:2px solid var(--link);outline-offset:0}
+.tile.edit button:disabled{opacity:1}.start{font-size:14px;color:var(--muted);line-height:1.4}
+.start strong{display:block;line-height:1.3;font-size:31px;font-weight:650;color:var(--ink)}.start p{margin-top:5px;max-width:155px}
+label{font-weight:650}output{color:var(--link);font-size:23px}
+input[type=range]{width:100%;margin:0;padding:0;accent-color:var(--link);cursor:pointer;min-height:34px;display:block}
+.ruler{font-size:12px;color:var(--muted);margin-top:-3px}
+#allowed{min-height:28px;margin-top:6px;font-weight:600}
+.many{margin-top:13px;display:flex;align-items:center;gap:8px;border-top:1px solid var(--line);padding-top:9px;font-size:15px}.many strong{color:var(--link);font-size:24px}
+.trial{display:flex;flex-direction:column}
+.answers{display:grid;grid-template-columns:1fr 1fr;margin:24px 0 14px;text-align:center;gap:18px}
+.answers>div{min-width:0;display:flex;align-items:center;flex-direction:column}
+.answers>div+div{border-left:1px solid var(--line);padding-left:10px}
+.answers .tile{margin:15px auto 8px;--size:118px}
+.subtotal{font-weight:600;margin-bottom:9px}.answers span,.demo>p,.hint,.sub,details p{color:var(--muted);line-height:1.45}
+.answers span{font-size:14px}.cap{font-size:32px;letter-spacing:-.045em;line-height:1.25}
+.safe{color:var(--teal)}.danger{color:var(--warn)}
+.hint{font-size:14px;padding:13px 0 0;border-top:1px solid var(--line);margin-top:auto}
+#decision{display:flex;align-items:center;gap:19px;margin:17px 0 22px;background:var(--wash);border-color:#a2d6ca;color:#074d46}
+#decision[data-safe=false]{background:#fff2e5;border-color:#ecc8a7;color:#793717}
+#decision p{margin-top:4px}#decision h2{font-size:21px}.try{background:transparent;white-space:nowrap;margin-left:auto;border-color:currentColor;color:inherit;text-decoration:none}
+#prudent{--size:80px;gap:2px}#prudent>*{font-size:16px;border-radius:4px}
+#test .line span{font-weight:600;color:var(--link)}
+.demo>p,.sub{margin-top:9px}.example{margin:15px 0 6px;display:grid;grid-template-columns:175px 1fr;gap:clamp(18px,3vw,45px);align-items:center}
+.example>div:first-child{display:grid;justify-items:center;gap:9px}
+.sub{font-size:14px;font-weight:600;text-align:center}.arrows{gap:7px;flex-wrap:nowrap}.arrows button{font-size:20px;padding:4px 11px;min-width:49px;min-height:38px}
+.bar{display:grid;grid-template-columns:175px minmax(0,1fr) 70px;align-items:center;gap:14px;margin:15px 0}
+.bar b{text-align:right}.track{height:12px;background:#edf0f6;border-radius:5px}.track span{height:100%;display:block;background:#92a2b5;border-radius:5px}.bar:nth-child(2) .track span{background:#3152ba}.bar:nth-child(3) .track span{background:#3c837e}.bar:last-child .track span{background:#036057}
+.jumps{gap:8px;margin:9px 0 12px}.jumps button{font-size:14px}
+#explainer{background:#f0f4f9;border-radius:9px;padding:12px 14px;color:var(--ink)}
+details.panel{margin:15px 0;padding-block:17px}summary{cursor:pointer;font-size:18px;font-weight:650}
+details p{margin:12px 0;max-width:880px}
+.formula{display:flex;align-items:center;gap:22px;margin-top:18px;padding:15px;border-radius:9px;background:#f5f7fb}
+#free{--size:87px}#free>*{font-size:17px}.formula p{margin:0}.formula .equation{font-weight:700;font-size:19px;color:var(--ink);margin-top:6px}
+footer.wrap{padding:0 0 28px;color:var(--muted);font-size:14px}footer p+p{margin-top:10px}html[lang=es] footer p[lang=en],html[lang=en] footer p[lang=es]{display:none}
+.visually{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+@media(max-width:920px){.wrap{width:calc(100% - 40px)}.stage{grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);gap:11px}.panel{padding:18px}.source{gap:14px}.edit.tile{--size:108px}.answers{gap:7px}.answers h3{height:40px;display:grid;align-content:center}.trial .line .tag{display:none}.bar{grid-template-columns:145px minmax(0,1fr) 61px;gap:8px}.example{grid-template-columns:142px 1fr}}
+@media(max-width:740px){.wrap{width:min(520px,calc(100% - 28px))}.stage{grid-template-columns:minmax(0,1fr)}.brand{font-size:17px}nav a{display:none}main.wrap{padding-top:22px}.lead{font-size:16px}.presets{display:grid;grid-template-columns:1fr 1fr;align-items:stretch;margin-block:16px}.presets button{font-size:14px;padding:8px 6px;min-height:43px}#reset{margin:0;border:1px solid #ced8e3}.answers{margin-top:15px}.source{margin:16px 0;gap:20px}.start p{max-width:240px}#decision{display:grid;grid-template-columns:auto 1fr;gap:12px;margin-block:13px;padding:17px}.try{grid-column:1/-1;margin:auto}.example{grid-template-columns:1fr;gap:7px}.bar{font-size:14px;grid-template-columns:123px minmax(0,1fr) 58px}.formula{align-items:flex-start;flex-wrap:wrap}.jumps button{width:100%}}
+@media(max-width:450px){.panel{padding:15px 13px}.tag{font-size:10px}.answers .tile{--size:100px}.answers h3{font-size:16px}.answers .subtotal{font-size:14px}.answers span{font-size:13px}.answers>div+div{padding-left:6px}.answers .cap{font-size:28px}h2,#decision h2{font-size:19px}.bar{grid-template-columns:115px minmax(0,1fr) 53px;font-size:13px}#decision{grid-template-columns:1fr}.try{margin-left:0}#prudent{--size:71px}}
+@media print{body{background:white}.wrap{width:100%}header nav,.try,.jumps,.arrows,#reset{display:none}.presets button[aria-pressed=false]{display:none}.stage{grid-template-columns:42% 56%}.panel,#decision,.stage{break-inside:avoid}.tile,.track,button{print-color-adjust:exact}}</style>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="https://nutmiguelelias-blip.github.io/vida-forge/"><i aria-hidden="true"></i>V.I.D.A. <b>Forge</b></a>
+<nav><a id="proof" href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/REPARACION.md" data-en="Read the proof">Ver demostración</a><button id="lang" type="button" lang="en">English</button></nav>
+</div></header>
+<main class="wrap">
+  <p class="tag" data-en="FOUR PIXELS  /  EXPERIMENTS R37 AND R38">CUATRO PÍXELES  /  EXPERIMENTOS R37 Y R38</p>
+  <h1 data-en="Is it safe to correct the image?">¿Es seguro corregir la imagen?</h1>
+  <p class="lead" data-en="A sensor adds the four intensities. It can be off by one. Can we meet the reading without increasing the total squared error for any possible original?">Un sensor suma cuatro intensidades y puede equivocarse por una unidad. ¿Podemos cumplir la lectura sin aumentar el error cuadrático del grupo para ningún original posible?</p>
+  <div class="presets" role="group" aria-label="Ejemplos" id="choices">
+    <button data-y="14" type="button" data-en="14 · A better option">14 · Hay otra opción</button>
+    <button data-y="18" type="button" data-en="18 · When to abstain">18 · Cuándo abstenerse</button>
+    <button data-y="0" type="button" data-en="0 · The darkest case">0 · El extremo oscuro</button>
+    <button id="reset" type="button" data-en="Reset">Restablecer</button>
+  </div>
+  <noscript>Activa JavaScript para hacer las cuentas. Enable JavaScript to run the calculations.</noscript>
+  <div class="stage">
+    <section class="panel input">
+      <div class="line"><h2 data-en="Starting point">Punto de partida</h2><span class="tag muted" id="scale"></span></div>
+      <div class="source">
+        <div class="tile edit" id="before"></div>
+        <div class="start"><span data-en="Initial sum">Suma inicial</span><strong id="startSum"></strong>
+        <p id="help"></p></div>
+      </div>
+      <label for="reading" class="line"><span data-en="Sensor reading">Lectura del sensor</span><output id="number" for="reading"></output></label>
+      <input id="reading" type="range" min="-1" max="21" step="1" value="14">
+      <div class="line ruler"><span>−1</span><span id="edge"></span></div>
+      <p id="allowed"></p>
+      <div class="many"><strong id="total"></strong><span data-en="possible originals">originales posibles</span></div>
+    </section>
+    <section class="panel trial">
+      <div class="line"><h2 data-en="Two ways to correct it">Dos formas de corregir</h2><span class="tag muted" data-en="SAME READING">MISMA LECTURA</span></div>
+      <div class="answers">
+        <div><h3 data-en="Nearest sum">Suma más cercana</h3>
+          <div id="balanced" class="tile"></div><p id="balancedSum" class="subtotal"></p>
+          <span data-en="Largest error change">Mayor cambio de error</span><strong id="balancedCap" class="cap"></strong>
+          <span id="balancedCount"></span>
+        </div>
+        <div><h3 data-en="Lowest worst-case cost">Menor riesgo posible</h3>
+          <div id="forced" class="tile"></div><p id="forcedSum" class="subtotal"></p>
+          <span data-en="Largest error change">Mayor cambio de error</span><strong id="forcedCap" class="cap"></strong>
+          <span id="forcedCount"></span>
+        </div>
+      </div>
+      <p class="hint" data-en="A positive number means that at least one possible original would suffer. A negative number guarantees a smaller error for every original.">Un valor positivo indica que al menos un original saldría perjudicado. Uno negativo garantiza menos error para todos.</p>
+    </section>
+  </div>
+  <section id="decision" aria-live="polite">
+    <div id="prudent" class="tile"></div>
+    <div><h2 id="outcome"></h2><p id="reason"></p></div>
+    <a class="try" href="#test" data-en="Check a case ↓">Ver un caso ↓</a>
+  </section>
+  <section class="panel demo" id="test">
+    <div class="line"><h2 data-en="Put it to the test">Intenta refutarlo</h2><span id="index"></span></div>
+    <p data-en="Pick any possible original. The error is the sum of four squared differences. Each correction uses the starting point and sensor reading only.">Elige un original posible. El error es la suma de cuatro diferencias al cuadrado. Cada corrección solo conoce el punto de partida y la lectura del sensor.</p>
+    <div class="example">
+      <div><p class="sub" data-en="Selected original">Original elegido</p><div id="chosen" class="tile"></div><div class="arrows">
+        <button id="prev" type="button">←</button><button id="next" type="button">→</button></div></div>
+      <div class="bars" id="bars"></div>
+    </div>
+    <label for="pick" class="visually" data-en="Select an original">Seleccionar un original</label>
+    <input type="range" min="1" max="240" id="pick" value="1">
+    <div class="jumps"><button type="button" id="worstA" data-en="Worst case for nearest sum">Peor caso de la suma cercana</button>
+      <button type="button" id="worstB" data-en="Worst case for best match">Peor caso del menor riesgo</button></div>
+    <p id="explainer"></p>
+  </section>
+  <details class="panel">
+    <summary data-en="Why can meeting the reading be costly?">¿Por qué cuesta cumplir la lectura?</summary>
+    <div class="formula"><div class="tile" id="free"></div><div>
+      <p id="formulaNote"></p><p class="equation" id="formula"></p></div></div>
+    <p data-en="The first rule shifts all four values by the same amount until a limit is reached, then rounds the common shift. It minimizes the worst change in squared error. It can leave the sum one step outside the band.">La primera regla desplaza las intensidades por igual hasta que alguna llega a un límite y redondea ese desplazamiento. Minimiza el peor cambio del error cuadrático. Puede dejar la suma un paso fuera del intervalo permitido.</p>
+    <p data-en="If it misses, the extra worst-case cost of requiring a valid sum is 1 + 2d. The number d is the shortest distance from any of these four adjusted intensities to black or white. We may move one cell or three. If the resulting maximum is positive, no integer answer can satisfy the reading and guarantee no harm at the same time.">Si falla, exigir una suma válida cuesta 1 + 2d en el peor caso. La d indica cuántos pasos separan la casilla ajustada más próxima al negro o al blanco de ese extremo. Se puede mover una casilla o tres. Si el máximo resultante es positivo, ninguna respuesta entera puede cumplir la lectura y garantizar a la vez que el error del grupo no aumente.</p>
+    <p data-en="Exact in this four-integer model. Individual pixels can get worse. The extra cost is a change in total squared error, not bytes. Counts of alternatives are not probabilities.">El cálculo es exacto en este modelo de cuatro enteros. Un píxel aislado puede empeorar. El coste se expresa en error cuadrático acumulado. El recuento de alternativas no da sus probabilidades.</p>
+  </details>
+  <details class="panel">
+    <summary data-en="What happened in 16 photographs?">¿Qué pasó en las 16 fotos?</summary>
+    <p data-en="On previously evaluated images with the protected Klein Base model, the cautious option reduced mean squared error by 9.55% against the earlier safety filter and by 0.22% against the original integer projection. It left 15.10% of the groups outside the allowed range. The earlier filter left 50.82%.">Al revisar las mismas imágenes ya evaluadas con Klein Base protegida, la opción prudente bajó el error cuadrático medio un 9,55 % frente al filtro protector anterior y un 0,22 % frente a la proyección entera habitual. El 15,10 % de los grupos siguió fuera de la banda. Con el filtro anterior era el 50,82 %.</p>
+    <p data-en="This was postprocessing, with no new sensor queries or model calls. The example above uses a single four-pixel channel. A successful change can harm a particular pixel. There is no claim about perceived image quality.">Es una corrección posterior a la generación, sin lecturas ni llamadas nuevas al modelo. El ejemplo usa un canal de cuatro píxeles. Un cambio aceptado puede perjudicar un píxel concreto. La prueba no mide calidad visual percibida.</p>
+    <a id="proofBottom" href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/REPARACION.md" data-en="Article and proof ↗">Artículo y prueba ↗</a> · <a id="report" href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/results/rounding-band/summary.json" data-en="Inspect the results ↗">Consultar los resultados ↗</a>
+  </details>
+</main>
+<footer class="wrap">
+  <p data-en="Miguel coordinated the project. AI models assisted with code, tests and documentation. The calculations run in your browser.">Miguel coordinó el proyecto. Los modelos de IA ayudaron con el código, las pruebas y la documentación. Las cuentas se hacen en tu navegador.</p>
+  <p lang="es">Si VIDA te sirvió, <a href="https://ko-fi.com/01393067" rel="noopener noreferrer">invítame un café de 3 USD o apoya el proyecto con 7 USD</a>. Si hoy no puedes, disfruta la herramienta igual. Es gratis.</p>
+  <p lang="en">If VIDA helped you, <a href="https://ko-fi.com/01393067" rel="noopener noreferrer">buy me a 3 USD coffee or support the project with 7 USD</a>. If you can’t contribute today, enjoy the tool just the same. It’s free.</p>
+</footer>
+<script>"use strict";
+// Para cada canal trabajamos con cuatro números de 0 a M y la suma con error ±1.
+const RoundLab = (() => {
+  function sum(p) { return p.reduce((s, v) => s + v, 0); }
+  function compatible(p, y) { return Math.abs(sum(p) - y) <= 1; }
+  function validate(p, y, m) {
+    if (!Number.isInteger(m) || m < 1 || m > 255 ||
+        !Number.isInteger(y) || y < -1 || y > 4 * m + 1 ||
+        !Array.isArray(p) || p.length !== 4 ||
+        p.some(x => !Number.isInteger(x) || x < 0 || x > m)) {
+      throw new RangeError("Se necesitan cuatro enteros dentro de la escala y una lectura válida.");
+    }
+  }
+  function plan(p, y, m) {
+    validate(p, y, m);
+    const reflect = sum(p) > y + 1;
+    const turn = v => reflect ? m - v : v;
+    const b = p.map(turn);
+    const x = reflect ? 4 * m - y : y;
+    const goal = Math.max(x - 1, sum(b));
+    const move = k => b.map(t => Math.min(m, t + k));
+    let k = 0;
+    while (k < m && sum(move(k + 1)) <= goal) k += 1;
+    const a = move(k);
+    const left = goal - sum(a);
+    const active = [0, 1, 2, 3].filter(i => a[i] < m);
+    const order = active.slice().sort((i, j) => b[i] - b[j] || i - j);
+    const balanced = a.map((v, i) => v + (order.indexOf(i) >= 0 && order.indexOf(i) < left ? 1 : 0));
+    const step = k + (left > 0 && 2 * left >= active.length ? 1 : 0);
+    const common = move(step);
+    const energy = sum(common.map((v, i) => (v - b[i]) ** 2));
+    // En JavaScript -0 y +0 pueden distinguirse al comparar resultados exactos.
+    const raw = 2 * step * (sum(common) - goal) - energy;
+    const free = raw === 0 ? 0 : raw;
+    const dark = Math.min(...common);
+    const light = m - Math.max(...common);
+    const margin = Math.min(dark, light);
+    const gap = !compatible(common, x);
+    const cost = gap ? 1 + 2 * margin : 0;
+    const cap = free + cost;
+    const addOne = dark <= light;
+    const index = common.indexOf(addOne ? dark : m - light);
+    const forced = common.map((v, j) => v + (gap && (addOne === (j === index)) ? 1 : 0));
+    const prudent = cap <= 0 ? forced : common;
+    return {p:p.slice(), y, m, balanced:balanced.map(turn), common:common.map(turn),
+      forced:forced.map(turn), prudent:prudent.map(turn), reflect, margin, gap, free, cost,
+      cap, feasible:cap <= 0, addOne};
+  }
+
+  function truths(m, y) {
+    validate([0, 0, 0, 0], y, m);
+    // El recorrido completo es didáctico. Evitamos ventanas enormes al mover la suma.
+    if (m > 8 && Math.min(y, 4 * m - y) > 20) throw new RangeError("Ventana demasiado grande");
+    const out = [];
+    for (let s = Math.max(0, y - 1); s <= Math.min(4 * m, y + 1); s++) {
+      for (let a = Math.max(0, s - 3*m); a <= Math.min(m, s); a++) {
+        for (let b = Math.max(0, s - a - 2*m); b <= Math.min(m, s - a); b++) {
+          const left = s - a - b;
+          for (let c = Math.max(0, left - m); c <= Math.min(m, left); c++) {
+            out.push([a, b, c, left - c]);
+          }
+        }
+      }
+    }
+    return out;
+  }
+
+  function loss(p, x) {
+    let total = 0;
+    for (let i = 0; i < 4; i++) total += (p[i] - x[i]) ** 2;
+    return total;
+  }
+  function assess(p, q, list) {
+    let hi = -Infinity, lo = Infinity, worse = 0, tie = 0, index = -1;
+    for (let i = 0; i < list.length; i++) {
+      const diff = loss(q, list[i]) - loss(p, list[i]);
+      if (diff > hi) { hi = diff; index = i; }
+      if (diff < lo) lo = diff;
+      if (diff > 0) worse += 1;
+      if (diff === 0) tie += 1;
+    }
+    return {hi, lo, worse, tie, index};
+  }
+  return {sum, compatible, plan, truths, loss, assess};
+})();
+if (typeof module !== "undefined") module.exports = RoundLab;
+"use strict";
+// Esta demostración no recibe imágenes. Recorre todos los originales del caso visible.
+(() => {
+  const $ = id => document.getElementById(id);
+  const params = new URLSearchParams(location.search);
+  let en = params.get("lang") === "en" || location.hash === "#en";
+  let preset = Number(params.get("example") ?? 14);
+  if (![0, 14, 18].includes(preset)) preset = 14;
+  let p, y, m, plan, list, scoreA, scoreB, chosen;
+  const tr = (es, english) => en ? english : es;
+  const number = n => n.toLocaleString(en ? "en-US" : "es-MX");
+  const signed = n => n === 0 ? "0" : (n > 0 ? "+" : "−") + number(Math.abs(n));
+  const labels = Array.from(document.querySelectorAll("[data-en]")).map(node => [node,node.textContent]);
+
+  function setLanguage() {
+    document.documentElement.lang = en ? "en" : "es";
+    for (const [el,es] of labels) el.textContent = tr(es,el.dataset.en);
+    $("lang").textContent = tr("English","Español");
+    $("lang").lang = tr("en","es");
+    $("choices").setAttribute("aria-label",tr("Ejemplos","Examples"));
+    $("prev").setAttribute("aria-label",tr("Anterior","Previous"));
+    $("next").setAttribute("aria-label",tr("Siguiente","Next"));
+    $("proof").href = "https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/REPARACION" + tr(".md",".en.md");
+    $("proofBottom").href = $("proof").href;
+    document.title = tr("¿Es seguro corregir?","Is it safe to correct?") + " · V.I.D.A. Forge";
+  }
+  function tiles(id, a) {
+    const parent = $(id);
+    const edit = id === "before" && m === 5;
+    parent.replaceChildren();
+    a.forEach((v,i) => {
+      const el = document.createElement(edit ? "button" : "b");
+      const level = Math.round(255*v/m);
+      el.style.backgroundColor = "rgb("+[level,level,level].join(",")+")";
+      el.style.color = level < 121 ? "#fff" : "#09121b";
+      el.textContent = v;
+      if (edit) {
+        el.type="button";
+        el.setAttribute("aria-label",tr("Casilla ","Cell ")+(i+1)+", "+v+tr(". Sumar uno y volver a cero después de cinco.",". Add one, back to zero after five."));
+        el.addEventListener("click",()=>{
+          p[i]=(p[i]+1)%(m+1);
+          render(true);
+          parent.children[i].focus({preventScroll:true});
+        });
+      }
+      parent.append(el);
+    });
+  }
+  function summary(key,score) {
+    const q = plan[key];
+    tiles(key,q);
+    $(key+"Sum").textContent = tr("Suma ","Sum ")+RoundLab.sum(q);
+    $(key+"Cap").textContent = signed(score.hi);
+    $(key+"Cap").className = "cap "+(score.hi > 0 ? "danger" : "safe");
+    $(key+"Count").textContent = score.worse === 0 ?
+      tr("Ningún original perjudicado","No original harmed") :
+      tr("Empeora ","Worse on ")+number(score.worse)+tr(" de "," of ")+number(list.length);
+  }
+  function updateChoice(i) {
+    chosen = i;
+    $("pick").value=i+1;
+    $("index").textContent=tr("Caso ","Case ")+number(i+1)+tr(" de "," of ")+number(list.length);
+    tiles("chosen",list[i]);
+    $("prev").disabled=i===0;
+    $("next").disabled=i===list.length-1;
+    const scores=[plan.p,plan.balanced,plan.forced,plan.prudent].map(x=>RoundLab.loss(x,list[i]));
+    const max = Math.max(1,...scores);
+    const descriptions=[tr("Inicio","Initial"),tr("Suma cercana","Nearest sum"),
+      tr("Menor riesgo","Best match"),tr("Opción prudente","Cautious choice")];
+    $("bars").replaceChildren();
+    for (let j=0;j<4;j++) {
+      const line=document.createElement("div");
+      line.className="bar";
+      const label=document.createElement("span");
+      label.textContent=descriptions[j];
+      const track=document.createElement("div"), amount=document.createElement("span");
+      track.className="track";
+      amount.style.width=(100*scores[j]/max)+"%";
+      track.append(amount);
+      const n=document.createElement("b");
+      n.textContent=number(scores[j]);
+      line.append(label,track,n);
+      $("bars").append(line);
+    }
+    const val=scores[3]-scores[0];
+    $("explainer").textContent=tr("Para este original, el error de la opción prudente ","For this original the cautious choice ") +
+      (val===0 ? tr("es igual al inicial.","leaves the initial error unchanged.") :
+        tr("baja de ","reduces error from ")+number(scores[0])+tr(" a "," to ")+number(scores[3])+".")+
+      tr(" Al cambiar el original, la corrección permanece igual."," Changing the original leaves the proposed correction unchanged.");
+  }
+  function render(restart) {
+    plan = RoundLab.plan(p,y,m);
+    list = RoundLab.truths(m,y);
+    scoreA = RoundLab.assess(p,plan.balanced,list);
+    scoreB = RoundLab.assess(p,plan.forced,list);
+    const scoreFree = RoundLab.assess(p,plan.common,list);
+    if (scoreB.hi!==plan.cap || scoreFree.hi!==plan.free) throw Error("Cálculos incompatibles");
+    $("scale").textContent=tr("ESCALA ","SCALE ")+"0–"+m;
+    $("startSum").textContent=RoundLab.sum(p);
+    $("help").textContent=m===5 ?
+      tr("Pulsa una casilla para sumar uno. Después de cinco vuelve a cero.","Tap a cell to add one. It returns to zero after five.") :
+      tr("La escala va de negro a blanco. Para editar, vuelve al caso 14.","Black to white scale. Choose case 14 to edit the cells.");
+    for(const button of document.querySelectorAll("[data-y]")) button.setAttribute("aria-pressed",Number(button.dataset.y)===preset);
+    tiles("before",p);
+    $("reading").max=m===5?21:20;
+    $("reading").value=y;
+    $("number").textContent=y<0?"−1":y;
+    $("edge").textContent=$("reading").max;
+    const lo=Math.max(0,y-1), hi=Math.min(4*m,y+1);
+    $("allowed").textContent=(lo===hi?tr("Única suma posible · ","Only possible sum · ")+lo:
+      tr("Sumas posibles · ","Possible sums · ")+Array.from({length:hi-lo+1},(_,k)=>lo+k).join(", "));
+    $("total").textContent=number(list.length);
+    summary("balanced",scoreA);
+    summary("forced",scoreB);
+    $("decision").dataset.safe=String(plan.feasible);
+    $("outcome").textContent = !plan.feasible ? tr("Conviene abstenerse","Best to abstain") :
+      plan.cap<0 ? tr("Hay una corrección segura","A safe correction exists") :
+      RoundLab.compatible(p,y) ? tr("Se puede conservar el inicio","Keep the starting point") :
+      tr("Es seguro, aunque puede haber empate","Safe, with possible ties");
+    $("reason").textContent = !plan.feasible ?
+      tr("La opción prudente deja la suma en ","The cautious choice leaves a sum of ")+RoundLab.sum(plan.prudent)+
+      tr(". Ningún ajuste entero que cumpla la lectura protege a todos los originales.",". Every matching integer correction harms at least one possible original.") :
+      tr("La opción prudente suma ","The cautious choice has a sum of ")+RoundLab.sum(plan.prudent)+
+      tr(" y respeta la lectura. En el peor caso, el cambio de error es "," and matches the sensor. Its worst change in error is ")+signed(plan.cap)+".";
+    tiles("prudent",plan.prudent);
+    tiles("free",plan.common);
+    $("formulaNote").textContent = plan.gap ?
+      tr("La corrección con menor riesgo sin exigir la suma válida queda fuera de la banda. El precio adicional de cumplirla es ","The unrestricted optimum falls outside the band. Matching the sum costs an extra ")+
+      "1 + 2 × "+plan.margin+" = "+plan.cost+"." : tr("El óptimo sin restricciones ya cumple la lectura. El coste adicional es cero.","The unrestricted optimum already matches the reading. The extra cost is zero.");
+    $("formula").textContent = signed(plan.free)+" + "+plan.cost+" = "+signed(plan.cap);
+    $("pick").max=list.length;
+    $("pick").disabled=list.length===1;
+    updateChoice(restart?scoreA.index:Math.min(chosen,list.length-1));
+  }
+  function start(v) {
+    preset=v; m=v===14?5:255;
+    p=Array(4).fill(m===5?2:4);
+    y=v;
+    render(true);
+  }
+  $("lang").addEventListener("click",()=>{en=!en;setLanguage();render(false);});
+  $("reset").addEventListener("click",()=>start(preset));
+  for(const button of document.querySelectorAll("[data-y]")) button.addEventListener("click",()=>start(Number(button.dataset.y)));
+  $("reading").addEventListener("input",e=>{y=Number(e.target.value);render(true);});
+  $("pick").addEventListener("input",e=>updateChoice(Number(e.target.value)-1));
+  $("prev").addEventListener("click",()=>updateChoice(Math.max(chosen-1,0)));
+  $("next").addEventListener("click",()=>updateChoice(Math.min(chosen+1,list.length-1)));
+  $("worstA").addEventListener("click",()=>updateChoice(scoreA.index));
+  $("worstB").addEventListener("click",()=>updateChoice(scoreB.index));
+  setLanguage();
+  start(preset);
+})();</script>
+<!--
+MIT License
+
+Copyright (c) 2026 nutmiguelelias-blip and VIDA Forge contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+</body></html>
