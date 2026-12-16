@@ -39,6 +39,8 @@
 
 ## Estudios
 
+**[¿Qué redujo el error al enviar una imagen?](https://nutmiguelelias-blip.github.io/vida-forge/web/canal.html)** Cambia la red y la protección por separado. En 16 escenas de desarrollo con ruido del 1 %, la red mejoró 12 y empeoró 4. Con la misma red, el perfil fijo dio 60,13 % menos error que G29 y proteger varios futuros dio 60,05 %. [Método y fallos](docs/CANAL.md) · [Tablas y réplica](docs/CANAL-REPLAY.md) · [Créditos](docs/CONTRIBUTIONS.md#canal)
+
 | Pregunta | Español | English |
 | --- | --- | --- |
 | I. ¿Qué se pierde al proteger un píxel? | [Artículo](docs/ARTICLE.md) · [PDF](docs/ARTICLE.es.pdf) | [Paper](docs/ARTICLE.en.md) · [PDF](docs/ARTICLE.en.pdf) |
@@ -94,6 +96,8 @@ python -m pytest -q
 [Ficha de modelos](docs/MODEL_CARD.md) · [Ejecuciones y fallos](docs/RUNS.md) · [Cuaderno de cuatro píxeles](notebooks/04_ventanas.ipynb) · [Probar preferencias a ciegas](scripts/blind_review.py)
 
 ## English
+
+**[Which change reduced image error?](https://nutmiguelelias-blip.github.io/vida-forge/web/canal.html?lang=en)** Toggle the network and the channel strategy separately. With 1% simulated bit flips, the network helped on 12 of 16 known scenes. Using that network, a fixed profile reduced error by 60.13% versus G29 and the compatible-futures policy by 60.05%. [Methods and limits](docs/CANAL.md#english) · [Reproduce](docs/CANAL-REPLAY.md#english)
 
 **[When should a correction be withheld?](https://nutmiguelelias-blip.github.io/vida-forge/web/redondeo.html?lang=en)** An integer answer that matches the sensor can make a group worse. [Study IV](docs/REPARACION.en.md) gives an exact criterion for four integers and a sum with bounded unit error. On 16 previously examined photos, the cautious rule reduced MSE by 9.55% against the previous filter and 0.22% against ordinary projection. It left 15.10% of groups unmatched. A single pixel can still get worse. [Run the checks](docs/REPARACION-REPLAY.md#english).
 

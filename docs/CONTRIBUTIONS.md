@@ -26,6 +26,16 @@ El resto de la integración, los controles de mensajes, la comparación digital 
 - Las pruebas fotográficas citan cada colección, el autor cuando está disponible, el archivo y las condiciones de uso. Los [datos de desarrollo](DATA.md), los [objetos del Smithsonian](../data/sequence-sources.json) y las [imágenes de Wikimedia Commons](../data/wave-commons.json) conservan sus licencias. Las personas e instituciones citadas no avalan por ello los resultados.
 - La [licencia MIT](../LICENSE) corresponde al código y a los patrones propios. No otorga derechos nuevos sobre material de terceros. Las herramientas del navegador procesan archivos locales. Que se usara IA al programarlas no significa que envíen las fotos a un modelo.
 
+## Canal
+
+Miguel coordinó los retos sobre cuánto preguntar, qué proteger y cuándo enviar un aviso. En [los pilotos sobre 16 escenas](CANAL.md), Codex implementó y ejecutó los cálculos en CPU, volvió a calcular pérdidas desde tablas por escena y comprobó por separado el protocolo temporal. Las contribuciones de texto de modelos adicionales corresponden a tareas concretas.
+
+- Claude Sonnet y Opus 5.5 ayudaron a plantear la protección desigual, los controles del reparto y las comparaciones bajo ruido. Opus propuso contemplar el coste relativo a la mejor decisión por estado y Sonnet ayudó a precisar controles y cambios de canal.
+- En Google Antigravity, Gemini 4 Neon formuló hipótesis con un enunciado separado. Carbon ayudó a calcular la compatibilidad de las posiciones periódicas. Hydrogen propuso la vía de corrección residual. Los modelos de consulta trabajaron con texto, sin fotografías ni acceso a los archivos del examen.
+- El cálculo del modelo, la generación de máscaras de canal, los contrastes, el visor y la preparación de la versión reproducible se ejecutaron localmente. El perfil fijo sin mensajes y el que repite la última lectura son controles del sistema completo. Se conservan las fotos que empeoraron y los objetivos no alcanzados.
+
+Los ajustes se formaron por colección. G29 usó salidas históricas de FLUX.2 Klein Base. PyTorch sirvió para entrenar la red residual. NumPy permitió el cálculo y el remuestreo. Se conservan la [licencia del código](../LICENSE), los [avisos de G28](WINDOW-PROTOCOL.md) y los [términos de los modelos](FLUX.md). La participación técnica de herramientas de IA no implica una revisión editorial ni un aval de sus proveedores.
+
 ## Límites y recursos
 
 Las fotos, la generación y el aprendizaje se procesaron en el equipo local. El puente inicial de Colab no llegó a conectar. Más tarde, por el cuaderno de Google Colab, una Tesla T4 ejecutó [dos censos de lecturas enteras](CENSO.md), sin fotografías ni pesos de modelos. Otras verificaciones se repitieron en CPU en un entorno Linux separado. Los entrenamientos de restauración y las adaptaciones experimentales no se ofrecen como pesos descargables. La [reproducción de G33](SEQUENCE-REPLAY.md) aclara la retirada de los coeficientes lineales del árbol público actual.
@@ -33,5 +43,7 @@ Las fotos, la generación y el aprendizaje se procesaron en el equipo local. El 
 La evaluación de preferencia humana quedó como instrumento para futuros ensayos. No hay respuestas de participantes. No se han medido el consumo eléctrico del sistema completo, la señal de un dispositivo óptico construido para estas pruebas ni el efecto en la población general. Una consulta simulada o una corrección digital no demuestra que una cámara particular pueda hacerla físicamente.
 
 ## English
+
+For [the channel pilots](CANAL.md#english), Miguel set the questions. Codex ran local implementations, numerical checks and the viewer. Sonnet and Opus 5.5 suggested protection policies, comparisons and regret controls. In Antigravity, Neon proposed hypotheses, Carbon assisted with residue classes and Hydrogen suggested residual refinement. These consultations were text only. PyTorch and NumPy supplied training and analysis tools. The earlier agent count above concerns its own assignments.
 
 Miguel coordinated the project as an amateur. Codex and other AI models assisted with implementation, experiments, verification and documentation. Thirty distinct GPT-6.3 Astra subagents handled the tasks above in batches of at most three, apart from the technical coordinator. Reused sessions were counted once. These were internal software checks with shared model ancestry. No human preference results or external peer review are claimed. Image processing, generation and training ran locally. After the initial bridge failed, two [exhaustive integer tests](CENSO.md#english) ran on a Google Colab T4 through a notebook. They used no photographs or model weights. Selected checks also ran on a separate Linux CPU environment. The original MIT code and chart designs are separate from the licenses for third-party data, models and dependencies.
