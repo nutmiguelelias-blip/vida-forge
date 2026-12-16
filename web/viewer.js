@@ -2,6 +2,12 @@
 const $ = id => document.getElementById(id);
 const scenes = ["blur", "noise", "down2", "missing", "pair"];
 const words = {
+  newTitle:["La prueba de 144 fotos","The 144-photo test"],
+  newSub:["Ganó 144 veces frente al filtro anterior. El ahorro fue del 3,87 %.","The rule won all 144 comparisons with the old filter, saving 3.87% in MSE."],
+  channelTitle:["Protección y ruido","Protection and noise"],
+  channelSub:["Separa el efecto de la red y el del aviso en 16 escenas conocidas.","Isolate the network and feedback effects on 16 known scenes."],
+  sevenTitle:["Una suma de siete","A reading of seven"],
+  sevenSub:["Comprueba los 369 casos y cambia una decisión con un bit.","Test 369 cases and change a decision with one bit."],
   playTitle:["Juega con cuatro casillas","Try four tiles"],
   playSub:["Decide qué preguntar con la información que tienes.","Choose the next question using what you know."],
   inspectTitle:["Examina 30 generaciones","Inspect 30 generations"],
@@ -120,7 +126,7 @@ function render(){
     const link = $(id);
     link.href = link.getAttribute("href").split("#")[0] + (language ? "#en" : "");
   }
-  for (const id of ["play","inspect","proof","safe"]) {
+  for (const id of ["play","inspect","proof","safe","newPhotos","channel","seven"]) {
     const link = $(id)
     link.href = link.getAttribute("href").split("?")[0] + (language ? "?lang=en" : "")
   }

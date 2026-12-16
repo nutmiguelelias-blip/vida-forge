@@ -129,3 +129,6 @@ html[lang^="es"] .vida-coffee [lang="en"], html[lang^="en"] .vida-coffee [lang="
 .bars{background:linear-gradient(90deg,#254ccf 0 35%,#09776e 35% 100%);border-radius:3px;mask-image:repeating-linear-gradient(to right,#000 0 4px,transparent 4px 6px)}
 .steps{background:linear-gradient(90deg,transparent 46%,white 46% 54%,transparent 54%),linear-gradient(transparent 46%,white 46% 54%,transparent 54%),conic-gradient(#85c8bc 0 25%,#067363 0 50%,#85c8bc 0 75%,#254ccf 0);border-radius:7px}
 @media(min-width:901px){.more{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pack39{border-radius:7px;background:repeating-linear-gradient(90deg,transparent 0 8px,white 8px 10px),repeating-linear-gradient(transparent 0 8px,white 8px 10px),linear-gradient(145deg,#00745f 32%,#86d6bc 33% 60%,#2447c6 60%)}
+.signal39{border-radius:50%;background:repeating-radial-gradient(circle at 50% 78%,#153ba9 0 3px,transparent 4px 7px,#08786d 8px 11px,transparent 12px 16px)}
+.seven39{display:grid;place-items:center;border-radius:9px;background:#102e6d;color:#95ebd2;font:700 25px/1 ui-monospace,monospace}

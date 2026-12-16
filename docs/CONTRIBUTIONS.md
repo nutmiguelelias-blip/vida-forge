@@ -26,6 +26,12 @@ El resto de la integración, los controles de mensajes, la comparación digital 
 - Las pruebas fotográficas citan cada colección, el autor cuando está disponible, el archivo y las condiciones de uso. Los [datos de desarrollo](DATA.md), los [objetos del Smithsonian](../data/sequence-sources.json) y las [imágenes de Wikimedia Commons](../data/wave-commons.json) conservan sus licencias. Las personas e instituciones citadas no avalan por ello los resultados.
 - La [licencia MIT](../LICENSE) corresponde al código y a los patrones propios. No otorga derechos nuevos sobre material de terceros. Las herramientas del navegador procesan archivos locales. Que se usara IA al programarlas no significa que envíen las fotos a un modelo.
 
+## Fotos nuevas
+
+Miguel propuso intentar refutar la reducción del error en fotografías que no se hubieran usado en el proyecto. El [contraste de 144 escenas](FOTOS-NUEVAS.md) emplea las mismas propuestas protegidas de FLUX por imagen para los dos filtros principales. Se utilizaron archivos públicos de Wikimedia Commons e iNaturalist. Cada autor y licencia figuran en el [catálogo de procedencia](../results/fresh39/sources.json). No distribuimos los originales ni los ajustes entrenados.
+
+Codex implementó las comprobaciones locales del protocolo Fé y los controles numéricos. Un agente de Cursor con Grok 4.7 ayudó a preparar un lector estadístico a partir de una descripción del formato, sin acceso a fotos ni resultados. La comprobación, el recuento con fracciones y la nueva medición por píxel se ejecutaron en el equipo local. [Repetir los cálculos](REPETIR-FOTOS.md). Los controles distinguen la trazabilidad del procedimiento de una reproducción por un grupo ajeno.
+
 ## Canal
 
 Miguel coordinó los retos sobre cuánto preguntar, qué proteger y cuándo enviar un aviso. En [los pilotos sobre 16 escenas](CANAL.md), Codex implementó y ejecutó los cálculos en CPU, volvió a calcular pérdidas desde tablas por escena y comprobó por separado el protocolo temporal. Las contribuciones de texto de modelos adicionales corresponden a tareas concretas.
@@ -43,6 +49,8 @@ Las fotos, la generación y el aprendizaje se procesaron en el equipo local. El 
 La evaluación de preferencia humana quedó como instrumento para futuros ensayos. No hay respuestas de participantes. No se han medido el consumo eléctrico del sistema completo, la señal de un dispositivo óptico construido para estas pruebas ni el efecto en la población general. Una consulta simulada o una corrección digital no demuestra que una cámara particular pueda hacerla físicamente.
 
 ## English
+
+For [the 144-photo study](FOTOS-NUEVAS.md#english), Miguel requested an attempt to refute the pilot result. The [source catalog](../results/fresh39/sources.json) records attribution and licenses. A separate reader was prepared with Grok 4.7 through Cursor using the format specification without photographs or results. Codex ran the study and checked the measurements locally.
 
 For [the channel pilots](CANAL.md#english), Miguel set the questions. Codex ran local implementations, numerical checks and the viewer. Sonnet and Opus 5.5 suggested protection policies, comparisons and regret controls. In Antigravity, Neon proposed hypotheses, Carbon assisted with residue classes and Hydrogen suggested residual refinement. These consultations were text only. PyTorch and NumPy supplied training and analysis tools. The earlier agent count above concerns its own assignments.
 

@@ -23,6 +23,7 @@ EXPERIMENTS = (
     "web/decidir.html", "web/decidir.css", "web/decidir-core.js", "web/decidir.js",
     "web/peso.html", "web/lecturas.html", "web/lecturas.css", "web/lecturas-core.js",
     "web/lecturas.js", "web/nativas.html", "web/evidencia.html", "web/redondeo.html",
+    "web/fotos39.html", "web/canal.html", "web/lectura7.html",
 )
 
 ASSETS = (

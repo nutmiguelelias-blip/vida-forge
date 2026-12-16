@@ -1,0 +1,76 @@
+{
+  "photos": 144,
+  "original_runs": 288,
+  "measured_rows": 3456,
+  "anonymous": 3168,
+  "paired_draws": 200000,
+  "comparisons": 15,
+  "primary": {
+    "first": "prudent",
+    "rival": "certified",
+    "photos": 144,
+    "mse": 191.8606501861855,
+    "baseline": 199.57651067663122,
+    "diff": -7.715860490445737,
+    "diff_ci": [
+      -7.989257074726926,
+      -7.441972060998274
+    ],
+    "pct": 3.866116540612108,
+    "ci": [
+      3.422052434065199,
+      4.389640896964315
+    ],
+    "decision": "below",
+    "positive": true,
+    "wins": 144,
+    "ties": 0,
+    "losses": 0,
+    "reach": 34,
+    "median": 4.447929855645444,
+    "unweighted": 7.012297322374579,
+    "q10_q90": [
+      1.6501233927364678,
+      15.101370704640651
+    ],
+    "worst": "d39f6697505c96e5a21b92cb",
+    "best": "5874fb5eceaea2655f87d593",
+    "min_pct": 0.5179058719299579,
+    "max_pct": 42.279523733410464
+  },
+  "cascade": {
+    "first": "cascade",
+    "rival": "certified",
+    "photos": 144,
+    "mse": 192.04391015017472,
+    "baseline": 199.57651067663122,
+    "diff": -7.532600526456479,
+    "diff_ci": [
+      -7.810672307014499,
+      -7.25439417362209
+    ],
+    "pct": 3.774292125319989,
+    "ci": [
+      3.3324653075788024,
+      4.295087884825107
+    ],
+    "decision": "below",
+    "positive": true,
+    "wins": 144,
+    "ties": 0,
+    "losses": 0,
+    "reach": 34,
+    "median": 4.344277523437945,
+    "unweighted": 6.908065629808361,
+    "q10_q90": [
+      1.5589470555987528,
+      14.94374765682131
+    ],
+    "worst": "d39f6697505c96e5a21b92cb",
+    "best": "5874fb5eceaea2655f87d593",
+    "min_pct": 0.44093562178670886,
+    "max_pct": 42.031739266115096
+  },
+  "scope": "Public sources and tables. No source photo, training weight, noise pad or private account is included.",
+  "external_reader": true
+}

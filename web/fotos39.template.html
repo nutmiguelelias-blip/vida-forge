@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-@@HASH@@'; img-src 'self' data: file:; base-uri 'none'; connect-src 'none'; form-action 'none'">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' stroke='%23254baf' stroke-width='9' stroke-dasharray='2.16 2.16' fill='white'/%3E%3C/svg%3E">
+<title>La prueba del 9,55 % · V.I.D.A. Forge</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a href="https://nutmiguelelias-blip.github.io/vida-forge/" class="logo"><i></i> V.I.D.A. <strong>Forge</strong></a>
+<div><a href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/FOTOS-NUEVAS.md" id="report" data-en="Read the study">Leer estudio</a><button type="button" id="lang" lang="en">English</button></div></div></header>
+<main class="wrap">
+<p id="testMark" hidden>CONTROL SINTÉTICO · SOLO PRUEBA DE INTERFAZ</p>
+<p class="kicker" data-en="R39  /  BLIND MEASUREMENTS">R39  /  MEDICIÓN CIEGA</p>
+<h1 data-en="Does the 9.55% hold up?">¿Se sostiene el 9,55 %?</h1>
+<p id="deck" class="deck"></p>
+<div class="headline">
+ <section class="number"><span class="tag" data-en="Primary reduction in MSE">Reducción del MSE principal</span><strong id="point"></strong><p id="ci"></p></section>
+ <section class="intro"><p class="tag" data-en="Threshold fixed before scoring">Umbral fijado antes de calificar</p><h2 id="verdict"></h2><p id="verdictNote"></p></section>
+</div>
+<div class="guide"><span data-en="This review measures a postprocessing step on saved FLUX.2 Klein Base proposals. Each photo counts once, with two seeds per photo. Lower mean squared error (MSE) is better.">Esta prueba mide una corrección posterior a las propuestas de FLUX.2 Klein Base. Cada foto cuenta una vez y tiene dos semillas. Un menor error cuadrático medio (MSE) es mejor.</span></div>
+<section class="panel block">
+ <div class="head"><div><p class="kicker" data-en="01  /  SAME PHOTOS">01  /  MISMAS FOTOS</p><h2 data-en="Compare methods">Compara los métodos</h2></div><button type="button" id="reset" data-en="Restore main comparison">Volver a la comparación principal</button></div>
+ <div class="inputs">
+ <label><span data-en="Comparison">Comparación</span><select id="pair"></select></label>
+ <label><span data-en="Source">Procedencia</span><select id="source"><option value="" data-en="Both sources">Ambas fuentes</option><option value="commons">Wikimedia Commons</option><option value="inaturalist">iNaturalist</option></select></label>
+ </div>
+ <div id="averages"></div>
+ <div class="dataGrid">
+  <div><span data-en="Change">Cambio</span><b id="r"></b></div>
+  <div><span data-en="Median per photo">Mediana por foto</span><b id="median"></b></div>
+  <div><span data-en="Improved">Mejoran</span><b id="wins"></b></div>
+  <div><span data-en="Worse">Empeoran</span><b id="losses"></b></div>
+ </div>
+ <p class="small" id="pairNote"></p>
+</section>
+<section class="panel block">
+ <div class="head"><div><p class="kicker" data-en="02  /  OUTCOMES BY SCENE">02  /  RESULTADOS POR ESCENA</p><h2 data-en="Find the counterexamples">Busca los contraejemplos</h2></div><button id="csv" data-en="Save table" type="button">Guardar tabla</button></div>
+ <div class="inputs">
+  <label><span data-en="Outcome">Resultado</span><select id="filter">
+    <option value="any" data-en="All outcomes">Todos</option><option value="loss" data-en="Worse only">Solo pérdidas</option>
+    <option value="win" data-en="Improved only">Solo mejoras</option><option value="tie" data-en="Ties only">Solo empates</option>
+    <option value="under" data-en="Below 9.55%">Por debajo del 9,55 %</option>
+  </select></label>
+  <label><span data-en="Sort by">Orden</span><select id="sort">
+    <option value="worst" data-en="Largest relative loss first">Peor cambio primero</option>
+    <option value="best" data-en="Largest relative gain first">Mejor cambio primero</option>
+    <option value="weight" data-en="Largest baseline error first">Mayor error de partida</option>
+    <option value="rough" data-en="From smooth to variable">De menor a mayor variación</option>
+  </select></label>
+ </div>
+ <p id="explain" class="small"></p>
+ <div id="dots" role="group"></div>
+ <div id="rangeKey"></div>
+ <div id="focus" aria-live="polite"></div>
+ <div id="view" hidden>
+   <div class="tools"><h3 data-en="Inspect at native resolution">Inspección a resolución original</h3><label><span data-en="Seed">Semilla</span><select id="seed"><option value="0">708093</option><option value="1">527681</option></select></label></div>
+   <label id="hiddenOption"><input type="checkbox" id="alternative"> <span data-en="Try a calculated alternative with exactly the same noisy reading">Probar una alternativa calculada que admite la misma lectura con ruido</span></label>
+   <p id="alternateNote"></p>
+   <div class="pics">
+    <figure><figcaption id="referenceTitle" data-en="Reference crop">Recorte de referencia</figcaption><img id="orig" width="256" height="256" alt=""></figure>
+    <figure><figcaption id="overlayTitle"></figcaption>
+      <div class="mix" id="mix"><img id="after" width="256" height="256" alt=""><img id="before" width="256" height="256" alt=""><i></i></div>
+    </figure>
+    <figure><figcaption data-en="Error on the group">Error por grupo</figcaption><img id="delta" width="256" height="256" alt=""></figure>
+   </div>
+   <label class="divide"><span id="leftCap"></span><input type="range" id="split" min="0" max="100" value="50"><span id="rightCap"></span></label>
+   <p class="small" id="visualNote"></p>
+ </div>
+ <p id="empty" hidden data-en="No photograph matches this filter. Change the outcome or comparison.">Ninguna foto cumple ese filtro. Cambia el resultado o la comparación.</p>
+ <div id="rows"></div>
+ <div class="pages"><button id="prev" type="button" data-en="← Previous">← Anteriores</button><span id="pageLabel"></span><button id="next" type="button" data-en="Next →">Siguientes →</button></div>
+</section>
+<section class="panel block">
+ <p class="kicker" data-en="03  /  WHAT AVERAGES CAN HIDE">03  /  LO QUE OCULTA LA MEDIA</p>
+ <h2 data-en="Protection and measurement agreement">Protección y coincidencia con la lectura</h2>
+ <p id="prose"></p>
+ <div id="harm" class="harm"></div>
+ <p id="harmHint" class="small"></p>
+ <details><summary data-en="How were the photos chosen?">¿Cómo se eligieron las fotos?</summary>
+ <p data-en="There are 72 Wikimedia Commons images with camera metadata and 72 iNaturalist observation photos, from April to September 2026. The catalogue has 144 distinct credit identifiers. The check included 184 older Forge sources plus all pairs in the new sample. An image fingerprint does not exclude all related pictures or verify a training corpus.">Hay 72 fotos de Wikimedia Commons con datos de cámara y 72 de observaciones de iNaturalist, de abril a septiembre de 2026. Hay 144 identificadores de crédito distintos. Se cotejaron con 184 fuentes previas de Forge y entre sí. Una huella de imagen no permite excluir todos los parentescos ni auditar el entrenamiento de un modelo.</p></details>
+ <details><summary data-en="Why can two percentages differ?">¿Por qué hay porcentajes distintos?</summary>
+ <p data-en="The main result divides mean errors and gives more weight to scenes with larger baseline error. The median describes the middle photograph when ordered by individual percentage. We resampled whole photographs in pairs, not pixels. Both methods use the same noisy sums without extra bits.">El resultado principal divide errores medios y da más peso a las escenas con mayor error inicial. La mediana describe la foto central al ordenarlas por porcentaje individual. Remuestreamos fotos enteras por pares. Ambos métodos usan las mismas sumas con ruido y sin bits adicionales.</p></details>
+ <details><summary data-en="What if the measurement is wrong?">¿Y si la lectura no corresponde al dibujo?</summary><p id="shiftNote"></p></details>
+</section>
+<footer>
+<div class="foot"><a href="https://nutmiguelelias-blip.github.io/vida-forge/web/lectura7.html" data-en="Try a reading of seven">Probar la lectura 7</a><a href="https://github.com/nutmiguelelias-blip/vida-forge/tree/main/results/fresh39" data-en="Data and checks">Datos y controles</a><a href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/CONTRIBUTIONS.md" data-en="Credits">Créditos</a></div>
+<p data-en="Miguel coordinated this exploration. AI models assisted with code and verification. The two photo collections and model files have separate licences. External links require an Internet connection.">Miguel coordinó esta exploración. Los modelos de IA ayudaron con el código y la verificación. Las colecciones y los modelos tienen sus propias licencias. Los enlaces externos requieren conexión.</p>
+<p lang="es">Si VIDA te sirvió, <a href="https://ko-fi.com/01393067">invítame un café de 3 USD o apoya el proyecto con 7 USD</a>. Si hoy no puedes, disfruta la herramienta igual. Es gratis.</p>
+<p lang="en">If VIDA helped you, <a href="https://ko-fi.com/01393067">buy me a 3 USD coffee or support the project with 7 USD</a>. If you can’t contribute today, enjoy the tool just the same. It’s free.</p>
+</footer>
+</main>
+<noscript>Activa JavaScript para explorar las tablas. Enable JavaScript to inspect the tables.</noscript>
+<script>@@RUN@@</script>
+<!--
+@@LICENSE@@
+-->
+</body></html>

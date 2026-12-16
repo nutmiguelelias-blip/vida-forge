@@ -1,5 +1,7 @@
 # V.I.D.A. Forge
 
+**[Prueba de 144 fotos nuevas](https://nutmiguelelias-blip.github.io/vida-forge/web/fotos39.html)**. La corrección prudente ganó en las 144 frente al filtro anterior de la misma rama de FLUX. La reducción del error medio fue **3,87 %** (intervalo del 95 % de 3,42 a 4,39 %). El piloto había dado 9,55 %. La interpolación cúbica con la misma regla ganó a la rama generativa en 139 fotos. [Resultados y contraejemplos](docs/FOTOS-NUEVAS.md) · [Repetir la prueba](docs/REPETIR-FOTOS.md) · [English](#english)
+
 **[Mira qué cambió en 80 fotografías](https://nutmiguelelias-blip.github.io/vida-forge/web/evidencia.html?study=digital)**. Cambia de método y de rival para ver las ganancias y las pérdidas. En el examen con sumas ya medidas y un bit adicional por bloque en promedio, las dos rondas simuladas redujeron el error un **23,08 %** y el código digital un **43,45 %** frente a 1 638 consultas exactas por bordes. El emisor tenía otra fuente de información. [Resultados y límites](docs/WAVE-RESULTS.md) · [Estudios](#estudios) · [English](#english)
 
 **[Prueba el experimento de los cuatro píxeles](https://nutmiguelelias-blip.github.io/vida-forge/medir.html)**. Pulsa **Un peso menos** y luego **Peso mínimo**. Dos bloques distintos dan la misma respuesta hasta que cambiamos una sola unidad de la segunda medición.
@@ -96,6 +98,8 @@ python -m pytest -q
 [Ficha de modelos](docs/MODEL_CARD.md) · [Ejecuciones y fallos](docs/RUNS.md) · [Cuaderno de cuatro píxeles](notebooks/04_ventanas.ipynb) · [Probar preferencias a ciegas](scripts/blind_review.py)
 
 ## English
+
+**[Test on 144 new photos](https://nutmiguelelias-blip.github.io/vida-forge/web/fotos39.html?lang=en)**. The cautious correction won on every photo against the previous filter on the same FLUX proposals. It reduced mean squared error by **3.87%** (95% interval 3.42–4.39%), below the 9.55% target. Cubic interpolation with the same rule beat this generative branch in 139 photos. [Results and counterexamples](docs/FOTOS-NUEVAS.md#english) · [Replay](docs/REPETIR-FOTOS.md#english)
 
 **[Which change reduced image error?](https://nutmiguelelias-blip.github.io/vida-forge/web/canal.html?lang=en)** Toggle the network and the channel strategy separately. With 1% simulated bit flips, the network helped on 12 of 16 known scenes. Using that network, a fixed profile reduced error by 60.13% versus G29 and the compatible-futures policy by 60.05%. [Methods and limits](docs/CANAL.md#english) · [Reproduce](docs/CANAL-REPLAY.md#english)
 

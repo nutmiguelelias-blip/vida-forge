@@ -1,0 +1,19 @@
+{
+  "outputs": 3456,
+  "rows": {
+    "balanced": 288,
+    "cascade": 288,
+    "certified": 288,
+    "classic": 288,
+    "classic_plus": 288,
+    "common": 288,
+    "forced": 288,
+    "hybrid": 288,
+    "native": 288,
+    "projected": 288,
+    "prudent": 288,
+    "shift": 288
+  },
+  "scenes": 144,
+  "scope": "all measured branches"
+}
