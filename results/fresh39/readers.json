@@ -1,0 +1,15 @@
+{
+  "code": {
+    "antes.py": "ddc1faa9b82e73f93571d77a79f81f5520e8efab958364f5d882f7b51e81fa94",
+    "contraste.py": "0b3b30967a2e42df27e2d30473b09a59d63e890149a39e0f41ce06043ddc2ffe",
+    "resumen.py": "f95c054287035e570f3b5359606b086cb2addc7fb7fbd8bea4933b3f85c90b9c"
+  },
+  "control_files_only": true,
+  "decision_rules": "008d842a5cee9651d72a783551d8c9ae632b0c8b0b4eadc0d39ebb35f6c5a917",
+  "fixed_replicas": 2,
+  "planned_scenes": 144,
+  "protocol": "R39+R40",
+  "ranking": "66d28eac6a49db731392209622f0606a28405c939763906a0f8a7b1063719f2c",
+  "reader": "254398aaacf8380f09f591df835598ae4b0ef7d5679525d9616f909c43f9ee7f",
+  "sample": "af9aae6c88fea358bad0d62c3a630234df8b543507af16bd068cfffc0ece9984"
+}
