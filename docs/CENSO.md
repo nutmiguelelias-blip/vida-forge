@@ -30,6 +30,16 @@ pares admisibles. Como $2^{35}<N<2^{36}$, su índice conjunto exige y admite 36 
 
 Este argumento se aplica a cualquiera de esos sensores de recuperación exacta. A continuación se implementa un archivador directo para el sensor circular que no necesita reconstruir los cuatro píxeles para guardar el par. Si el archivador está entre los dos sensores o solo ve una lectura, la hipótesis cambia. Los costes de G28 a G35 permanecen tal como se fijaron antes de sus pruebas.
 
+### Comprobación formal de los límites
+
+[JointArchive.lean](../formal/JointArchive.lean) demuestra la cuenta y la longitud mínima para cualquier segunda función que distinga los bloques con ambos errores acotados. También certifica la máscara lineal concreta, la condición exacta para grupos de tamaño arbitrario, los 176 bits para cinco pares y la existencia de una función que combina los 100 662 528 niveles auxiliares con el archivo conjunto de 36 bits. El [registro de axiomas](../formal/archive-axioms.txt) cubre las ocho declaraciones. El verificador recompila secuencialmente las dependencias originales en una carpeta temporal y comprueba sus huellas. Usa Lean 4.36.0.
+
+```bash
+python formal/verify_archive.py lean
+```
+
+El teorema de recuento usa la existencia de una inversa. La implementación computable que sigue y el código CUDA se cotejaron por separado. Las pruebas formales no certifican el compilador ni sustituyen el trabajo de medir un instrumento.
+
 ### Cómo numerar los pares
 
 Sea $F_k(t)$ la cantidad de secuencias de $k$ intensidades con suma a lo sumo $t$. Vale cero para $t<0$. [Python](../vida_forge/windows.py) lo calcula por convoluciones. El [programa de GPU](../scripts/joint_cuda.py) prepara las tablas en la CPU mediante inclusión y exclusión.
@@ -108,5 +118,7 @@ Los dos recorridos son verificaciones computacionales del modelo entero. No apor
 Once both noisy readings are available to a joint archive, the number of admissible pairs is precisely $N=9\cdot2^{32}$. A valid pair determines the source and then the errors. Each source and error pair determines one observation. This bijection gives a 36-bit minimum for one fixed-length joint index. Pixels alone occupy 32 bits. Five pairs occupy 22 bytes with agreed framing. A single separately byte-aligned pair still takes five bytes either way.
 
 For the circular observation, the lower and upper rank boundaries are $L=F_4(y-2)$ and $H=F_4(y+1)$. The prefix $P(y)$ above counts source and first-error combinations preceding the current received sum. Within that group, a circular offset and the residual of the shifted auxiliary reading determine one integer from 0 through $N-1$. The [codec](../vida_forge/joint.py) recovers the actual noisy pair before any pixel reconstruction.
+
+[Eight Lean results](../formal/JointArchive.lean) establish the counting and bit bounds, including the concrete linear mask and the five-pair case. Run `python formal/verify_archive.py lean` with Lean 4.36.0 to rebuild the dependencies and check the axioms. The proof concerns the mathematical statements. The programs below were tested separately.
 
 Two separate Tesla T4 runs checked the same 38,654,705,664 cases each. The linear run took 7.064859 s, and the circular pipeline with joint archiving took 15.658588 s. No channel check, pixel reconstruction or tested pair round trip failed. GPU arrays store the indices in 64-bit containers. Bit packing is verified separately on CPU. The CPU verifier checks recorded counts, kernel hashes, every prefix and 81 concrete GPU indices without rerunning CUDA. A larger measurement error or a later file change may silently decode as a different valid source. These tests establish no physical, generative, compression or priority claim beyond the stated discrete model.

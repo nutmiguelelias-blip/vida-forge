@@ -1,0 +1,10 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+JointArchive.lean f21a7fa9e42f3085f11fd7296705699c722604f438ab950cd206af7eecc12bf3
+'Vida.Archivo.casos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Archivo.separa' depends on axioms: [propext]
+'Vida.Archivo.cantidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Archivo.minimo36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Archivo.grupo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Archivo.cinco_en_22_bytes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Archivo.lineal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.Archivo.niveles_y_archivo' depends on axioms: [propext, Classical.choice, Quot.sound]
