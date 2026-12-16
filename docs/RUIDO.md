@@ -24,6 +24,10 @@ Con $M=255$ y $r=e=1$ la máscara suficiente es $(3,1146,2307,443523)$. Los dos 
 - Con $M=1$ y error de radio 1 en ambas lecturas, se puede hacer mejor que la construcción general de peso máximo 39. Se descartaron todas las máscaras de máximo inferior a **21** y se validó $(9,15,18,21)$ por comparación de todos los pares. La posición cero y las cuatro entradas unitarias exigen el primer peso ≥3 y huecos ≥3. Restar un peso común sin conocer la suma verdadera cambiaría este problema.
 - El óptimo de los coeficientes para $M=255$ con ambas lecturas perturbadas queda abierto aquí. La corrección sin pérdidas exige recibir esas dos señales reales. Si el ruido supera las cotas, puede aparecer una respuesta plausible y equivocada.
 
+### Verificación completa posterior
+
+Dos [censos en una T4](CENSO.md) recorrieron todos los bloques y las nueve perturbaciones en el diseño lineal y en el circular. El segundo también comprobó que se conservan las dos lecturas al archivarlas juntas en 36 bits. La medición independiente en dos campos fijos mantiene su coste de 37 bits.
+
 ### Controles con suma exacta
 
 También se ensayaron algunas instancias de la clase excepcional $M\equiv1\bmod4$, $M\ge5$, con $r=0$. La cota de la banda descarta todo máximo inferior a $gL$. Entre $gL$ y la construcción suficiente se probaron todas las máscaras normalizadas, con el descarte por distancias unitarias y el criterio de diferencias.

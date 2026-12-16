@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+  <title>Dos lecturas · V.I.D.A. Forge</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' stroke='%23294ada' stroke-width='9' stroke-dasharray='2.16 2.16' fill='white'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23294ada'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="lecturas.css">
+  <script defer src="lecturas-core.js"></script>
+  <script defer src="lecturas.js"></script>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="https://nutmiguelelias-blip.github.io/vida-forge/"><i aria-hidden="true"></i>V.I.D.A. <b>Forge</b></a>
+  <nav><a class="paper" href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/CENSO.md" data-en="Methods and data">Método y datos</a>
+  <button id="language" lang="en">English</button></nav>
+</div></header>
+<main class="wrap">
+  <p class="tag" data-en="LAB 05   /   REVERSIBLE STORAGE">LAB 05   /   ARCHIVO REVERSIBLE</p>
+  <h1 data-en="Can two readings fit in 36 bits?">¿Caben dos lecturas en 36 bits?</h1>
+  <p class="lead" data-en="Move a pixel and add a little noise. Open the nine-digit code on another device to recover both readings and all four pixels.">Mueve un píxel y añade un poco de ruido. Abre el código de nueve dígitos en otro dispositivo para recuperar las dos lecturas y los cuatro píxeles.</p>
+  <div class="lab">
+    <section>
+      <div class="head"><h2 data-en="Original">Original</h2><button id="mix" data-en="Randomize">Al azar</button></div>
+      <div class="source">
+        <div class="grid" id="source"></div>
+        <div id="controls"></div>
+      </div>
+      <div class="choices">
+        <button id="diagA" data-en="Diagonal A">Diagonal A</button>
+        <button id="diagB" data-en="Diagonal B">Diagonal B</button>
+        <button id="zeros" data-en="All zeros">Todo a cero</button>
+      </div>
+      <hr>
+      <div class="noisehead"><h2 data-en="Measurement noise">Ruido al medir</h2><span data-en="add">sumar</span></div>
+      <div class="adjust"><div><span data-en="Sum">Suma</span><b id="sum"></b></div><div class="switch" id="e1" role="group" aria-label="Error de suma"></div></div>
+      <div class="adjust"><div><span data-en="Circular index">Índice circular</span><b id="idx"></b></div><div class="switch" id="e2" role="group" aria-label="Error del índice"></div></div>
+      <p class="note" data-en="Both diagonals have the same sum. The second reading tells them apart. The receiver gets just the code.">Las dos diagonales suman lo mismo. La segunda medición permite distinguirlas. Al receptor solo le llega el código.</p>
+    </section>
+    <section class="result">
+      <div class="head"><h2 data-en="Two separate fields">Dos campos separados</h2><b class="total">37 bits</b></div>
+      <div class="legend"><span data-en="10 bits · sum">10 bits · suma</span><span data-en="27 bits · index">27 bits · índice</span></div>
+      <div class="line" aria-hidden="true"><div id="sumbits"></div><div id="idxbits"></div></div>
+      <div class="head lower"><h2 data-en="One shared field">Un solo campo</h2><b class="total">36 bits</b></div>
+      <div class="line single" aria-hidden="true"><div id="bothbits"></div></div>
+      <label for="code" data-en="Hexadecimal code · edit or paste nine digits">Código hexadecimal · edita o pega nueve dígitos</label>
+      <div class="entry">
+        <input id="code" type="text" spellcheck="false" maxlength="32" autocomplete="off" autocapitalize="characters" inputmode="text" aria-describedby="hint">
+        <button id="flip" data-en="Flip one bit">Cambiar un bit</button>
+        <button id="reset" data-en="Restore">Restaurar</button>
+      </div>
+      <div class="dest">
+        <div class="grid" id="target"></div>
+        <div aria-live="polite" aria-atomic="true"><h3 id="state"></h3><div id="readout"></div><p id="why"></p></div>
+      </div>
+      <p id="hint" class="note" data-en="Above we add one to each reading to store −1. Below are the 36 code bits. Each digit from 0 to F stands for four bits. A later bit flip is outside the sensor's protection.">Arriba sumamos uno a cada lectura para poder guardar el −1. Abajo se muestran los 36 bits del código. Cada dígito del 0 a la F representa cuatro bits. El sensor no protege frente a cambios posteriores del archivo.</p>
+    </section>
+  </div>
+  <div class="notes">
+    <article><h3 data-en="What did we save?">¿Qué ahorramos?</h3><p data-en="One bit per pair before byte padding. The pixels alone take 32 bits. Here we keep the noisy readings too. Five pairs fit in 22 bytes if we agree on their order and count.">Un bit por pareja antes de completar bytes. Los píxeles solos ocupan 32 bits. Aquí también guardamos las mediciones con su ruido. Cinco parejas caben en 22 bytes si acordamos su número y orden.</p></article>
+    <article><h3 data-en="38,654,705,664 cases">38.654.705.664 casos</h3><p data-en="We checked every four-byte block and all nine pairs of errors in a CUDA simulation. Zero discrepancies. The archive receives both readings together. A single photograph does not supply the missing reading.">Comprobamos cada bloque de cuatro bytes y las nueve parejas de errores en una simulación con CUDA. Cero discrepancias. El archivo recibe ambas lecturas juntas. Una foto sola no aporta la medición que falta.</p></article>
+  </div>
+  <footer><span data-en="Runs locally · no uploads">Cálculo local · sin enviar datos</span><a href="https://github.com/nutmiguelelias-blip/vida-forge/blob/main/docs/CENSO.md" data-en="Proof, data and code ↗">Prueba, datos y código ↗</a></footer>
+</main>
+</body>
+</html>

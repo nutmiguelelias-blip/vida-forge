@@ -2,9 +2,13 @@
 
 ## Español
 
+- Los [censos de lecturas enteras](CENSO.md) usaron una Tesla T4 en Google Colab para dos pruebas CUDA sin fotos ni pesos. Se comprobaron los mismos 38 654 705 664 casos por diseño, con cero fallos registrados. El tiempo de cálculo fue de 7,06 y 15,66 segundos. Las pruebas de generación y aprendizaje tienen su propio registro de hardware.
+
 **Klein rápido** produjo 18 salidas en ocho escenarios. **Klein Base** produjo tres variantes de una sola descripción con la misma semilla. Sus tiempos cubren operaciones distintas y no permiten comparar velocidades. La tabla usa punto decimal, segundos y bytes.
 
 ## English
+
+- The [integer reading censuses](CENSO.md#english) ran two CUDA checks on a Tesla T4 in Google Colab. They covered the same 38,654,705,664 cases per design, with zero observed errors. Computation took 7.06 and 15.66 seconds. Generation and training experiments have separate hardware records.
 
 **Fast Klein** produced 18 outputs across eight scenarios. **Klein Base** produced three variants of one prompt with the same seed. Their timers cover different operations and cannot support a speed comparison. The table uses decimal points, seconds and bytes.
 
