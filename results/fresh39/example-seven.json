@@ -1,0 +1,51 @@
+{
+  "reading": 7,
+  "old": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "new": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "chain": [
+    2,
+    2,
+    1,
+    1
+  ],
+  "previous_max": -2,
+  "direct_max": -8,
+  "n": 369,
+  "previous_wins": 120,
+  "direct_wins": 189,
+  "ties": 60,
+  "examples": [
+    {
+      "truth": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "start": 12,
+      "old": 2,
+      "new": 4
+    },
+    {
+      "truth": [
+        1,
+        3,
+        2,
+        2
+      ],
+      "start": 18,
+      "old": 4,
+      "new": 2
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-yEwbLi4hMXTJPjJF16307h9vvL6uWXAh8G3QDAsZ7qI=';style-src 'unsafe-inline';connect-src 'none';img-src data:;base-uri 'none';form-action 'none'">
+<title>La lectura de siete · V.I.D.A. Forge</title>
+<style>
+*{box-sizing:border-box}body{--paper:#f6f5ee;--ink:#142d3d;--muted:#465e68;--blue:#1d4da6;--teal:#00695b;--red:#a03921;--rule:#d4ddda;margin:0;color:var(--ink);background:var(--paper);font:17px/1.5 system-ui,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1010px,calc(100% - 48px));margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:74px;border-bottom:1px solid #bccacb}
+a{color:var(--blue);text-underline-offset:3px;font-weight:600}header a{text-decoration:none;display:flex;align-items:center;gap:9px;font-size:18px;letter-spacing:-.5px;color:var(--ink)}
+header i{width:28px;height:28px;background:repeating-conic-gradient(var(--blue) 0 10deg,transparent 10deg 20deg);border-radius:50%}
+button{background:white;color:var(--ink);padding:10px 16px;min-height:44px;border-radius:10px;border:1px solid #afc1c2;font:inherit;font-size:15px;font-weight:640;cursor:pointer}
+button:disabled{opacity:.5;cursor:auto}
+button:not(:disabled):hover{background:#f1f5fa;border-color:var(--blue);color:var(--blue)}button[aria-pressed=true]{border-color:var(--blue);background:#dce8ff;color:#133b89}
+button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #c56918;outline-offset:4px}
+header button{font-size:14px;min-height:36px;padding:7px 13px}
+h1,h2,h3,p{margin:0}h1,h2,h3{letter-spacing:-.035em;line-height:1.12;text-wrap:balance}
+h1{font-family:Georgia,serif;font-size:clamp(34px,5.4vw,60px);margin:10px 0 11px}
+h2{font-size:25px;margin-bottom:10px}h3{font-size:21px}
+.tag,.eyebrow{font-weight:750;letter-spacing:.13em;text-transform:uppercase;color:var(--teal);font-size:12px}.eyebrow{margin-top:28px}
+.lead{font-size:clamp(16px,1.95vw,20px);color:var(--muted);max-width:860px}
+.actions,.short,.line,.slider{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.actions{margin:21px 0 15px}.actions span{margin-left:auto;font-size:14px;font-weight:650;color:var(--muted)}
+.stage{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:16px 0}
+.card{display:flex;flex-direction:column;align-items:center;gap:9px;padding:22px 18px;background:white;border:1px solid var(--rule);border-radius:16px;text-align:center;min-width:0}
+.card .tag{color:var(--blue)}.card[data-choice=yes]{box-shadow:inset 0 0 0 2px var(--blue)}
+.card:last-child{background:#e3ebe6;border-color:#b8c8c2}.card:last-child .tag{color:var(--teal)}
+.tiles{width:clamp(124px,15vw,163px);display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin:10px 0 6px}
+.tiles span{display:grid;place-items:center;border:1px solid #233e491f;border-radius:9px;aspect-ratio:1;font-weight:700;font-size:31px;line-height:1}
+.tiles .hidden{background:repeating-linear-gradient(135deg,#d1dfd7 0 5px,#ecf2ef 5px 9px);color:#304e45}
+.card p{font-size:15px;color:var(--muted);font-weight:600}
+.card button{width:min(198px,100%);margin-top:auto}.card .main{background:var(--teal);color:white;border-color:var(--teal)}
+.modules{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:17px}
+.panel{background:white;border:1px solid var(--rule);padding:21px;border-radius:15px}
+#signal{margin:12px 0 18px;display:grid;align-items:center;gap:14px;background:#102e3c;color:#fff;grid-template-columns:auto 1fr auto;padding:18px 22px;border-radius:14px}
+#signal .tag{color:#8ddfce}#signal b{font-size:16px;line-height:1.12;display:inline-block;margin-top:5px}#signal p{font-size:15px;color:#e3eeed;max-width:555px}
+#cost{font:700 13px/1.4 system-ui,sans-serif;background:#e1efe9;color:#144838;border-radius:6px;padding:5px 8px}
+#feedback{color:var(--muted);font-size:16px;margin-bottom:14px;min-height:46px}
+#errors{margin-top:10px}.row{display:grid;align-items:center;grid-template-columns:95px minmax(0,1fr) 47px;gap:12px;margin:9px 0;font-size:15px}
+.row strong{text-align:right}
+.rail{height:12px;background:#e6edf1;border-radius:6px;overflow:hidden}.rail b{display:block;background:#6c828c;height:100%}.row:nth-child(2) .rail b{background:var(--blue)}.row:nth-child(3) .rail b{background:var(--teal)}
+.dist{display:flex;height:18px;border-radius:7px;overflow:hidden;margin:20px 0 12px}
+.dist span{display:block;background:var(--blue)}.dist span:nth-child(2){background:#84979a}.dist span:nth-child(3){background:var(--teal)}
+.line{justify-content:space-between;gap:8px;font-size:14px;margin:5px 0}.line b{font-size:17px}
+#math{font-family:Georgia,serif;font-size:22px;color:var(--teal);margin:11px 0 0}
+.slider{margin:18px auto;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px}
+input{width:100%;accent-color:var(--teal);min-height:34px;margin:0;cursor:pointer}
+.small{color:var(--muted);font-size:14px}
+details{margin:16px 0 19px}summary{font-weight:650;cursor:pointer}details p{margin:12px 0 0;color:var(--muted)}.fine{padding:4px 0 24px;font-size:14px;line-height:1.6;color:var(--muted)}.fine p{margin:10px 0}
+html[lang=es] footer p[lang=en],html[lang=en] footer p[lang=es]{display:none}
+@media(max-width:780px){.wrap{width:min(610px,calc(100% - 30px))}.stage{grid-template-columns:1fr 1fr;gap:10px}.card:last-child{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:9px 13px;justify-items:center}.card:last-child .tiles{grid-column:1;grid-row:1/5;margin:0}.card{padding:16px 10px}.card .tiles{width:112px;gap:4px}.card h3{font-size:18px}.card .tag{font-size:11px}.card .tiles span{font-size:24px}.modules{grid-template-columns:1fr}.actions span{width:100%;margin-left:0}.actions button{flex-grow:1;font-size:14px;padding:8px}#signal{grid-template-columns:1fr auto;padding:16px}#signal p{grid-column:1/-1;grid-row:2}#signal button{max-width:190px}h2{font-size:21px}.slider{gap:8px}}
+@media(max-width:390px){.card .tiles{width:95px}.card button{font-size:13px;padding:7px}.card h3{font-size:16px}.card p{font-size:13px}.card:last-child{gap:5px}.tag{letter-spacing:.07em}.panel{padding:16px}#signal button{font-size:13px;padding:7px 10px;max-width:120px}.line{font-size:13px}.row{grid-template-columns:80px 1fr 32px;gap:8px}.slider button{padding:8px}.slider{gap:6px}}
+</style>
+</head>
+<body><div class="wrap">
+<header><a href="https://nutmiguelelias-blip.github.io/vida-forge/"><i aria-hidden="true"></i>V.I.D.A. Forge</a><button id="lang" lang="en">English</button></header>
+<main>
+<p class="eyebrow" data-en="Four pixels · Hidden original">Cuatro píxeles · Original oculto</p>
+<h1 data-en="One reading, two winners">Una lectura, dos ganadores</h1>
+<p class="lead" data-en="Start with four zeroes. The sensor reads 7 and can be off by one. Both corrections improve the starting point. Choose the one you think is closer to the hidden drawing.">Partimos de cuatro ceros. El sensor marca 7 y puede equivocarse por una unidad. Los dos arreglos mejoran el inicio. Elige el que creas más cercano al dibujo oculto.</p>
+<div class="actions"><button id="ex1" data-en="Example 1">Ejemplo 1</button><button id="ex2" data-en="Example 2">Ejemplo 2</button><button id="random" data-en="Another drawing">Otro dibujo</button><span id="num"></span></div>
+<div class="stage">
+  <section class="card" id="cardA"><span class="tag" data-en="Filter G29">Filtro G29</span><h3 data-en="Choice A">Opción A</h3><div class="tiles" id="tilesA"></div><p data-en="Sum of 6">Suma 6</p><button id="voteA" data-en="Choose A">Elegir A</button></section>
+  <section class="card" id="cardB"><span class="tag" data-en="Rule R38">Regla R38</span><h3 data-en="Choice B">Opción B</h3><div class="tiles" id="tilesB"></div><p data-en="Sum of 8">Suma 8</p><button id="voteB" data-en="Choose B">Elegir B</button></section>
+  <section class="card"><span class="tag" data-en="Original">Original</span><h3 id="masked"></h3><div class="tiles" id="hidden"></div><p id="actualSum"></p><button class="main" id="reveal"></button></section>
+</div>
+<div id="signal"><div><div class="tag" data-en="Extra hint">Pista adicional</div><b id="cost"></b></div><p id="hint"></p><button id="add"></button></div>
+<div class="modules">
+<section class="panel"><h2 data-en="Squared error">Error cuadrático</h2><p id="feedback" aria-live="polite"></p><div id="errors"></div></section>
+<section class="panel"><h2 data-en="All possible originals">Todos los originales posibles</h2>
+<div class="dist" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="line"><span data-en="A has lower error">Gana A</span><b id="wonA"></b></div><div class="line"><span data-en="Ties">Empates</span><b id="ties"></b></div><div class="line"><span data-en="B has lower error">Gana B</span><b id="wonB"></b></div>
+<p class="small" data-en="These are counts of integer drawings. Real pictures need not be equally likely.">Contamos dibujos enteros. No suponemos que sean igual de probables en fotos reales.</p></section>
+</div>
+<div class="slider"><button id="prev" aria-label="Anterior">←</button><input aria-label="Dibujo" id="index" type="range" min="1" max="369" value="1"><button id="next" aria-label="Siguiente">→</button></div>
+<p class="small" data-en="The drawing uses values 0 to 8 on a stretched display scale. The calculation uses the exact integers. The slider changes the original, leaving the reading fixed.">Los valores de 0 a 8 se muestran con el contraste ampliado. Las cuentas usan los enteros exactos. El deslizador cambia el original sin cambiar la lectura.</p>
+<details class="panel"><summary data-en="Why can a single bit decide?">¿Por qué decide un solo bit?</summary>
+<p data-en="Square the difference in each tile and add the four squares. Let b be the sum of the bottom row in the original. The loss of B minus the loss of A equals">Calcula el cuadrado de la diferencia en cada casilla y suma los cuatro cuadrados. Llama b a la suma de la fila inferior del original. El error de B menos el de A es</p>
+<p id="math">6 − 2b</p>
+<p data-en="If b is 4 or higher, choose B. Otherwise choose A. When b is 3 both are equally good. Someone with access to the original must supply this exact binary answer. The total 7 alone cannot provide it.">Si b es 4 o más, elige B. En los demás casos elige A. Cuando b vale 3 hay empate. Alguien con acceso al original debe proporcionar esa respuesta binaria exacta. La suma 7 por sí sola no la proporciona.</p>
+<p data-en="This extra bit selects between two candidates. It does not recover the original. It is a separate teaching example with no noise in the answer. The photograph test receives no extra bits.">Ese bit permite elegir entre dos opciones. Aún puede haber muchos originales posibles. Es un ejemplo didáctico con una respuesta sin ruido. La prueba de las fotos no recibe ese bit.</p>
+</details>
+<noscript>Esta página requiere JavaScript. This page requires JavaScript.</noscript>
+</main>
+<footer class="fine"><a href="https://nutmiguelelias-blip.github.io/vida-forge/web/redondeo.html" id="more" data-en="Try the readings 14 and 18 ↗">Probar las lecturas 14 y 18 ↗</a>
+<p data-en="Miguel coordinated the research. AI models assisted with development, testing and documentation. Local calculation, no uploaded photos.">Miguel coordinó el estudio. Modelos de IA ayudaron en el desarrollo, las pruebas y la documentación. El cálculo es local y no requiere subir fotos.</p>
+<p lang="es">Si VIDA te sirvió, <a href="https://ko-fi.com/01393067" target="_blank" rel="noopener noreferrer">invítame un café de 3 USD o apoya el proyecto con 7 USD</a>. Si hoy no puedes, disfruta la herramienta igual. Es gratis.</p>
+<p lang="en">If VIDA helped you, <a href="https://ko-fi.com/01393067" target="_blank" rel="noopener noreferrer">buy me a 3 USD coffee or support the project with 7 USD</a>. If you can’t contribute today, enjoy the tool just the same. It’s free.</p>
+</footer></div>
+<script>"use strict";
+(() => {
+  const $=key=>document.getElementById(key);
+  const q=new URLSearchParams(location.search);
+  const A=[2,2,1,1], B=[2,2,2,2], start=[0,0,0,0];
+  const loss=(x,a)=>x.reduce((s,z,i)=>s+(z-a[i])**2,0);
+  const sum=x=>x.reduce((a,b)=>a+b,0);
+  const state=[[3,1,1,1],[1,3,2,2]];
+  for(let a=0;a<=8;a++) for(let b=0;b<=8-a;b++) for(let c=0;c<=8-a-b;c++)
+    for(let d=0;d<=8-a-b-c;d++){
+      const x=[a,b,c,d];
+      if(sum(x)<6 || state.slice(0,2).some(z=>z.every((v,i)=>v===x[i])))continue;
+      state.push(x);
+    }
+  if(state.length!==369)throw Error("Combinaciones");
+  const totals=[0,0,0];
+  for(const x of state){
+    const u=loss(x,A),v=loss(x,B);
+    totals[Math.sign(u-v)+1]++;
+    if(v-u!==6-2*(x[2]+x[3]) || Math.max(v,u)>=loss(x,start))throw Error("Cotejo");
+  }
+  let en=q.get("lang")==="en";
+  let index=q.get("case")==="2"?1:0, shown=false, paid=false, vote="";
+  const tr=(es,eng)=>en?eng:es;
+  const labels=Array.from(document.querySelectorAll("[data-en]")).map(n=>[n,n.textContent]);
+  function draw(parent,nums) {
+    parent.replaceChildren();
+    for(let i=0;i<4;i++){
+      const item=document.createElement("span");
+      if(nums) {
+        const v=nums[i], b=Math.round(32+27*v);
+        item.textContent=v;
+        item.style.backgroundColor="rgb("+[b,b,b].join(",")+")";
+        item.style.color=b<125?"white":"#112436";
+      } else { item.className="hidden";item.textContent="?"; }
+      parent.append(item);
+    }
+  }
+  function render(){
+    document.documentElement.lang=en?"en":"es";
+    for(const [e,es] of labels)e.textContent=tr(es,e.dataset.en);
+    document.title=tr("La lectura de siete","A reading of seven")+" · V.I.D.A. Forge";
+    $("lang").textContent=tr("English","Español");
+    $("lang").lang=tr("en","es");
+    $("more").href="https://nutmiguelelias-blip.github.io/vida-forge/web/redondeo.html"+tr("","?lang=en");
+    $("num").textContent=tr("Dibujo ","Drawing ")+(index+1)+tr(" de "," of ")+state.length;
+    $("index").value=index+1;
+    $("index").setAttribute("aria-label",tr("Dibujo","Drawing"));
+    $("prev").setAttribute("aria-label",tr("Anterior","Previous"));
+    $("next").setAttribute("aria-label",tr("Siguiente","Next"));
+    $("prev").disabled=index===0;$("next").disabled=index===state.length-1;
+    const x=state[index], lower=x[2]+x[3], bit=Number(lower>=4);
+    draw($("tilesA"),A);draw($("tilesB"),B);draw($("hidden"),shown?x:null);
+    for(const key of ["A","B"]){
+      $("card"+key).dataset.choice=vote===key?"yes":"no";
+      $("vote"+key).setAttribute("aria-pressed",String(vote===key));
+      $("vote"+key).disabled=shown;
+    }
+    for(const i of [0,1])$("ex"+(i+1)).setAttribute("aria-pressed",String(index===i));
+    $("reveal").textContent=shown?tr("Ocultar","Hide"):tr("Abrir original","Reveal original");
+    $("masked").textContent=shown?tr("Dibujo real","Selected drawing"):tr("Bajo cubierta","Under cover");
+    $("actualSum").textContent=shown?tr("Suma ","Sum ")+sum(x):tr("Puede sumar 6, 7 u 8","Sum can be 6, 7 or 8");
+    $("add").textContent=paid?tr("Quitar pista","Remove hint"):tr("Pedir 1 bit","Ask for 1 bit");
+    $("cost").textContent=paid?"+1 bit":tr("0 bits","0 bits");
+    $("hint").textContent=!paid?tr("¿La fila inferior del original suma 4 o más? Solo quien ve el original puede responder con certeza.","Does the bottom row of the original sum to 4 or more? Only someone with the original can answer with certainty."):(bit?tr("1 · Sí. Gana B. No hace falta conocer las cuatro casillas.","1 · Yes. B wins. We do not need the entire drawing."):tr("0 · No. A gana o empata.","0 · No. A wins or ties."));
+    if(shown)$("hint").textContent+=tr(" La fila inferior suma "," The lower row sums to ")+lower+".";
+    $("errors").replaceChildren();
+    const values=[loss(x,start),loss(x,A),loss(x,B)];
+    const [zero,a,b]=values;
+    for(let i=0;i<3;i++){
+      const r=document.createElement("div");
+      r.className="row";
+      const caption=document.createElement("span");
+      caption.textContent=[tr("Inicio","Start"),tr("Opción A","Choice A"),tr("Opción B","Choice B")][i];
+      const v=document.createElement("strong");v.textContent=shown?values[i]:"—";
+      const rail=document.createElement("div");rail.className="rail";
+      const size=document.createElement("b");size.style.width=(shown?values[i]*100/zero:0)+"%";
+      rail.append(size);r.append(caption,rail,v);$("errors").append(r);
+    }
+    let msg;
+    if(!shown) msg=vote?tr("Elegiste ","You chose ")+vote+tr(". Abre el original para comprobarlo.",". Reveal the original to check.") :
+      tr("Elige A o B. Para comparar los errores, abre el original.","Choose A or B. Reveal the original to compare the errors.");
+    else{
+      const winner=a===b?"":a<b?"A":"B";
+      msg=winner?tr("Gana ","Winner · ")+winner+". ":tr("Hay empate. ","It is a tie. ");
+      if(vote)msg+=tr("Elegiste ","You chose ")+vote+". ";
+      msg+=tr("Ambos cambios mejoran los cuatro ceros. Menos error es mejor.","Both corrections improve on the four zeroes. Lower is better.");
+    }
+    $("feedback").textContent=msg;
+    ["wonA","ties","wonB"].forEach((k,i)=>{
+      $(k).textContent=totals[i]+" / "+state.length;
+      document.querySelectorAll(".dist span")[i].style.width=100*totals[i]/state.length+"%";
+    });
+  }
+  function reset(n){
+    index=n;paid=false;vote="";shown=false;render();
+  }
+  for(const k of ["A","B"])$("vote"+k).onclick=()=>{if(!shown){vote=k;render();}};
+  $("ex1").onclick=()=>reset(0);
+  $("ex2").onclick=()=>reset(1);
+  $("random").onclick=()=>reset((index+1+Math.floor(Math.random()*(state.length-1)))%state.length);
+  $("reveal").onclick=()=>{shown=!shown;if(!shown)vote="";render();};
+  $("add").onclick=()=>{paid=!paid;render();};
+  $("prev").onclick=()=>reset(Math.max(0,index-1));
+  $("next").onclick=()=>reset(Math.min(state.length-1,index+1));
+  $("index").oninput=e=>reset(Number(e.target.value)-1);
+  $("lang").onclick=()=>{en=!en;render();};
+  render();
+})();</script>
+<!--
+MIT License
+
+Copyright (c) 2026 nutmiguelelias-blip and VIDA Forge contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+</body></html>
