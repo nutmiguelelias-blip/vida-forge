@@ -1,0 +1,10 @@
+{
+  "scenes": "af0cae7329702c5bcfcf4715f63cd37d3af76f1f668b183bb3ab3f711304c270",
+  "contrasts": 390,
+  "byte_exact": true,
+  "max_delta": 0.0,
+  "independent": 112,
+  "independent_numbers": 560,
+  "max_independent_delta": 1.2789769243681803e-13,
+  "tolerance": 1e-08
+}

@@ -1,0 +1,1180 @@
+{
+  "protocol": "G32",
+  "seed": 321589,
+  "samples": 20000,
+  "candidates": 28,
+  "scenes": "af0cae7329702c5bcfcf4715f63cd37d3af76f1f668b183bb3ab3f711304c270",
+  "contrasts": "a8581444a65944c613634fce93b73a8f9526df4792e3730e9cdd04411f53a037",
+  "sets": {
+    "photos": {
+      "mean": {
+        "n": 16,
+        "radius": 27.726293592418806,
+        "crossings": {
+          "field": {
+            "point": 5,
+            "marginal": 6,
+            "simultaneous": 6,
+            "increases_at": []
+          },
+          "sparse": {
+            "point": 6,
+            "marginal": 7,
+            "simultaneous": 8,
+            "increases_at": []
+          },
+          "group": {
+            "point": 2,
+            "marginal": 2,
+            "simultaneous": 3,
+            "increases_at": []
+          },
+          "ideal": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "packet": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          }
+        },
+        "specific": {
+          "group1-sparse1": {
+            "candidate": 47.17820358276367,
+            "control": 77.9736270904541,
+            "delta": -30.79542350769043,
+            "delta_lo": -42.09077037175496,
+            "delta_hi": -21.0782998641332,
+            "reduction": 39.49466589769626,
+            "lo": 36.248852537003444,
+            "hi": 43.22854881825857,
+            "better": 16,
+            "tied": 0,
+            "worse": 0
+          },
+          "packet1-ideal1": {
+            "candidate": 77.97115516662598,
+            "control": 76.29451370239258,
+            "delta": 1.676641464233397,
+            "delta_lo": 0.91562976042428,
+            "delta_hi": 2.5875786781311034,
+            "reduction": -2.197591127946086,
+            "lo": -2.6302691057976095,
+            "hi": -1.6026898015943933,
+            "better": 0,
+            "tied": 0,
+            "worse": 16
+          },
+          "packet1-sparse1": {
+            "candidate": 77.97115516662598,
+            "control": 77.9736270904541,
+            "delta": -0.002471923828126499,
+            "delta_lo": -1.5364414532979378,
+            "delta_hi": 1.4861055533091179,
+            "reduction": 0.003170205004388027,
+            "lo": -2.5734837054209225,
+            "hi": 1.5982906643623178,
+            "better": 5,
+            "tied": 0,
+            "worse": 11
+          },
+          "field3-ideal1": {
+            "candidate": 76.29451370239258,
+            "control": 76.29451370239258,
+            "delta": 0.0,
+            "delta_lo": 0.0,
+            "delta_hi": 0.0,
+            "reduction": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "better": 0,
+            "tied": 16,
+            "worse": 0
+          },
+          "field2-none0": {
+            "candidate": 86.30587577819824,
+            "control": 86.30587577819824,
+            "delta": 0.0,
+            "delta_lo": 0.0,
+            "delta_hi": 0.0,
+            "reduction": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "better": 0,
+            "tied": 16,
+            "worse": 0
+          },
+          "field9-matched9": {
+            "candidate": 11.686905860900879,
+            "control": 49.24787171681722,
+            "delta": -37.56096585591634,
+            "delta_lo": -61.04808518091837,
+            "delta_hi": -20.684204427401234,
+            "reduction": 76.269216407762,
+            "lo": 69.22897475552682,
+            "hi": 80.05235588091917,
+            "better": 13,
+            "tied": 0,
+            "worse": 3
+          }
+        }
+      },
+      "flux": {
+        "n": 16,
+        "radius": 28.988190442829037,
+        "crossings": {
+          "field": {
+            "point": 5,
+            "marginal": 6,
+            "simultaneous": 7,
+            "increases_at": []
+          },
+          "sparse": {
+            "point": 6,
+            "marginal": 7,
+            "simultaneous": 8,
+            "increases_at": []
+          },
+          "group": {
+            "point": 2,
+            "marginal": 3,
+            "simultaneous": 4,
+            "increases_at": []
+          },
+          "ideal": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "packet": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          }
+        },
+        "specific": {
+          "group1-sparse1": {
+            "candidate": 45.596594651540116,
+            "control": 64.30426549911499,
+            "delta": -18.707670847574867,
+            "delta_lo": -25.17939221461614,
+            "delta_hi": -13.10269283850987,
+            "reduction": 29.092425988183233,
+            "lo": 26.114806566487808,
+            "hi": 33.081278311316,
+            "better": 16,
+            "tied": 0,
+            "worse": 0
+          },
+          "packet1-ideal1": {
+            "candidate": 66.56640720367432,
+            "control": 65.76291735967001,
+            "delta": 0.8034898440043121,
+            "delta_lo": 0.3947542031606016,
+            "delta_hi": 1.3040682276089934,
+            "reduction": -1.2217977490412535,
+            "lo": -1.5503592797923493,
+            "hi": -0.7914099185071846,
+            "better": 2,
+            "tied": 0,
+            "worse": 14
+          },
+          "packet1-sparse1": {
+            "candidate": 66.56640720367432,
+            "control": 64.30426549911499,
+            "delta": 2.2621417045593257,
+            "delta_lo": 1.3205575386683122,
+            "delta_hi": 3.2102264523506276,
+            "reduction": -3.51787192809232,
+            "lo": -5.596647083998232,
+            "hi": -2.109746340140427,
+            "better": 1,
+            "tied": 0,
+            "worse": 15
+          },
+          "field3-ideal1": {
+            "candidate": 75.6619987487793,
+            "control": 65.76291735967001,
+            "delta": 9.899081389109291,
+            "delta_lo": 6.384647905826571,
+            "delta_hi": 13.910837344328561,
+            "reduction": -15.052679817972958,
+            "lo": -18.297729850741934,
+            "hi": -12.302660479977375,
+            "better": 0,
+            "tied": 0,
+            "worse": 16
+          },
+          "field2-none0": {
+            "candidate": 85.67868073781332,
+            "control": 71.04766877492268,
+            "delta": 14.631011962890625,
+            "delta_lo": 9.221358426411943,
+            "delta_hi": 20.892501882712043,
+            "reduction": -20.593232987336062,
+            "lo": -24.207654561779282,
+            "hi": -17.66377149523337,
+            "better": 0,
+            "tied": 0,
+            "worse": 16
+          },
+          "field9-matched9": {
+            "candidate": 11.126115957895914,
+            "control": 43.84313853581747,
+            "delta": -32.717022577921554,
+            "delta_lo": -52.710241611798615,
+            "delta_hi": -18.41046843528749,
+            "reduction": 74.62290262635626,
+            "lo": 68.13225587113084,
+            "hi": 78.12989953329739,
+            "better": 13,
+            "tied": 0,
+            "worse": 3
+          }
+        }
+      }
+    },
+    "charts": {
+      "mean": {
+        "n": 4,
+        "radius": 0.11412873136229607,
+        "crossings": {
+          "field": {
+            "point": 4,
+            "marginal": 4,
+            "simultaneous": 4,
+            "increases_at": []
+          },
+          "sparse": {
+            "point": 4,
+            "marginal": 4,
+            "simultaneous": 4,
+            "increases_at": []
+          },
+          "group": {
+            "point": 2,
+            "marginal": 2,
+            "simultaneous": 2,
+            "increases_at": []
+          },
+          "ideal": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "packet": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          }
+        },
+        "specific": {
+          "group1-sparse1": {
+            "candidate": 844.0471038818359,
+            "control": 1054.5591112772624,
+            "delta": -210.51200739542645,
+            "delta_lo": -210.56266530354833,
+            "delta_hi": -210.4613494873047,
+            "reduction": 19.962087012880502,
+            "lo": 19.955457275834874,
+            "hi": 19.968717963350656,
+            "better": 4,
+            "tied": 0,
+            "worse": 0
+          },
+          "packet1-ideal1": {
+            "candidate": 1040.0186462402344,
+            "control": 1019.699104309082,
+            "delta": 20.319541931152344,
+            "delta_lo": 20.318730672200445,
+            "delta_hi": 20.32009379069018,
+            "reduction": -1.9926997920548528,
+            "lo": -1.9930440936374083,
+            "hi": -1.9922828354763666,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "packet1-sparse1": {
+            "candidate": 1040.0186462402344,
+            "control": 1054.5591112772624,
+            "delta": -14.540465037028014,
+            "delta_lo": -14.590727488199718,
+            "delta_hi": -14.491137186686274,
+            "reduction": 1.378819345595239,
+            "lo": 1.373928702783478,
+            "hi": 1.38372286710291,
+            "better": 4,
+            "tied": 0,
+            "worse": 0
+          },
+          "field3-ideal1": {
+            "candidate": 1019.699104309082,
+            "control": 1019.699104309082,
+            "delta": 0.0,
+            "delta_lo": 0.0,
+            "delta_hi": 0.0,
+            "reduction": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "better": 0,
+            "tied": 4,
+            "worse": 0
+          },
+          "field2-none0": {
+            "candidate": 1170.7264785766602,
+            "control": 1170.7264785766602,
+            "delta": 0.0,
+            "delta_lo": 0.0,
+            "delta_hi": 0.0,
+            "reduction": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "better": 0,
+            "tied": 4,
+            "worse": 0
+          },
+          "field9-matched9": {
+            "candidate": 89.55887858072916,
+            "control": 962.455493927002,
+            "delta": -872.8966153462728,
+            "delta_lo": -873.6556549072266,
+            "delta_hi": -872.1375757853191,
+            "reduction": 90.69475117074641,
+            "lo": 90.68670859540259,
+            "hi": 90.70208731558535,
+            "better": 4,
+            "tied": 0,
+            "worse": 0
+          }
+        }
+      },
+      "flux": {
+        "n": 4,
+        "radius": 1.144702078811207,
+        "crossings": {
+          "field": {
+            "point": 6,
+            "marginal": 6,
+            "simultaneous": 6,
+            "increases_at": []
+          },
+          "sparse": {
+            "point": 3,
+            "marginal": 3,
+            "simultaneous": 3,
+            "increases_at": []
+          },
+          "group": {
+            "point": 2,
+            "marginal": 2,
+            "simultaneous": 2,
+            "increases_at": []
+          },
+          "ideal": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "packet": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          }
+        },
+        "specific": {
+          "group1-sparse1": {
+            "candidate": 649.5290336608887,
+            "control": 697.8145027160645,
+            "delta": -48.28546905517581,
+            "delta_lo": -50.74161402384448,
+            "delta_hi": -46.26237487792969,
+            "reduction": 6.919527878431442,
+            "lo": 6.672262192693779,
+            "hi": 7.2164727984724735,
+            "better": 4,
+            "tied": 0,
+            "worse": 0
+          },
+          "packet1-ideal1": {
+            "candidate": 813.9720649719238,
+            "control": 831.9050216674805,
+            "delta": -17.932956695556697,
+            "delta_lo": -18.10550944010413,
+            "delta_hi": -17.760403951009266,
+            "reduction": 2.155649530713444,
+            "lo": 2.1232366672139347,
+            "hi": 2.1884206970451348,
+            "better": 4,
+            "tied": 0,
+            "worse": 0
+          },
+          "packet1-sparse1": {
+            "candidate": 813.9720649719238,
+            "control": 697.8145027160645,
+            "delta": 116.15756225585938,
+            "delta_lo": 114.99359321594238,
+            "delta_hi": 116.96615854899085,
+            "reduction": -16.645908304247882,
+            "lo": -16.874568828635738,
+            "hi": -16.334529320760872,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "field3-ideal1": {
+            "candidate": 1020.0088017781575,
+            "control": 831.9050216674805,
+            "delta": 188.10378011067704,
+            "delta_lo": 183.65358988443995,
+            "delta_hi": 192.55397033691418,
+            "reduction": -22.611208636971504,
+            "lo": -23.27408104022368,
+            "hi": -21.955583734679273,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "field2-none0": {
+            "candidate": 1171.1329873402915,
+            "control": 770.8507200876873,
+            "delta": 400.28226725260424,
+            "delta_lo": 394.57060877482104,
+            "delta_hi": 405.96139780680346,
+            "reduction": -51.92733908415763,
+            "lo": -53.06418250817806,
+            "hi": -50.79525575712993,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "field9-matched9": {
+            "candidate": 89.77032279968262,
+            "control": 704.6548271179199,
+            "delta": -614.8845043182374,
+            "delta_lo": -619.8963413238527,
+            "delta_hi": -610.0677452087403,
+            "reduction": 87.26038347500598,
+            "lo": 87.17281287370474,
+            "hi": 87.34768651210958,
+            "better": 4,
+            "tied": 0,
+            "worse": 0
+          }
+        }
+      }
+    },
+    "gb82": {
+      "mean": {
+        "n": 8,
+        "radius": 72.11315176976098,
+        "crossings": {
+          "field": {
+            "point": 5,
+            "marginal": 7,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "sparse": {
+            "point": 6,
+            "marginal": 8,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "group": {
+            "point": 2,
+            "marginal": 3,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "ideal": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "packet": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          }
+        },
+        "specific": {
+          "group1-sparse1": {
+            "candidate": 55.4196834564209,
+            "control": 89.72418848673503,
+            "delta": -34.30450503031413,
+            "delta_lo": -55.129155127207476,
+            "delta_hi": -17.07244110107422,
+            "reduction": 38.233285370294276,
+            "lo": 34.0725661561198,
+            "hi": 44.986723081799596,
+            "better": 8,
+            "tied": 0,
+            "worse": 0
+          },
+          "packet1-ideal1": {
+            "candidate": 88.18559392293294,
+            "control": 86.25477854410806,
+            "delta": 1.9308153788248654,
+            "delta_lo": 0.6360705534617154,
+            "delta_hi": 3.559964736302693,
+            "reduction": -2.2385025055017937,
+            "lo": -2.6422682818495247,
+            "hi": -1.4148619296903888,
+            "better": 0,
+            "tied": 0,
+            "worse": 8
+          },
+          "packet1-sparse1": {
+            "candidate": 88.18559392293294,
+            "control": 89.72418848673503,
+            "delta": -1.5385945638020893,
+            "delta_lo": -4.283927981058779,
+            "delta_hi": 1.1550025939941406,
+            "reduction": 1.7148046583107979,
+            "lo": -2.284042917466111,
+            "hi": 3.7526551196897078,
+            "better": 4,
+            "tied": 0,
+            "worse": 4
+          },
+          "field3-ideal1": {
+            "candidate": 86.25477854410806,
+            "control": 86.25477854410806,
+            "delta": 0.0,
+            "delta_lo": 0.0,
+            "delta_hi": 0.0,
+            "reduction": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "better": 0,
+            "tied": 8,
+            "worse": 0
+          },
+          "field2-none0": {
+            "candidate": 99.08851114908855,
+            "control": 99.08851114908855,
+            "delta": 0.0,
+            "delta_lo": 0.0,
+            "delta_hi": 0.0,
+            "reduction": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "better": 0,
+            "tied": 8,
+            "worse": 0
+          },
+          "field9-matched9": {
+            "candidate": 14.205687840779621,
+            "control": 55.510305404663086,
+            "delta": -41.30461756388346,
+            "delta_lo": -86.86120834350585,
+            "delta_hi": -10.36642011006673,
+            "reduction": 74.40891788070348,
+            "lo": 53.366639813339724,
+            "hi": 80.45217990699769,
+            "better": 6,
+            "tied": 0,
+            "worse": 2
+          }
+        }
+      },
+      "flux": {
+        "n": 8,
+        "radius": 79.67950050332666,
+        "crossings": {
+          "field": {
+            "point": 5,
+            "marginal": 7,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "sparse": {
+            "point": 6,
+            "marginal": 8,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "group": {
+            "point": 2,
+            "marginal": 4,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "ideal": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "packet": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          }
+        },
+        "specific": {
+          "group1-sparse1": {
+            "candidate": 52.75897280375163,
+            "control": 72.97213617960612,
+            "delta": -20.213163375854492,
+            "delta_lo": -32.15063412984212,
+            "delta_hi": -10.443128379185998,
+            "reduction": 27.699837820430375,
+            "lo": 24.238483871986283,
+            "hi": 34.45224405814351,
+            "better": 8,
+            "tied": 0,
+            "worse": 0
+          },
+          "packet1-ideal1": {
+            "candidate": 74.39695739746094,
+            "control": 73.40641244252524,
+            "delta": 0.9905449549357074,
+            "delta_lo": 0.26205771764119695,
+            "delta_hi": 1.9349196751912388,
+            "reduction": -1.3493983999167236,
+            "lo": -1.7032809357825334,
+            "hi": -0.6679419869727402,
+            "better": 0,
+            "tied": 0,
+            "worse": 8
+          },
+          "packet1-sparse1": {
+            "candidate": 74.39695739746094,
+            "control": 72.97213617960612,
+            "delta": 1.424821217854817,
+            "delta_lo": -0.004591941833481883,
+            "delta_hi": 2.792264938354478,
+            "reduction": -1.9525551703021282,
+            "lo": -4.966218487012747,
+            "hi": 0.006788327920703718,
+            "better": 1,
+            "tied": 0,
+            "worse": 7
+          },
+          "field3-ideal1": {
+            "candidate": 85.38796742757162,
+            "control": 73.40641244252524,
+            "delta": 11.981554985046387,
+            "delta_lo": 5.732110023498535,
+            "delta_hi": 19.210117022196442,
+            "reduction": -16.322218436199343,
+            "lo": -21.076082024795294,
+            "hi": -13.150822382251492,
+            "better": 0,
+            "tied": 0,
+            "worse": 8
+          },
+          "field2-none0": {
+            "candidate": 98.21338081359863,
+            "control": 80.4638442993164,
+            "delta": 17.749536514282227,
+            "delta_lo": 7.9153594970703125,
+            "delta_hi": 29.279246012369782,
+            "reduction": -22.059021252148913,
+            "lo": -28.093889673472884,
+            "hi": -18.09207001941714,
+            "better": 0,
+            "tied": 0,
+            "worse": 8
+          },
+          "field9-matched9": {
+            "candidate": 13.454615275065105,
+            "control": 48.12541675567627,
+            "delta": -34.67080148061117,
+            "delta_lo": -73.34199301401773,
+            "delta_hi": -8.799935976664223,
+            "reduction": 72.04259997711465,
+            "lo": 51.19970817781184,
+            "hi": 77.97854557190638,
+            "better": 6,
+            "tied": 0,
+            "worse": 2
+          }
+        }
+      }
+    },
+    "bowl": {
+      "mean": {
+        "n": 4,
+        "radius": 172.62464182013093,
+        "crossings": {
+          "field": {
+            "point": 6,
+            "marginal": 9,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "sparse": {
+            "point": 8,
+            "marginal": 9,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "group": {
+            "point": 2,
+            "marginal": 9,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "ideal": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "packet": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          }
+        },
+        "specific": {
+          "group1-sparse1": {
+            "candidate": 23.547353108723957,
+            "control": 47.209093729654946,
+            "delta": -23.661740620930992,
+            "delta_lo": -35.28168487548829,
+            "delta_hi": -12.316843668619793,
+            "reduction": 50.1211498708936,
+            "lo": 47.19040951609528,
+            "hi": 56.11048451582767,
+            "better": 4,
+            "tied": 0,
+            "worse": 0
+          },
+          "packet1-ideal1": {
+            "candidate": 50.00462977091472,
+            "control": 49.500311533610024,
+            "delta": 0.5043182373046902,
+            "delta_lo": 0.1850687662760464,
+            "delta_hi": 0.8235677083333286,
+            "reduction": -1.0188183097843195,
+            "lo": -1.305243470963724,
+            "hi": -0.6532134895605113,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "packet1-sparse1": {
+            "candidate": 50.00462977091472,
+            "control": 47.209093729654946,
+            "delta": 2.7955360412597687,
+            "delta_lo": 1.337966918945316,
+            "delta_hi": 4.253105163574219,
+            "reduction": -5.9216049714246655,
+            "lo": -7.513814745423875,
+            "hi": -4.9227693826968455,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "field3-ideal1": {
+            "candidate": 49.500311533610024,
+            "control": 49.500311533610024,
+            "delta": 0.0,
+            "delta_lo": 0.0,
+            "delta_hi": 0.0,
+            "reduction": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "better": 0,
+            "tied": 4,
+            "worse": 0
+          },
+          "field2-none0": {
+            "candidate": 52.265944163004555,
+            "control": 52.265944163004555,
+            "delta": 0.0,
+            "delta_lo": 0.0,
+            "delta_hi": 0.0,
+            "reduction": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "better": 0,
+            "tied": 4,
+            "worse": 0
+          },
+          "field9-matched9": {
+            "candidate": 7.55905278523763,
+            "control": 19.77697499593099,
+            "delta": -12.21792221069336,
+            "delta_lo": -26.39959716796875,
+            "delta_hi": -1.2271308898925781,
+            "reduction": 61.77851877350875,
+            "lo": 23.381306293646652,
+            "hi": 67.7355899108871,
+            "better": 3,
+            "tied": 0,
+            "worse": 1
+          }
+        }
+      },
+      "flux": {
+        "n": 4,
+        "radius": 183.36533612282707,
+        "crossings": {
+          "field": {
+            "point": 6,
+            "marginal": 8,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "sparse": {
+            "point": 7,
+            "marginal": 9,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "group": {
+            "point": 3,
+            "marginal": 7,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "ideal": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "packet": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          }
+        },
+        "specific": {
+          "group1-sparse1": {
+            "candidate": 22.616242090861,
+            "control": 35.65402285257975,
+            "delta": -13.037780761718748,
+            "delta_lo": -18.732013702392578,
+            "delta_hi": -7.343547821044925,
+            "reduction": 36.56748865514176,
+            "lo": 31.215040006427095,
+            "hi": 45.45413351826877,
+            "better": 4,
+            "tied": 0,
+            "worse": 0
+          },
+          "packet1-ideal1": {
+            "candidate": 39.15462430318197,
+            "control": 39.03311093648275,
+            "delta": 0.12151336669921875,
+            "delta_lo": -0.03383636474609375,
+            "delta_hi": 0.3180084228515625,
+            "reduction": -0.31130843477209513,
+            "lo": -0.8510527115068278,
+            "hi": 0.0864352551378067,
+            "better": 2,
+            "tied": 0,
+            "worse": 2
+          },
+          "packet1-sparse1": {
+            "candidate": 39.15462430318197,
+            "control": 35.65402285257975,
+            "delta": 3.500601450602216,
+            "delta_lo": 1.4610570271809884,
+            "delta_hi": 5.816006978352874,
+            "reduction": -9.81825098692597,
+            "lo": -11.421543568962345,
+            "hi": -6.898478317279011,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "field3-ideal1": {
+            "candidate": 48.736920038859054,
+            "control": 39.03311093648275,
+            "delta": 9.703809102376303,
+            "delta_lo": 4.04456075032552,
+            "delta_hi": 17.18859100341797,
+            "reduction": -24.86045531489145,
+            "lo": -29.45179486981262,
+            "hi": -19.160906305170045,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "field2-none0": {
+            "candidate": 51.51430892944336,
+            "control": 39.59609731038411,
+            "delta": 11.91821161905925,
+            "delta_lo": 4.830237070719402,
+            "delta_hi": 21.58055877685547,
+            "reduction": -30.099460372660737,
+            "lo": -37.3696734085818,
+            "hi": -22.411901534136746,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "field9-matched9": {
+            "candidate": 6.818378448486328,
+            "control": 17.72120984395345,
+            "delta": -10.902831395467121,
+            "delta_lo": -22.75478490193685,
+            "delta_hi": -1.727417627970377,
+            "reduction": 61.52419327728469,
+            "lo": 33.288425901819096,
+            "hi": 67.24548596068323,
+            "better": 3,
+            "tied": 0,
+            "worse": 1
+          }
+        }
+      }
+    },
+    "seashell": {
+      "mean": {
+        "n": 4,
+        "radius": 17.075176237969313,
+        "crossings": {
+          "field": {
+            "point": 4,
+            "marginal": 5,
+            "simultaneous": 5,
+            "increases_at": []
+          },
+          "sparse": {
+            "point": 5,
+            "marginal": 5,
+            "simultaneous": 6,
+            "increases_at": []
+          },
+          "group": {
+            "point": 2,
+            "marginal": 2,
+            "simultaneous": 2,
+            "increases_at": []
+          },
+          "ideal": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "packet": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          }
+        },
+        "specific": {
+          "group1-sparse1": {
+            "candidate": 54.32609430948894,
+            "control": 85.2370376586914,
+            "delta": -30.910943349202466,
+            "delta_lo": -44.80445226033527,
+            "delta_hi": -19.888791402180985,
+            "reduction": 36.26468516301207,
+            "lo": 30.766841307981775,
+            "hi": 38.98155288643355,
+            "better": 4,
+            "tied": 0,
+            "worse": 0
+          },
+          "packet1-ideal1": {
+            "candidate": 85.5088030497233,
+            "control": 83.16818618774414,
+            "delta": 2.340616861979168,
+            "delta_lo": 1.0317993164062642,
+            "delta_hi": 3.7995249430338447,
+            "reduction": -2.8143175525019215,
+            "lo": -4.050721147456726,
+            "hi": -1.293304972769116,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "packet1-sparse1": {
+            "candidate": 85.5088030497233,
+            "control": 85.2370376586914,
+            "delta": 0.271765391031904,
+            "delta_lo": -2.1424878438313897,
+            "delta_hi": 1.8303375244140625,
+            "reduction": -0.3188348615775549,
+            "lo": -2.6518840846218694,
+            "hi": 1.766595163913498,
+            "better": 1,
+            "tied": 0,
+            "worse": 3
+          },
+          "field3-ideal1": {
+            "candidate": 83.16818618774414,
+            "control": 83.16818618774414,
+            "delta": 0.0,
+            "delta_lo": 0.0,
+            "delta_hi": 0.0,
+            "reduction": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "better": 0,
+            "tied": 4,
+            "worse": 0
+          },
+          "field2-none0": {
+            "candidate": 94.78053665161133,
+            "control": 94.78053665161133,
+            "delta": 0.0,
+            "delta_lo": 0.0,
+            "delta_hi": 0.0,
+            "reduction": 0.0,
+            "lo": 0.0,
+            "hi": 0.0,
+            "better": 0,
+            "tied": 4,
+            "worse": 0
+          },
+          "field9-matched9": {
+            "candidate": 10.77719497680664,
+            "control": 66.19390106201172,
+            "delta": -55.41670608520508,
+            "delta_lo": -73.67147318522136,
+            "delta_hi": -37.161938985188804,
+            "reduction": 83.71874930484856,
+            "lo": 80.42444600417497,
+            "hi": 86.46529877333394,
+            "better": 4,
+            "tied": 0,
+            "worse": 0
+          }
+        }
+      },
+      "flux": {
+        "n": 4,
+        "radius": 16.62404770280953,
+        "crossings": {
+          "field": {
+            "point": 4,
+            "marginal": 5,
+            "simultaneous": 5,
+            "increases_at": []
+          },
+          "sparse": {
+            "point": 5,
+            "marginal": 5,
+            "simultaneous": 6,
+            "increases_at": []
+          },
+          "group": {
+            "point": 2,
+            "marginal": 2,
+            "simultaneous": 2,
+            "increases_at": []
+          },
+          "ideal": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          },
+          "packet": {
+            "point": null,
+            "marginal": null,
+            "simultaneous": null,
+            "increases_at": []
+          }
+        },
+        "specific": {
+          "group1-sparse1": {
+            "candidate": 54.252190907796226,
+            "control": 75.61876678466797,
+            "delta": -21.36657587687175,
+            "delta_lo": -29.64264678955078,
+            "delta_hi": -13.193893432617188,
+            "reduction": 28.255652380202413,
+            "lo": 23.42198794648582,
+            "hi": 31.192883864255062,
+            "better": 4,
+            "tied": 0,
+            "worse": 0
+          },
+          "packet1-ideal1": {
+            "candidate": 78.31708971659342,
+            "control": 77.20573361714682,
+            "delta": 1.1113560994466152,
+            "delta_lo": 0.5428695678710795,
+            "delta_hi": 1.6798426310221402,
+            "reduction": -1.4394735304992468,
+            "lo": -2.369487017555083,
+            "hi": -0.7187230226501029,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "packet1-sparse1": {
+            "candidate": 78.31708971659342,
+            "control": 75.61876678466797,
+            "delta": 2.6983229319254534,
+            "delta_lo": 1.707846323649079,
+            "delta_hi": 3.6887995402018134,
+            "reduction": -3.5683244340775744,
+            "lo": -5.452583197381955,
+            "hi": -2.136039599038342,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "field3-ideal1": {
+            "candidate": 83.1351401011149,
+            "control": 77.20573361714682,
+            "delta": 5.9294064839680924,
+            "delta_lo": 5.085945129394524,
+            "delta_hi": 7.548758188883454,
+            "reduction": -7.680007955589452,
+            "lo": -10.316879483153718,
+            "hi": -5.025504272748482,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "field2-none0": {
+            "candidate": 94.77365239461264,
+            "control": 83.66688919067383,
+            "delta": 11.106763203938804,
+            "delta_lo": 8.25639851888021,
+            "delta_hi": 15.32302729288736,
+            "reduction": -13.274980474805155,
+            "lo": -14.132560396544115,
+            "hi": -12.440680226486656,
+            "better": 0,
+            "tied": 0,
+            "worse": 4
+          },
+          "field9-matched9": {
+            "candidate": 10.776854832967121,
+            "control": 61.400510787963874,
+            "delta": -50.62365595499675,
+            "delta_lo": -67.1941744486491,
+            "delta_hi": -34.053137461344406,
+            "reduction": 82.44826517782052,
+            "lo": 79.22510881203296,
+            "hi": 85.18689247482072,
+            "better": 4,
+            "tied": 0,
+            "worse": 0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "protocol": "G32",
+  "source": "82819660e707f9ffe1e39e2576f65d860d6ab01eccb760a25d3641e5339d1cde",
+  "carrier": "d13889027fe3dc6bdbabf85adb46b35706f2838b691488c0205c18de705284ed",
+  "predictions": "73d151ecb43f41fff1b186312744cc395534d100b081056c7aaca8a38ad4b2dd",
+  "supplemental": "cccb8b84df52ec0631bd2a8baa2d06b6a95da0a5717a69fde0556bc86a9eaf4d",
+  "recomputed": 2340,
+  "aggregated": 1560,
+  "matching_nine": 180,
+  "binary": {
+    "0fe535c5dfc40f217658ad01": {
+      "ideal_ones": 1312,
+      "packet_ones": 1147,
+      "lost_ones": 165,
+      "exact_masks": 859,
+      "max_dropped": 1
+    },
+    "1838aeadca27b934dff379c5": {
+      "ideal_ones": 136,
+      "packet_ones": 113,
+      "lost_ones": 23,
+      "exact_masks": 1001,
+      "max_dropped": 1
+    },
+    "30938d8a867127004b9cb338": {
+      "ideal_ones": 267,
+      "packet_ones": 216,
+      "lost_ones": 51,
+      "exact_masks": 973,
+      "max_dropped": 1
+    },
+    "3b7680a471c7ab200f1fe101": {
+      "ideal_ones": 830,
+      "packet_ones": 693,
+      "lost_ones": 137,
+      "exact_masks": 887,
+      "max_dropped": 1
+    },
+    "3f828d7dd475bbaea4886d0f": {
+      "ideal_ones": 413,
+      "packet_ones": 305,
+      "lost_ones": 108,
+      "exact_masks": 916,
+      "max_dropped": 1
+    },
+    "4893f21637c60e9cd87843dc": {
+      "ideal_ones": 467,
+      "packet_ones": 351,
+      "lost_ones": 116,
+      "exact_masks": 908,
+      "max_dropped": 1
+    },
+    "575a9970ff62b0d00434d22e": {
+      "ideal_ones": 1312,
+      "packet_ones": 1147,
+      "lost_ones": 165,
+      "exact_masks": 859,
+      "max_dropped": 1
+    },
+    "7cf9753bbaff3e43f26f6bee": {
+      "ideal_ones": 53,
+      "packet_ones": 45,
+      "lost_ones": 8,
+      "exact_masks": 1016,
+      "max_dropped": 1
+    },
+    "85eb2df0e4b22d41f18fdf2e": {
+      "ideal_ones": 12,
+      "packet_ones": 9,
+      "lost_ones": 3,
+      "exact_masks": 1021,
+      "max_dropped": 1
+    },
+    "9952f150bb7b977a8637b305": {
+      "ideal_ones": 148,
+      "packet_ones": 123,
+      "lost_ones": 25,
+      "exact_masks": 999,
+      "max_dropped": 1
+    },
+    "9ecea6b07cca7394c77708ad": {
+      "ideal_ones": 201,
+      "packet_ones": 165,
+      "lost_ones": 36,
+      "exact_masks": 988,
+      "max_dropped": 1
+    },
+    "a15d98406a2ab604c6c4ec73": {
+      "ideal_ones": 884,
+      "packet_ones": 768,
+      "lost_ones": 116,
+      "exact_masks": 908,
+      "max_dropped": 1
+    },
+    "afd78e727861378d102c7ecf": {
+      "ideal_ones": 1312,
+      "packet_ones": 1147,
+      "lost_ones": 165,
+      "exact_masks": 859,
+      "max_dropped": 1
+    },
+    "b5012667234c8e79c6ce632d": {
+      "ideal_ones": 1312,
+      "packet_ones": 1147,
+      "lost_ones": 165,
+      "exact_masks": 859,
+      "max_dropped": 1
+    },
+    "bbd18ef0fa3f3a4c94a62854": {
+      "ideal_ones": 220,
+      "packet_ones": 178,
+      "lost_ones": 42,
+      "exact_masks": 982,
+      "max_dropped": 1
+    },
+    "c5616af140ce9a3e75da1f2e": {
+      "ideal_ones": 412,
+      "packet_ones": 364,
+      "lost_ones": 48,
+      "exact_masks": 976,
+      "max_dropped": 1
+    },
+    "def9f407e0402e547b6e11a0": {
+      "ideal_ones": 120,
+      "packet_ones": 101,
+      "lost_ones": 19,
+      "exact_masks": 1005,
+      "max_dropped": 1
+    },
+    "e682817d44947222c9e1c167": {
+      "ideal_ones": 243,
+      "packet_ones": 206,
+      "lost_ones": 37,
+      "exact_masks": 987,
+      "max_dropped": 1
+    },
+    "ecd14d72bc64246f160bbea7": {
+      "ideal_ones": 908,
+      "packet_ones": 728,
+      "lost_ones": 180,
+      "exact_masks": 844,
+      "max_dropped": 1
+    },
+    "f6c7c08edf6055a12ed79a4f": {
+      "ideal_ones": 1339,
+      "packet_ones": 1126,
+      "lost_ones": 213,
+      "exact_masks": 811,
+      "max_dropped": 1
+    }
+  },
+  "hashes": {
+    "rows.csv": "71f7129e02997d08a00a111776ca7d1e17e820ed358fcc5894678a1cd31f7109",
+    "scenes.csv": "af0cae7329702c5bcfcf4715f63cd37d3af76f1f668b183bb3ab3f711304c270",
+    "budget.csv": "4dc3f9e1675e648c1b9beb40faf437796e30f7c4358db245433c6e4b3a95eab0",
+    "summary.json": "1ea8b15c27340ae66c3fb199500326b8835f22378881a49f7a8365f619abd6d5",
+    "contrasts.csv": "a8581444a65944c613634fce93b73a8f9526df4792e3730e9cdd04411f53a037",
+    "costs.json": "d4aa1648d37f1ea0f49a454dd51688b301b298a46916e62cab823340fa743081"
+  }
+}

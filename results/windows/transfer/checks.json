@@ -1,0 +1,12 @@
+{
+  "protocol": "G32R",
+  "predictions": "c751a8dc2a945215667528f1be95dbe57fe94db62409fc772cb7ae3921a18cf5",
+  "key": "c59f55c0f484b5bf044beaa323195a9089ecbb07d0ced2b58b810595f1eb086d",
+  "rows": 780,
+  "hashes": {
+    "scenes.csv": "d31ab8f84cab862e6536830a61c83fd620527e016f5aae1fd57275740dd15b96",
+    "contrasts.csv": "f764f3ad16d9e997d99df38ff05c02de56061e281724cc1047d80c8ef80f4a9b",
+    "summary.json": "0af75ebb866850a8c1e3b7bb06042e6d27e31db7e31a87e27c9c43c4d4b87b65",
+    "costs.json": "54974e05fff740eb702191dbde448a5a6ab5d12f8c4dee95c0c6ef44d9b58b4e"
+  }
+}

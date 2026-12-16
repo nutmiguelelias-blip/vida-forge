@@ -1,0 +1,9 @@
+{
+  "ok": true,
+  "rows": 360,
+  "linked": 300,
+  "metrics": 7,
+  "paired_intervals": 195,
+  "draws": 10000,
+  "sha256": "e7b35ceb95523395c73256a4588643fb0bb6747c8374d78d341a2c57693a3f97"
+}
