@@ -1,0 +1,24 @@
+{
+  "baseline": "4b46582ff8f408df35209efdb1ad983d3a9acd8e",
+  "files": {
+    "custodian.py": "82ccb25cfc3988948947e29d077d5e861c0a360f796ebc584ffe6d840aba1f02",
+    "data/base-files.json": "026194d20a4c8f39ed63320b0958f687fa31f31946ad87f26555cf3d6fb1a20c",
+    "data/window-reconstruction.json": "610eefd8b5835f20a3972b896a91a3dbc53ec00d5ea0c360bac1c7449ea0e1f9",
+    "infer39.py": "6f07e652b0a1d4b06c1eebdbdfb1c9a116229be6d68526a66b85760a518a893a",
+    "q_control.py": "77c2a90bc02c3a39afd6d010ba4e021214aeda214befe92f7d9eb30767843109",
+    "scripts/fetch_data.py": "aa82c2c514918d46cd25af07964b794fcdc05c435c634e583d8ddb95b8d65ed5",
+    "scripts/generate_base.py": "74a4bad17b1fa53900212199b90dbac0a00c62f908dfbf6ecd11978eb0a1056e",
+    "scripts/wave_catalog.py": "7c8656437783205fb84d1bcdde26135ac8fcd27251ed800925ee3954feac4838",
+    "scripts/window_condition.py": "5cb7757d36f26f788cee7be5cf98b157545aa72f949b09cbfa08a8fd5ebdade1",
+    "scripts/window_input.py": "b478a038914ae0fc1491d4f78ea146b455a46c631e796cfebabf24607e527ade",
+    "vida_forge/head.py": "cb62c01351afe9680e7c64f6291073a55da2323333ba4441cf3481bdafa9b99e",
+    "vida_forge/safe_band.py": "36b59304fc676677e7da398a006040e388ad5d83e84a12d9c67dc3feae3ca2ff",
+    "vida_forge/safe_rounding.py": "d2fc7998c35881f6fab75dad769d92a27968cc3c461e05404269c23604b9e2e1",
+    "vida_forge/stream.py": "953bf91473240aa9e1cf5e694a895b027c05ebbc860256474cc92b2bb6a8effb",
+    "vida_forge/window_policy.py": "07abc47e0256a51df267b11c61e04dad3168a554b3d75e1a9bbe090277a21e2b",
+    "vida_forge/window_robust.py": "71b712eb93f23e16370096ad418e6db3e1f1a41372fc74f686d14b1a213c5319",
+    "vida_forge/windows.py": "59bc6db41346654f6f821f617ef84469b97f2ea9b9d77a854cd3c0a8eb0d53aa"
+  },
+  "forecast": "c7fa6332411525137e3371be6324762dfdca89c145514cff280771a354e45eb9",
+  "protocol": "R39"
+}
