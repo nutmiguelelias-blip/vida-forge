@@ -27,6 +27,8 @@ web/lecturas.html web/lecturas-core.js web/lecturas.css web/lecturas.js
 web/peso.html web/peso.css web/peso.js web/peso.template.html
 formal/MeasuredBlock.lean formal/JointArchive.lean formal/DualBand.lean
 formal/verify_archive.py formal/archive-axioms.txt formal/band-axioms.txt
+formal/BandTools.lean formal/BandRegions.lean formal/BandMaximum.lean formal/BandSum.lean
+formal/BandCertificate.lean formal/verify_boxes.py formal/boxes-axioms.txt
 formal/conexiones/verified.json formal/conexiones/verify.py formal/conexiones/Audit.lean
 formal/conexiones/axioms.txt
 """.split()
@@ -63,6 +65,7 @@ python -m pytest -q tests
 node --test tests/lecturas.test.js
 python formal/verify_archive.py lean
 python formal/verify_archive.py lean --band
+python formal/verify_boxes.py lean
 
 El archivo SHA256SUMS.txt enumera las huellas de la entrega.
 SHA256SUMS.txt lists all payload digests.

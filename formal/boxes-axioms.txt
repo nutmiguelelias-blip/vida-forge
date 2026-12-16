@@ -1,0 +1,55 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+DualBand.lean 370329ef1e14ea832c8cd5ce68eebd9d9652bf1c9b1dcdb85da591aa94c11778
+BandTools.lean ee2a5d4f5047369d4c977ac848560fe605ed0f70ed5b9b3d0579332932e7f563
+BandRegions.lean 2f909f68d2b3a2b575ae5fc40f00cd19ea8454c2b11c3c8a268a9373cb981df5
+BandMaximum.lean 328eb2999286f69499b01069c16f0d8ef1f953ea29aef19ec3899f86033d3877
+BandSum.lean a1707ce5d5f3768cae04ea70c0f52f4ce25719e969606fa3bb236a1791310373
+BandCertificate.lean 8134b87579949f683912f8ef9c9fdd5eb2e5a3396f9e3051d87ca853a3621c75
+'Vida.BandaDoble.sin_colision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.huecos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.acota' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.identidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.empaque' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.identidad_corta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.empaque_corto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.triangular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.tres' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.gira' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.tres_lados' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.bajar_uno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.contar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.vuelta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.reflejo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.capas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.extremo' depends on axioms: [propext, Quot.sound]
+'Vida.BandaDoble.caja' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.franja' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.central_n' does not depend on any axioms
+'Vida.BandaDoble.chica_n' does not depend on any axioms
+'Vida.BandaDoble.fila_n' does not depend on any axioms
+'Vida.BandaDoble.esquina_n' does not depend on any axioms
+'Vida.BandaDoble.oblicua_n' does not depend on any axioms
+'Vida.BandaDoble.mov_n' does not depend on any axioms
+'Vida.BandaDoble.casi_n' does not depend on any axioms
+'Vida.BandaDoble.borde_n' does not depend on any axioms
+'Vida.BandaDoble.seis_n' does not depend on any axioms
+'Vida.BandaDoble.centro' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.centro_positivo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.chica' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.recorte' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.esquina' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.oblicua' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.trasladada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.mas_filas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.extension_seis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.caja_maxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.cuenta_nivel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.tres_niveles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.segmento' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.caja_suma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.ultima_unidad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.descarta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.resultado_condicional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Vida.BandaDoble.alcanza' depends on axioms: [propext, Classical.choice, Quot.sound]
+47 declaraciones comprobadas. Las dos cribas permanecen como hipótesis explícitas.
