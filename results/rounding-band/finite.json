@@ -1,0 +1,73 @@
+{
+  "rows": [
+    {
+      "maximum": 1,
+      "inputs": 35,
+      "triples": 2450,
+      "impossible": 4,
+      "feasible": 31,
+      "missed_by_hybrid": 0,
+      "wrong_optimum": 0,
+      "wrong_decision": 0
+    },
+    {
+      "maximum": 2,
+      "inputs": 165,
+      "triples": 134295,
+      "impossible": 18,
+      "feasible": 147,
+      "missed_by_hybrid": 0,
+      "wrong_optimum": 0,
+      "wrong_decision": 0
+    },
+    {
+      "maximum": 3,
+      "inputs": 525,
+      "triples": 2402540,
+      "impossible": 50,
+      "feasible": 475,
+      "missed_by_hybrid": 0,
+      "wrong_optimum": 0,
+      "wrong_decision": 0
+    },
+    {
+      "maximum": 4,
+      "inputs": 1330,
+      "triples": 23157050,
+      "impossible": 110,
+      "feasible": 1220,
+      "missed_by_hybrid": 0,
+      "wrong_optimum": 0,
+      "wrong_decision": 0
+    },
+    {
+      "maximum": 5,
+      "inputs": 2898,
+      "triples": 150215940,
+      "impossible": 210,
+      "feasible": 2688,
+      "missed_by_hybrid": 6,
+      "wrong_optimum": 0,
+      "wrong_decision": 0
+    },
+    {
+      "maximum": 6,
+      "inputs": 5670,
+      "triples": 739076730,
+      "impossible": 366,
+      "feasible": 5304,
+      "missed_by_hybrid": 22,
+      "wrong_optimum": 0,
+      "wrong_decision": 0
+    }
+  ],
+  "total": {
+    "inputs": 10623,
+    "triples": 914989005,
+    "impossible": 758,
+    "feasible": 9865,
+    "missed_by_hybrid": 28,
+    "wrong_optimum": 0,
+    "wrong_decision": 0
+  }
+}
