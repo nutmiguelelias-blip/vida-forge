@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760" role="img">
+<title>El coste de proteger cada bloque</title>
+<rect width="1160" height="760" rx="14" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="38.00" y="43.00" font-size="17" fill="#244abd" font-weight="700" text-anchor="start">V.I.D.A.  /  FORGE      ·      G29</text>
+<text x="38.00" y="92.00" font-size="33" fill="#10233e" font-weight="700" text-anchor="start">El coste de proteger cada bloque</text>
+<text x="38.00" y="132.00" font-size="19" fill="#4e6078" font-weight="400" text-anchor="start">FLUX Base protegida. Cada grupo contiene cuatro valores de un solo canal.</text>
+<path d="M38.00 157.00 L1122.00 157.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="215.00" font-size="18" fill="#4e6078" font-weight="650" text-anchor="start">Etapa</text>
+<text x="641.00" y="215.00" font-size="18" fill="#4e6078" font-weight="650" text-anchor="end">MSE medio</text>
+<text x="870.00" y="215.00" font-size="18" fill="#4e6078" font-weight="650" text-anchor="end">Grupos dañados</text>
+<text x="1122.00" y="215.00" font-size="18" fill="#4e6078" font-weight="650" text-anchor="end">Fuera de banda</text>
+<text x="38.00" y="283.00" font-size="22" fill="#10233e" font-weight="620" text-anchor="start">Inicial</text>
+<path d="M235.00 277.00 L531.50 277.00" stroke="#244abd" stroke-width="17" />
+<text x="641.00" y="283.00" font-size="21" fill="#10233e" font-weight="600" text-anchor="end">160,27</text>
+<text x="870.00" y="283.00" font-size="21" fill="#00675f" font-weight="620" text-anchor="end">—</text>
+<text x="1122.00" y="283.00" font-size="21" fill="#10233e" font-weight="620" text-anchor="end">93,21 %</text>
+<path d="M38.00 314.00 L1122.00 314.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="365.00" font-size="22" fill="#10233e" font-weight="620" text-anchor="start">Continua</text>
+<path d="M235.00 359.00 L366.18 359.00" stroke="#244abd" stroke-width="17" />
+<text x="641.00" y="365.00" font-size="21" fill="#10233e" font-weight="600" text-anchor="end">70,91</text>
+<text x="870.00" y="365.00" font-size="21" fill="#00675f" font-weight="620" text-anchor="end">0</text>
+<text x="1122.00" y="365.00" font-size="21" fill="#10233e" font-weight="620" text-anchor="end">0,00 %</text>
+<path d="M38.00 396.00 L1122.00 396.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="447.00" font-size="22" fill="#10233e" font-weight="620" text-anchor="start">Entera</text>
+<path d="M235.00 441.00 L366.44 441.00" stroke="#244abd" stroke-width="17" />
+<text x="641.00" y="447.00" font-size="21" fill="#10233e" font-weight="600" text-anchor="end">71,05</text>
+<text x="870.00" y="447.00" font-size="21" fill="#aa3e1e" font-weight="620" text-anchor="end">72 725</text>
+<text x="1122.00" y="447.00" font-size="21" fill="#10233e" font-weight="620" text-anchor="end">0,00 %</text>
+<path d="M38.00 478.00 L1122.00 478.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="529.00" font-size="22" fill="#10233e" font-weight="620" text-anchor="start">Certificada</text>
+<path d="M235.00 523.00 L380.00 523.00" stroke="#244abd" stroke-width="17" />
+<text x="641.00" y="529.00" font-size="21" fill="#10233e" font-weight="600" text-anchor="end">78,38</text>
+<text x="870.00" y="529.00" font-size="21" fill="#00675f" font-weight="620" text-anchor="end">0</text>
+<text x="1122.00" y="529.00" font-size="21" fill="#10233e" font-weight="620" text-anchor="end">50,82 %</text>
+<path d="M38.00 560.00 L1122.00 560.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="615.00" font-size="18" fill="#4e6078" font-weight="400" text-anchor="start">Daño = mayor error cuadrático del grupo frente a la propuesta inicial.</text>
+<text x="38.00" y="651.00" font-size="18" fill="#4e6078" font-weight="400" text-anchor="start">Fuera de banda = suma incompatible con los márgenes de la medición.</text>
+<path d="M38.00 685.00 L1122.00 685.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="725.00" font-size="16" fill="#4e6078" font-weight="400" text-anchor="start">16 referencias · 2 semillas · 1 572 864 grupos por etapa. La regla certificada conserva las propuestas rechazadas.</text>
+</g></svg>

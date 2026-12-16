@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760" role="img">
+<title>¿Dónde usar 1 638 consultas?</title>
+<rect width="1160" height="760" rx="14" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="38.00" y="43.00" font-size="17" fill="#244abd" font-weight="700" text-anchor="start">V.I.D.A.  /  FORGE      ·      G28 + G29</text>
+<text x="38.00" y="92.00" font-size="33" fill="#10233e" font-weight="700" text-anchor="start">¿Dónde usar 1 638 consultas?</text>
+<text x="38.00" y="132.00" font-size="19" fill="#4e6078" font-weight="400" text-anchor="start">Reducción del MSE frente al azar con la misma Base protegida y el mismo coste adicional.</text>
+<path d="M38.00 157.00 L1122.00 157.00" stroke="#d5ddeb" stroke-width="1" />
+<path d="M360.00 222.00 L360.00 614.00" stroke="#10233e" stroke-width="2" />
+<text x="360.00" y="641.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">0%</text>
+<path d="M444.00 222.00 L444.00 614.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="444.00" y="641.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">10%</text>
+<path d="M528.00 222.00 L528.00 614.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="528.00" y="641.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">20%</text>
+<path d="M612.00 222.00 L612.00 614.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="612.00" y="641.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">30%</text>
+<path d="M696.00 222.00 L696.00 614.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="696.00" y="641.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">40%</text>
+<path d="M780.00 222.00 L780.00 614.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="780.00" y="641.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">50%</text>
+<path d="M864.00 222.00 L864.00 614.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="864.00" y="641.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">60%</text>
+<path d="M948.00 222.00 L948.00 614.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="948.00" y="641.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">70%</text>
+<text x="40.00" y="198.00" font-size="19" fill="#4e6078" font-weight="650" text-anchor="start">Estrategia</text>
+<text x="363.00" y="198.00" font-size="19" fill="#244abd" font-weight="650" text-anchor="start">16 fotografías</text>
+<text x="666.00" y="198.00" font-size="19" fill="#00675f" font-weight="650" text-anchor="start">4 cartas</text>
+<text x="38.00" y="257.00" font-size="20" fill="#10233e" font-weight="600" text-anchor="start">Volumen</text>
+<path d="M360.00 239.00 L495.65 239.00" stroke="#244abd" stroke-width="10" />
+<text x="508.65" y="244.00" font-size="16" fill="#244abd" font-weight="650" text-anchor="start">16,15 %</text>
+<path d="M360.00 263.00 L913.90 263.00" stroke="#00675f" stroke-width="10" />
+<text x="926.90" y="268.00" font-size="16" fill="#00675f" font-weight="650" text-anchor="start">65,94 %</text>
+<text x="38.00" y="323.00" font-size="20" fill="#10233e" font-weight="600" text-anchor="start">Bordes</text>
+<path d="M360.00 305.00 L626.80 305.00" stroke="#244abd" stroke-width="10" />
+<text x="639.80" y="310.00" font-size="16" fill="#244abd" font-weight="650" text-anchor="start">31,76 %</text>
+<path d="M360.00 329.00 L349.00 329.00" stroke="#00675f" stroke-width="10" />
+<text x="337.00" y="334.00" font-size="16" fill="#00675f" font-weight="650" text-anchor="end">−1,31 %</text>
+<text x="38.00" y="389.00" font-size="20" fill="#10233e" font-weight="600" text-anchor="start">Bordes y volumen</text>
+<path d="M360.00 371.00 L636.30 371.00" stroke="#244abd" stroke-width="10" />
+<text x="649.30" y="376.00" font-size="16" fill="#244abd" font-weight="650" text-anchor="start">32,89 %</text>
+<path d="M360.00 395.00 L401.87 395.00" stroke="#00675f" stroke-width="10" />
+<text x="414.87" y="400.00" font-size="16" fill="#00675f" font-weight="650" text-anchor="start">4,98 %</text>
+<text x="38.00" y="455.00" font-size="20" fill="#10233e" font-weight="600" text-anchor="start">Desacuerdo</text>
+<path d="M360.00 437.00 L604.14 437.00" stroke="#244abd" stroke-width="10" />
+<text x="617.14" y="442.00" font-size="16" fill="#244abd" font-weight="650" text-anchor="start">29,06 %</text>
+<path d="M360.00 461.00 L724.19 461.00" stroke="#00675f" stroke-width="10" />
+<text x="737.19" y="466.00" font-size="16" fill="#00675f" font-weight="650" text-anchor="start">43,36 %</text>
+<text x="38.00" y="521.00" font-size="20" fill="#10233e" font-weight="600" text-anchor="start">Peor caso</text>
+<path d="M360.00 503.00 L539.70 503.00" stroke="#244abd" stroke-width="10" />
+<text x="552.70" y="508.00" font-size="16" fill="#244abd" font-weight="650" text-anchor="start">21,39 %</text>
+<path d="M360.00 527.00 L844.13 527.00" stroke="#00675f" stroke-width="10" />
+<text x="857.13" y="532.00" font-size="16" fill="#00675f" font-weight="650" text-anchor="start">57,63 %</text>
+<text x="38.00" y="587.00" font-size="20" fill="#10233e" font-weight="600" text-anchor="start">Volumen redondeado</text>
+<path d="M360.00 569.00 L495.25 569.00" stroke="#244abd" stroke-width="10" />
+<text x="508.25" y="574.00" font-size="16" fill="#244abd" font-weight="650" text-anchor="start">16,10 %</text>
+<path d="M360.00 593.00 L913.93 593.00" stroke="#00675f" stroke-width="10" />
+<text x="926.93" y="598.00" font-size="16" fill="#00675f" font-weight="650" text-anchor="start">65,94 %</text>
+<path d="M38.00 685.00 L1122.00 685.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="725.00" font-size="16" fill="#4e6078" font-weight="400" text-anchor="start">Cada estrategia adquirió otras 1 638 posiciones por escena. Las cartas se analizan aparte.</text>
+</g></svg>

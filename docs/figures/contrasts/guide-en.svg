@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="760" viewBox="0 0 1160 760" role="img">
+<title>What improves during generation?</title>
+<rect width="1160" height="760" rx="14" fill="white"/>
+<g font-family="Segoe UI,Arial,sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="38.00" y="43.00" font-size="17" fill="#244abd" font-weight="700" text-anchor="start">V.I.D.A.  /  FORGE      ·      G28 + G30</text>
+<text x="38.00" y="92.00" font-size="33" fill="#10233e" font-weight="700" text-anchor="start">What improves during generation?</text>
+<text x="38.00" y="132.00" font-size="19" fill="#4e6078" font-weight="400" text-anchor="start">MSE reduction relative to the named control before correcting the image.</text>
+<path d="M38.00 157.00 L1122.00 157.00" stroke="#d5ddeb" stroke-width="1" />
+<path d="M355.00 222.00 L355.00 605.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="355.00" y="632.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">−10%</text>
+<path d="M452.00 222.00 L452.00 605.00" stroke="#10233e" stroke-width="2" />
+<text x="452.00" y="632.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">0%</text>
+<path d="M549.00 222.00 L549.00 605.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="549.00" y="632.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">10%</text>
+<path d="M646.00 222.00 L646.00 605.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="646.00" y="632.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">20%</text>
+<path d="M743.00 222.00 L743.00 605.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="743.00" y="632.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">30%</text>
+<path d="M840.00 222.00 L840.00 605.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="840.00" y="632.00" font-size="16" fill="#4e6078" font-weight="500" text-anchor="middle">40%</text>
+<text x="38.00" y="198.00" font-size="18" fill="#4e6078" font-weight="650" text-anchor="start">Proposal / control</text>
+<text x="600.00" y="198.00" font-size="18" fill="#4e6078" font-weight="650" text-anchor="middle">Less error to the right</text>
+<text x="1122.00" y="198.00" font-size="18" fill="#4e6078" font-weight="650" text-anchor="end">Change and 95% interval</text>
+<text x="38.00" y="250.00" font-size="19" fill="#10233e" font-weight="600" text-anchor="start">Plain / frozen</text>
+<path d="M458.44 244.00 L482.12 244.00" stroke="#00675f" stroke-width="3" />
+<path d="M458.44 237.00 L458.44 251.00" stroke="#00675f" stroke-width="2" />
+<path d="M482.12 237.00 L482.12 251.00" stroke="#00675f" stroke-width="2" />
+<circle cx="469.40" cy="244.00" r="6" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="1122.00" y="250.00" font-size="17" fill="#00675f" font-weight="600" text-anchor="end">1.79   [0.66 … 3.10]</text>
+<text x="38.00" y="298.00" font-size="19" fill="#10233e" font-weight="600" text-anchor="start">Protected / frozen</text>
+<path d="M455.93 292.00 L467.43 292.00" stroke="#00675f" stroke-width="3" />
+<path d="M455.93 285.00 L455.93 299.00" stroke="#00675f" stroke-width="2" />
+<path d="M467.43 285.00 L467.43 299.00" stroke="#00675f" stroke-width="2" />
+<circle cx="461.54" cy="292.00" r="6" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="1122.00" y="298.00" font-size="17" fill="#00675f" font-weight="600" text-anchor="end">0.98   [0.40 … 1.59]</text>
+<text x="38.00" y="346.00" font-size="19" fill="#10233e" font-weight="600" text-anchor="start">Protected / plain</text>
+<path d="M436.41 340.00 L450.13 340.00" stroke="#aa3e1e" stroke-width="3" />
+<path d="M436.41 333.00 L436.41 347.00" stroke="#aa3e1e" stroke-width="2" />
+<path d="M450.13 333.00 L450.13 347.00" stroke="#aa3e1e" stroke-width="2" />
+<circle cx="444.00" cy="340.00" r="6" fill="#aa3e1e" stroke="white" stroke-width="1.25"/>
+<text x="1122.00" y="346.00" font-size="17" fill="#aa3e1e" font-weight="600" text-anchor="end">−0.82   [−1.61 … −0.19]</text>
+<text x="38.00" y="394.00" font-size="19" fill="#10233e" font-weight="600" text-anchor="start">Uniform / protected</text>
+<path d="M785.02 388.00 L820.40 388.00" stroke="#00675f" stroke-width="3" />
+<path d="M785.02 381.00 L785.02 395.00" stroke="#00675f" stroke-width="2" />
+<path d="M820.40 381.00 L820.40 395.00" stroke="#00675f" stroke-width="2" />
+<circle cx="800.68" cy="388.00" r="6" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="1122.00" y="394.00" font-size="17" fill="#00675f" font-weight="600" text-anchor="end">35.95   [34.33 … 37.98]</text>
+<text x="38.00" y="442.00" font-size="19" fill="#10233e" font-weight="600" text-anchor="start">Volume / protected</text>
+<path d="M736.00 436.00 L785.26 436.00" stroke="#00675f" stroke-width="3" />
+<path d="M736.00 429.00 L736.00 443.00" stroke="#00675f" stroke-width="2" />
+<path d="M785.26 429.00 L785.26 443.00" stroke="#00675f" stroke-width="2" />
+<circle cx="756.66" cy="436.00" r="6" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="1122.00" y="442.00" font-size="17" fill="#00675f" font-weight="600" text-anchor="end">31.41   [29.28 … 34.36]</text>
+<text x="38.00" y="490.00" font-size="19" fill="#10233e" font-weight="600" text-anchor="start">Volume / uniform</text>
+<path d="M365.29 484.00 L406.82 484.00" stroke="#aa3e1e" stroke-width="3" />
+<path d="M365.29 477.00 L365.29 491.00" stroke="#aa3e1e" stroke-width="2" />
+<path d="M406.82 477.00 L406.82 491.00" stroke="#aa3e1e" stroke-width="2" />
+<circle cx="383.27" cy="484.00" r="6" fill="#aa3e1e" stroke="white" stroke-width="1.25"/>
+<text x="1122.00" y="490.00" font-size="17" fill="#aa3e1e" font-weight="600" text-anchor="end">−7.09   [−8.94 … −4.66]</text>
+<text x="38.00" y="538.00" font-size="19" fill="#10233e" font-weight="600" text-anchor="start">Volume / shuffled</text>
+<path d="M374.06 532.00 L423.22 532.00" stroke="#aa3e1e" stroke-width="3" />
+<path d="M374.06 525.00 L374.06 539.00" stroke="#aa3e1e" stroke-width="2" />
+<path d="M423.22 525.00 L423.22 539.00" stroke="#aa3e1e" stroke-width="2" />
+<circle cx="396.40" cy="532.00" r="6" fill="#aa3e1e" stroke="white" stroke-width="1.25"/>
+<text x="1122.00" y="538.00" font-size="17" fill="#aa3e1e" font-weight="600" text-anchor="end">−5.73   [−8.04 … −2.97]</text>
+<text x="38.00" y="586.00" font-size="19" fill="#10233e" font-weight="600" text-anchor="start">Volume / mid-gray¹</text>
+<path d="M453.54 580.00 L459.18 580.00" stroke="#00675f" stroke-width="3" />
+<path d="M453.54 573.00 L453.54 587.00" stroke="#00675f" stroke-width="2" />
+<path d="M459.18 573.00 L459.18 587.00" stroke="#00675f" stroke-width="2" />
+<circle cx="456.00" cy="580.00" r="6" fill="#00675f" stroke="white" stroke-width="1.25"/>
+<text x="1122.00" y="586.00" font-size="17" fill="#00675f" font-weight="600" text-anchor="end">0.41   [0.16 … 0.74]</text>
+<path d="M38.00 685.00 L1122.00 685.00" stroke="#d5ddeb" stroke-width="1" />
+<text x="38.00" y="725.00" font-size="16" fill="#4e6078" font-weight="400" text-anchor="start">16 scenes · Two seeds per scene, except ¹, first seed only. Descriptive intervals without multiplicity adjustment.</text>
+</g></svg>
