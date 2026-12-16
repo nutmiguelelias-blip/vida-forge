@@ -1,0 +1,104 @@
+{
+  "scope": "Post hoc. Storage without a required measurement channel.",
+  "cases": 80,
+  "rows": 480,
+  "reference": 75.95482762654623,
+  "seed": 901632,
+  "draws": 100000,
+  "results": {
+    "free": {
+      "jpeg420": {
+        "mse": 12.187458674112957,
+        "exact_photos": 0,
+        "reduction_vs_full_pct": 83.95433304906423,
+        "interval": [
+          80.43594880932649,
+          87.17765444459096
+        ],
+        "better": 78,
+        "worse": 2,
+        "ties": 0,
+        "median_file_bytes": 55821.5,
+        "maximum_file_bytes": 63296,
+        "limit": 63488
+      },
+      "jpeg444": {
+        "mse": 3.000068473815918,
+        "exact_photos": 0,
+        "reduction_vs_full_pct": 96.05019382235108,
+        "interval": [
+          95.15049812963329,
+          96.85999602370366
+        ],
+        "better": 80,
+        "worse": 0,
+        "ties": 0,
+        "median_file_bytes": 58260.0,
+        "maximum_file_bytes": 63440,
+        "limit": 63488
+      },
+      "webp": {
+        "mse": 12.592529932657877,
+        "exact_photos": 9,
+        "reduction_vs_full_pct": 83.42102756842176,
+        "interval": [
+          79.72392800886068,
+          86.78752163264866
+        ],
+        "better": 80,
+        "worse": 0,
+        "ties": 0,
+        "median_file_bytes": 37924.0,
+        "maximum_file_bytes": 63252,
+        "limit": 63488
+      }
+    },
+    "protected": {
+      "jpeg420": {
+        "mse": 12.684469413757324,
+        "exact_photos": 0,
+        "reduction_vs_full_pct": 83.29998262108609,
+        "interval": [
+          79.73294082819459,
+          86.57787453389248
+        ],
+        "better": 78,
+        "worse": 2,
+        "ties": 0,
+        "median_file_bytes": 51128.0,
+        "maximum_file_bytes": 55501,
+        "limit": 55544
+      },
+      "jpeg444": {
+        "mse": 4.376628494262695,
+        "exact_photos": 0,
+        "reduction_vs_full_pct": 94.23785343075012,
+        "interval": [
+          92.96364585609791,
+          95.40498662488905
+        ],
+        "better": 80,
+        "worse": 0,
+        "ties": 0,
+        "median_file_bytes": 52270.0,
+        "maximum_file_bytes": 55403,
+        "limit": 55544
+      },
+      "webp": {
+        "mse": 12.839275805155435,
+        "exact_photos": 4,
+        "reduction_vs_full_pct": 83.09616885936015,
+        "interval": [
+          79.40143363005897,
+          86.46506531444284
+        ],
+        "better": 79,
+        "worse": 1,
+        "ties": 0,
+        "median_file_bytes": 36854.0,
+        "maximum_file_bytes": 54048,
+        "limit": 55544
+      }
+    }
+  }
+}

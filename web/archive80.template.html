@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'sha256-%%FINGERPRINT%%'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>80 fotos · V.I.D.A. Forge</title>
+<link rel="icon" href="data:,">
+<style>%%CSS%%</style>
+</head>
+<body>
+<header><div class="row wide"><a href="https://nutmiguelelias-blip.github.io/vida-forge/" class="logo"><i></i>V.I.D.A. <b>Forge</b></a><div class="row"><a class="more" href="https://nutmiguelelias-blip.github.io/vida-forge/web/evidencia.html?study=digital" data-en="All measurements">Todas las cifras</a><button id="lang">English</button></div></div></header>
+<main class="wide">
+<div class="kicker" data-en="80 PHOTOS   /   LOCAL VIEWER">80 FOTOS   /   VISOR LOCAL</div>
+<h1 data-en="Where did we lose detail?">¿Dónde perdimos detalle?</h1>
+<p data-en="Compare the same crop under two methods. Move over the images to inspect a pixel. Zoom and pan to examine the same area." class="lead">Compara el mismo recorte con dos métodos. Señala un píxel para leer sus valores. Amplía y desplaza una imagen para mover las tres.</p>
+<div class="controls">
+ <label><span data-en="Group">Grupo</span><select id="group"></select></label>
+ <label><span data-en="Sort by B versus A">Orden de B frente a A</span><select id="order"></select></label>
+ <label><span data-en="Scene">Escena</span><select id="scene"></select></label>
+ <div class="nav"><button id="prev" aria-label="Anterior">←</button><span id="count"></span><button id="next" aria-label="Siguiente">→</button></div>
+</div>
+<section>
+ <div class="opts">
+   <div class="row"><select id="view" aria-label="Vista"></select><select id="zoom" aria-label="Escala"><option value="1">100 %</option><option value="2">200 %</option><option value="4">400 %</option><option value="8">800 %</option></select></div>
+   <div class="row shortcuts"><button id="win" data-en="Largest gain">Mayor ganancia</button><button id="loss" data-en="Largest loss">Mayor pérdida</button></div>
+ </div>
+ <div class="stages">
+   <article><div class="sub" data-en="Original · 256 × 256">Original · 256 × 256</div><div class="frame" tabindex="0"><canvas width="256" height="256"></canvas></div><div class="info" id="ref"></div><output></output></article>
+   <article><label><b>A</b><select id="a"></select></label><div class="frame" tabindex="0"><canvas width="256" height="256"></canvas></div><div class="info" id="am"></div><output></output></article>
+   <article><label><b>B</b><select id="b"></select></label><div class="frame" tabindex="0"><canvas width="256" height="256"></canvas></div><div class="info" id="bm"></div><output></output></article>
+ </div>
+ <div id="summary" aria-live="polite"><strong id="value"></strong><span id="reason"></span></div>
+ <div id="key"></div>
+</section>
+<div class="credit">
+  <div id="title"></div>
+  <p><span id="author"></span> · <a id="page" data-en="Source and history">Fuente e historial</a> · <a id="licence"></a></p>
+  <p data-en="Source files remain under the indicated terms. Changes include cropping, resizing, simulated measurements and reconstruction. The photographers do not endorse this project.">Cada fotografía y su adaptación conservan los términos indicados. Se aplicaron recorte, reducción, mediciones simuladas y reconstrucción. Los autores de las imágenes no avalan los resultados.</p>
+  <p data-en="Miguel coordinated this exploration with help from AI models. This page runs locally. Links require an internet connection.">Miguel coordinó la exploración con ayuda de modelos de IA. La página funciona en tu equipo. Los enlaces requieren conexión.</p>
+</div>
+</main>
+%%DATA%%
+<script>%%PROGRAM%%</script>
+</body></html>
