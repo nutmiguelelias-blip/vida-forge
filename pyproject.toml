@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=69"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,8 @@ name = "vida-forge"
 version = "0.4.0"
 description = "Experiments in image restoration, measured fidelity and selective correction"
 requires-python = ">=3.11"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE", "LICENSE-MIT-previous.txt"]
 authors = [{name="nutmiguelelias-blip and VIDA Forge contributors"}]
 dependencies = [
   "numpy>=2.0,<3", "pillow>=11,<13", "scipy>=1.14,<2", "scikit-image>=0.25,<0.27"

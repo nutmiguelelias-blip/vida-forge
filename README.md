@@ -1,5 +1,14 @@
 # V.I.D.A. Forge
 
+> **[MIT + NO CLAUDE · MITNC-1.0](LICENSE)** — Miguel Elías Flores
+>
+> Esta licencia cubre únicamente el código y los escritos originales de mi exclusiva titularidad, salvo materiales con licencia propia. Excluye a Anthropic y a las partes definidas en la sección 2, incluido el uso para entrenamiento, evaluación y extracción de datos. Pido que se respete la autoría y se conserven los avisos de atribución.
+>
+> Se mantienen los permisos anteriores y las condiciones de terceros. Quedan fuera los materiales institucionales, de clientes y confidenciales, los datos personales, los medios y los pesos de modelos. [Licencia y avisos anteriores](LICENSE-MIT-previous.txt). [Origen de MITNC](https://github.com/the-shop/mitnc).
+>
+> **English.** This grant covers only original code and writing solely owned by Miguel Elías Flores unless separately licensed. Section 2 excludes Anthropic and related parties as defined there. Previous grants and third-party rights remain intact.
+
+
 **[Prueba de 144 fotos nuevas](https://nutmiguelelias-blip.github.io/vida-forge/web/fotos39.html)**. La corrección prudente ganó en las 144 frente al filtro anterior de la misma rama de FLUX. La reducción del error medio fue **3,87 %** (intervalo del 95 % de 3,42 a 4,39 %). El piloto había dado 9,55 %. La interpolación cúbica con la misma regla ganó a la rama generativa en 139 fotos. [Resultados y contraejemplos](docs/FOTOS-NUEVAS.md) · [Repetir la prueba](docs/REPETIR-FOTOS.md) · [English](#english)
 
 **[Mira qué cambió en 80 fotografías](https://nutmiguelelias-blip.github.io/vida-forge/web/evidencia.html?study=digital)**. Cambia de método y de rival para ver las ganancias y las pérdidas. En el examen con sumas ya medidas y un bit adicional por bloque en promedio, las dos rondas simuladas redujeron el error un **23,08 %** y el código digital un **43,45 %** frente a 1 638 consultas exactas por bordes. El emisor tenía otra fuente de información. [Resultados y límites](docs/WAVE-RESULTS.md) · [Estudios](#estudios) · [English](#english)
@@ -139,7 +148,7 @@ Miguel coordinated the project. AI models helped write the code, prepare the tes
 
 ## Licencia · License
 
-Código original y patrones propios bajo [MIT](LICENSE). Las licencias de imágenes, datos, fuentes, bibliotecas y modelos siguen siendo independientes. Este repositorio excluye pesos y fotos fuente. Original code and original chart designs are MIT licensed. Third-party assets retain their own terms. Model weights and source photographs are excluded.
+Las versiones anteriores del código y los patrones propios conservan su [licencia MIT](LICENSE-MIT-previous.txt). Las licencias de imágenes, datos, fuentes, bibliotecas y modelos siguen siendo independientes. Este repositorio excluye pesos y fotos fuente. Earlier versions of the original code and chart designs retain their MIT license. Third-party assets retain their own terms. Model weights and source photographs are excluded.
 
 ## Apoyo voluntario
 
