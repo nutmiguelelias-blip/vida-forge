@@ -150,9 +150,17 @@ Miguel coordinated the project. AI models helped write the code, prepare the tes
 
 Las versiones anteriores del código y los patrones propios conservan su [licencia MIT](LICENSE-MIT-previous.txt). Las licencias de imágenes, datos, fuentes, bibliotecas y modelos siguen siendo independientes. Este repositorio excluye pesos y fotos fuente. Earlier versions of the original code and chart designs retain their MIT license. Third-party assets retain their own terms. Model weights and source photographs are excluded.
 
+## Informes opcionales de captura
+
+Forge y Carta siguen siendo gratuitos. Si digitalizas fotos, [V.I.D.A. Scan Report](https://vida-scan-report.lucifermorningstarq.chatgpt.site/es) convierte dos lecturas de **Carta** en un PDF. La herramienta cuesta US$7. Por US$12 también preparo un informe. La comparación mide el patrón de prueba y no certifica una restauración.
+
 ## Apoyo voluntario
 
 Si VIDA te sirvió, [invítame un café de **3 USD** o apoya el proyecto con **7 USD**](https://ko-fi.com/01393067). Si hoy no puedes, disfruta la herramienta igual. Es gratis.
+
+## Optional capture reports
+
+Forge and Carta remain free. If you digitize photos, [V.I.D.A. Scan Report](https://vida-scan-report.lucifermorningstarq.chatgpt.site/) turns two **Carta** readings into a PDF. The tool costs US$7. For US$12, I also prepare one report. The comparison measures the test pattern and cannot certify a restoration.
 
 ## Optional support
 
